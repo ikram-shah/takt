@@ -19,6 +19,8 @@ Built during the QNX Global Hackathon 2026 (Robotics & Medical), from 2026-12-05
 
 ## Judges, start here
 
+Video: https://youtu.be/74r08laTx3E
+
 **1. The app, no install:** https://takt-check.web.app
 
 It runs Takt's own C decision code, compiled to WebAssembly, in your browser. Pick one of 9 failure cases, switch Takt
