@@ -1,0 +1,83 @@
+=== Scenario N: normal commit (job 10) ===
+  BEGIN grasp (pose 300)             -> state=RUN       reason=begin        next=0 pose=0
+  plc: fixture=clamped line=running line_stops=0 clamps=1
+  CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+  BEGIN lift (pose 301)              -> state=RUN       reason=begin        next=1 pose=0
+  CHECK lift (goal held 10/10)       -> state=COMMIT    reason=worked       next=2 pose=0 score=1000/1000
+  BEGIN insert (pose 302)            -> state=RUN       reason=begin        next=2 pose=0
+  CHECK insert (goal held 10/10)     -> state=DONE      reason=worked       next=0 pose=0 score=1000/1000
+  plc: fixture=released line=running line_stops=0 clamps=1
+--- cat /dev/takt ---
+state=DONE reason=worked job=10 segment=2/3 next=0 last_good=2
+budget_ms=120000 used_ms=6 hb_timeout_ms=3000 hb_age_ms=2
+jobs=1 transitions=10 commits=3 recovers=0 hold_safe=0 watchdog=0
+t2 CHECK->COMMIT (worked, seg 0)
+t3 COMMIT->RUN (begin, seg 1)
+t4 RUN->CHECK (result, seg 1)
+t5 CHECK->COMMIT (worked, seg 1)
+t6 COMMIT->RUN (begin, seg 2)
+t7 RUN->CHECK (result, seg 2)
+t8 CHECK->COMMIT (worked, seg 2)
+t9 COMMIT->DONE (worked, seg 2)
+checker=goal_fraction thresholds=0.80/0.20 checks=3 last_score_milli=1000
+abilities=dropped pathspace_probe=denied(Operation not permitted) plc_errors=0 watchdog_prio=21
+---------------------
+  RELEASE                            -> state=IDLE      reason=release      next=0 pose=0
+
+=== Scenario A: adaptive rollback (job 11) ===
+  BEGIN grasp (pose 100)             -> state=RUN       reason=begin        next=0 pose=0
+  plc: fixture=clamped line=running line_stops=0 clamps=2
+  CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+  BEGIN lift (pose 101)              -> state=RUN       reason=begin        next=1 pose=0
+  CHECK lift (goal held 10/10)       -> state=COMMIT    reason=worked       next=2 pose=0 score=1000/1000
+  BEGIN insert (pose 102)            -> state=RUN       reason=begin        next=2 pose=0
+  CHECK insert (5/10, grasp lost)    -> state=RECOVER   reason=recoverable  next=0 pose=100 score=500/1000
+  -> adaptive rollback: grasp goal no longer holds, go back to segment 0 (grasp), pose 100
+  BEGIN grasp (retry)                -> state=RUN       reason=begin        next=0 pose=0
+  CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+  BEGIN lift (retry)                 -> state=RUN       reason=begin        next=1 pose=0
+  CHECK lift (goal held 10/10)       -> state=COMMIT    reason=worked       next=2 pose=0 score=1000/1000
+  BEGIN insert (retry)               -> state=RUN       reason=begin        next=2 pose=0
+  CHECK insert (goal held 10/10)     -> state=DONE      reason=worked       next=0 pose=0 score=1000/1000
+  plc: fixture=released line=running line_stops=0 clamps=2
+--- cat /dev/takt ---
+state=DONE reason=worked job=11 segment=2/3 next=0 last_good=2
+budget_ms=120000 used_ms=9 hb_timeout_ms=3000 hb_age_ms=2
+jobs=2 transitions=30 commits=8 recovers=1 hold_safe=0 watchdog=0
+t22 CHECK->COMMIT (worked, seg 0)
+t23 COMMIT->RUN (begin, seg 1)
+t24 RUN->CHECK (result, seg 1)
+t25 CHECK->COMMIT (worked, seg 1)
+t26 COMMIT->RUN (begin, seg 2)
+t27 RUN->CHECK (result, seg 2)
+t28 CHECK->COMMIT (worked, seg 2)
+t29 COMMIT->DONE (worked, seg 2)
+checker=goal_fraction thresholds=0.80/0.20 checks=9 last_score_milli=1000
+abilities=dropped pathspace_probe=denied(Operation not permitted) plc_errors=0 watchdog_prio=21
+---------------------
+  RELEASE                            -> state=IDLE      reason=release      next=0 pose=0
+
+=== Scenario B: watchdog miss (job 12, heartbeat timeout 500 ms) ===
+  BEGIN grasp                        -> state=RUN       reason=begin        next=0 pose=0
+  10 heartbeats sent                 -> state=RUN       reason=begin        next=0 pose=0
+  (heartbeats stop: simulated client hang)
+  late HEARTBEAT                     -> state=HOLD_SAFE reason=watchdog     next=0 pose=0
+  plc: fixture=clamped line=stopped line_stops=1 clamps=3
+--- cat /dev/takt ---
+state=HOLD_SAFE reason=watchdog job=12 segment=0/3 next=0 last_good=-1
+budget_ms=120000 used_ms=2090 hb_timeout_ms=500 hb_age_ms=1572
+jobs=3 transitions=33 commits=8 recovers=1 hold_safe=1 watchdog=1
+t25 CHECK->COMMIT (worked, seg 1)
+t26 COMMIT->RUN (begin, seg 2)
+t27 RUN->CHECK (result, seg 2)
+t28 CHECK->COMMIT (worked, seg 2)
+t29 COMMIT->DONE (worked, seg 2)
+t30 DONE->IDLE (release, seg 2)
+t31 IDLE->RUN (begin, seg 0)
+t32 RUN->HOLD_SAFE (watchdog, seg 0)
+checker=goal_fraction thresholds=0.80/0.20 checks=9 last_score_milli=1000
+abilities=dropped pathspace_probe=denied(Operation not permitted) plc_errors=0 watchdog_prio=21
+---------------------
+  BEGIN lift while held              -> ERROR Resource busy
+  RELEASE (operator)                 -> state=IDLE      reason=release      next=0 pose=0
+  plc: fixture=clamped line=running line_stops=1 clamps=3

@@ -1,0 +1,55 @@
+.venv/
+__pycache__/
+*.pyc
+/runs/
+outputs/
+*.mp4
+*.webm
+*.gif
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+.env
+.env.*
+*.key
+*.pem
+id_*
+# QNX SDP / licence material
+qnx[0-9]*/
+qnxsoftwarecenter*/
+.qnx/
+*qnxsdp*
+*.qlic
+licenses/
+license.key
+.DS_Store
+docs/evidence/*_raw/
+!docs/evidence/*.mp4
+
+# QNX build outputs
+qnx/build/
+
+# QNX SDP / QSC / VM artefacts that must never be committed (licence terms, credentials, large binaries)
+qnx800/
+**/qnx800/**
+.eclipse/
+swupdate*/
+qsc-*.log
+*.vmdk
+ifs.bin
+disk-qemu*
+*.part
+diskimage.out
+procnto*.sym
+known_hosts
+smoke/
+
+# local video renders (draft cuts; not committed)
+video/*.mp4
+video/build/
+docs/devpost/src/_build/
+video/clips/
+video/*.mov

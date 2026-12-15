@@ -1,0 +1,22 @@
+{
+  "commit": "72a23622a918b676796047e5dde0bdd9ef021148",
+  "sources": [
+    "qnx/src/takt_core.c",
+    "qnx/src/takt_chain.c",
+    "qnx/src/takt_checker.c",
+    "qnx/checkers/score_checker.c",
+    "wasm/wasm_api.c",
+    "wasm/libc_min.c",
+    "qnx/src/takt_core.h",
+    "qnx/src/takt_chain.h",
+    "qnx/include/takt_proto.h",
+    "qnx/include/takt_checker.h",
+    "wasm/include/errno.h",
+    "wasm/include/string.h",
+    "judge-app/abi/takt_wasm.h",
+    "wasm/unity.c",
+    "wasm/link.py",
+    "wasm/build.sh"
+  ],
+  "sha256": "31eaf18fd3490b3f17adc5ebf17a4291467dab21ae32be1a6463d2fbfa8c9ddf"
+}

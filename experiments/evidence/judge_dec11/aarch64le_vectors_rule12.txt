@@ -1,0 +1,14 @@
+PASS  clean
+FAIL  missed-then-ok
+   t=2700 result: expected COMMIT/verified, got COMMIT/worked
+PASS  retry-storm
+FAIL  out-of-time
+   t=60500 result: expected HOLD/budget, got REFUSED/budget
+PASS  hung-policy
+PASS  stale-sensor
+PASS  duplicate-id
+PASS  unsure
+FAIL  ai-release
+   t=1200 result: expected HOLD/unrecoverable, got HOLD/no_evidence
+   t=1300 release: expected REFUSED/unrecoverable, got REFUSED/no_evidence
+6/9 scenarios match

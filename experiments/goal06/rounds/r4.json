@@ -1,0 +1,46 @@
+{
+ "hypothesis": "One cut shared across verbs spends the false-alarm budget badly: picks are already 52/60 caught while inserts are 111/166, and score scales differ by verb. Ranking each step's score among good runs of the same verb should move flags toward the hard verbs at the same job false-alarm rate.",
+ "change": "R: percentile of each score computed against good runs of the same verb (training folds), then the same chain-level cut. H unchanged.",
+ "R": {
+  "model": {
+   "fuse": [
+    {
+     "groups": [
+      "ft",
+      "grip"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    },
+    {
+     "groups": [
+      "jointvel",
+      "joint"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    }
+   ]
+  },
+  "layers": [
+   [
+    "L",
+    1.0
+   ]
+  ],
+  "pct_by_verb": true
+ },
+ "H": {
+  "model": "indomain",
+  "groups": [
+   "ft",
+   "joint"
+  ]
+ }
+}

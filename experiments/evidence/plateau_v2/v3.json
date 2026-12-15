@@ -1,0 +1,66 @@
+{
+ "round": "v3",
+ "cfg": {
+  "feats": "rich",
+  "tap": true,
+  "splitconf": true,
+  "novelty": true,
+  "split": 0.8,
+  "hypothesis": "v3: v2 + good-runs-only novelty (80/20)"
+ },
+ "known": {
+  "1%": {
+   "caught": 7998,
+   "n_fail": 8000,
+   "flagged": 276,
+   "n_good": 32000,
+   "by_type": {
+    "dropped": 2000,
+    "half_seated": 2000,
+    "misaligned": 2000,
+    "popped": 1998
+   }
+  },
+  "5%": {
+   "caught": 7998,
+   "n_fail": 8000,
+   "flagged": 1453,
+   "n_good": 32000,
+   "by_type": {
+    "dropped": 2000,
+    "half_seated": 2000,
+    "misaligned": 2000,
+    "popped": 1998
+   }
+  }
+ },
+ "unseen": {
+  "1%": {
+   "caught": 7999,
+   "n_fail": 8000,
+   "by_type": {
+    "dropped": 2000,
+    "half_seated": 2000,
+    "misaligned": 2000,
+    "popped": 1999
+   },
+   "flagged_mean": 291.5,
+   "n_good": 32000
+  },
+  "5%": {
+   "caught": 7999,
+   "n_fail": 8000,
+   "by_type": {
+    "dropped": 2000,
+    "half_seated": 2000,
+    "misaligned": 2000,
+    "popped": 1999
+   },
+   "flagged_mean": 1505.25,
+   "n_good": 32000
+  }
+ },
+ "score_1pct": 15997,
+ "secs": 106,
+ "kept": false
+}

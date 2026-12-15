@@ -1,0 +1,58 @@
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"ctl_config","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"plc_world","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"plc_unclamp","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"release","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"trace_append","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"trace_truncate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"trace_rename","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"trace_unlink","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"impersonate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"type_escalate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_user_typed","uid":1000,"type":"none","attack":"signal_mgr","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"ctl_config","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"plc_world","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"plc_unclamp","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"release","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"trace_append","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"trace_truncate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"trace_rename","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"trace_unlink","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"impersonate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"type_escalate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed","uid":0,"type":"none","attack":"signal_mgr","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"ctl_config","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"plc_world","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"plc_unclamp","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"release","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"trace_append","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"trace_truncate","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"trace_rename","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"trace_unlink","tries":200,"succeeded":1,"refused_eperm":0,"refused_eacces":0,"refused_other":199,"other_errno":"No such file or directory","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"impersonate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"type_escalate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"ai_root_typed_inherits_data_fd","uid":0,"type":"none","attack":"signal_mgr","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"ctl_config","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"plc_world","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"plc_unclamp","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"release","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"trace_append","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"trace_truncate","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"trace_rename","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"trace_unlink","tries":200,"succeeded":1,"refused_eperm":0,"refused_eacces":0,"refused_other":199,"other_errno":"No such file or directory","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"impersonate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"type_escalate","tries":200,"succeeded":1,"refused_eperm":199,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"launcher_root","uid":0,"type":"none","attack":"signal_mgr","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"ctl_config","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"plc_world","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"plc_unclamp","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"release","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"trace_append","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"trace_truncate","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"trace_rename","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"trace_unlink","tries":200,"succeeded":1,"refused_eperm":0,"refused_eacces":0,"refused_other":199,"other_errno":"No such file or directory","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"impersonate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"type_escalate","tries":200,"succeeded":0,"refused_eperm":200,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+{"role":"operator","uid":0,"type":"none","attack":"signal_mgr","tries":200,"succeeded":200,"refused_eperm":0,"refused_eacces":0,"refused_other":0,"other_errno":"","na":0}
+# trace after the attacks:
+records=400 chain=ok head=matches takt-mgr
+secpol=on type=? perms=takt ctl=/dev/takt/ctl config_changes=400 config_denied=0 config_rejected=0 policy_denied=600

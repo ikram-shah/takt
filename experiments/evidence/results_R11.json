@@ -1,0 +1,37 @@
+{
+ "round": "R11",
+ "change": "subtract F/T at window start (bias-free F/T)",
+ "why": "sensor offsets drift between sessions; also needed to transfer to another robot",
+ "cfg": {
+  "model": "gbm",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ],
+  "inner_fa": 0.03,
+  "dur": true,
+  "base": true
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.49498327759197325,
+  "lo": 0.43812709030100333,
+  "hi": 0.5484949832775919,
+  "fa": 0.05962059620596206,
+  "auroc": 0.9273122305996113
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.07023411371237458,
+  "lo": 0.043478260869565216,
+  "hi": 0.10033444816053512,
+  "fa": 0.024777390631049168,
+  "auroc": 0.6602276008426591
+ },
+ "latency_ms": 4.635079999388836,
+ "kept": false,
+ "vs": "R9",
+ "base": null,
+ "note": null
+}

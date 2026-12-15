@@ -1,0 +1,34 @@
+2026-12-12T00:02:39Z x86_64 s12000 start
+2026-12-12T00:02:39Z aarch64le s13000 start
+2026-12-12T00:10:41Z x86_64 s12000 end: trials: 1200  fail lines: 0
+2026-12-12T00:10:41Z x86_64 s12001 start
+2026-12-12T00:10:42Z aarch64le s13000 end: trials: 1200  fail lines: 0
+2026-12-12T00:10:42Z aarch64le s13001 start
+2026-12-12T00:16:43Z x86_64 s12001 end: trials: 1200  fail lines: 0
+2026-12-12T00:16:43Z x86_64 s12002 start
+2026-12-12T00:16:44Z aarch64le s13001 end: trials: 1200  fail lines: 0
+2026-12-12T00:16:44Z aarch64le s13002 start
+2026-12-12T00:22:46Z x86_64 s12002 end: trials: 1200  fail lines: 0
+2026-12-12T00:22:46Z x86_64 s12003 start
+2026-12-12T00:22:46Z aarch64le s13002 end: trials: 1200  fail lines: 0
+2026-12-12T00:22:46Z aarch64le s13003 start
+2026-12-12T00:28:48Z aarch64le s13003 end: trials: 1200  fail lines: 0
+2026-12-12T00:28:48Z aarch64le s13004 start
+2026-12-12T00:30:48Z x86_64 s12003 end: trials: 1200  fail lines: 0
+2026-12-12T00:30:48Z x86_64 s12004 start
+2026-12-12T00:34:50Z aarch64le s13004 end: trials: 1200  fail lines: 0
+2026-12-12T00:34:50Z aarch64le s13005 start
+2026-12-12T00:36:50Z x86_64 s12004 end: trials: 1200  fail lines: 0
+2026-12-12T00:36:50Z x86_64 s12005 start
+2026-12-12T00:42:52Z x86_64 s12005 end: trials: 1200  fail lines: 0
+2026-12-12T00:42:52Z x86_64 s12006 start
+2026-12-12T00:45:51Z aarch64le s13005 STALLED (ssh silent): rebooting the guest
+2026-12-12T00:46:09Z aarch64le s13005 end: 
+2026-12-12T00:46:09Z aarch64le s13006 start
+2026-12-12T00:48:54Z x86_64 s12006 end: trials: 1200  fail lines: 0
+2026-12-12T00:48:54Z x86_64 s12007 start
+2026-12-12T00:52:11Z aarch64le s13006 end: trials: 1200  fail lines: 0
+2026-12-12T00:52:11Z aarch64le s13007 start
+2026-12-12T00:56:56Z x86_64 s12007 end: trials: 1200  fail lines: 0
+2026-12-12T00:58:13Z aarch64le s13007 end: trials: 1200  fail lines: 0
+2026-12-12T00:58:13Z DONE

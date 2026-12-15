@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<!-- Copyright 2026 Ikram Shah. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="img/mascot-idle.svg">
+<meta property="og:title" content="Takt: the robot's AI says &quot;done&quot;, Takt makes sure the cell agrees">
+<meta property="og:description" content="AI-driven robots sometimes say a step is done when it isn't. Takt runs on QNX 8.0 and lets a step count only when the cell's own sensors confirm it. Try nine failures with Takt on and off, in your browser.">
+<title>Takt: the robot's AI says "done", Takt makes sure the cell agrees</title>
+<meta name="description" content="AI-driven robots sometimes say a step is done when it isn't. Takt runs on the cell's QNX 8.0 computer and lets a step count only when the cell's own sensors confirm it. Try it in your browser with Takt's real decision code.">
+<link rel="preload" href="fonts/IBMPlexSans-Bold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<!-- LINKS: the code link is data-repo below. VIDEO: paste the YouTube URL into data-video-link below.
+     Every link marked data-video-link or data-repo-link stays hidden while its URL is empty, so the page never shows a dead link. -->
+<body data-repo="https://github.com/ikram-shah/takt" data-video-link="">
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top"><span class="mc"><img id="mascot" src="img/mascot-idle.svg" alt=""></span>Takt</a>
+    <nav class="links" aria-label="Parts of this page">
+      <a href="#problem" data-spy="problem">The problem</a>
+      <a href="#how" data-spy="how">How it works</a>
+      <a href="#qnx-why" data-spy="qnx-why">Why QNX</a>
+      <a href="#proof" data-spy="proof">Proof</a>
+      <a href="#try" data-spy="try">Try it</a>
+    </nav>
+    <span class="here" id="here" aria-hidden="true"></span>
+    <a class="gh" href="#" data-repo-link hidden><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+    <button class="btn primary sm" type="button" data-demo>See it catch a miss</button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero wrap">
+  <div class="pills"><span class="pill qnx">Runs on QNX 8.0</span><span class="pill go">Try it in your browser</span></div>
+  <h1>The robot's AI says “done”. Takt makes sure the cell agrees before the next station.</h1>
+  <p class="lead">Factories are starting to let AI models drive their robots. The AI decides when a step is finished, and sometimes it's wrong: a connector not pushed all the way in, a part not quite in place. Takt is a small program on the robot cell's QNX computer that doesn't take the AI's word for it. A step only counts once the cell's own sensors confirm it.</p>
+
+  <ul class="three" aria-label="What Takt decides after every step">
+    <li class="t-commit"><span class="mc"><img src="img/mascot-commit.svg" alt=""></span><span><b>Confirmed?</b> The part moves on.</span></li>
+    <li class="t-recover"><span class="mc"><img src="img/mascot-recover.svg" alt=""></span><span><b>Failed?</b> The robot tries again, at the same station.</span></li>
+    <li class="t-hold"><span class="mc"><img src="img/mascot-hold.svg" alt=""></span><span><b>Not sure?</b> The line stops and a person is called.</span></li>
+  </ul>
+
+  <div class="row cta">
+    <button class="btn primary lg" type="button" data-demo>See it catch a miss</button>
+    <a class="btn lg" href="#problem">Walk me through it</a>
+    <a class="btn lg" href="#" data-video-link hidden target="_blank" rel="noopener">▶ Watch the 3-minute video</a>
+  </div>
+  <p class="links-row"><a href="#" data-repo-link hidden>Code on GitHub: build it, run it on QNX, and see the source behind each number →</a></p>
+
+  <div class="vs" aria-label="The same mistake on a car door line, with Takt off and with Takt on">
+    <article class="side off">
+      <div class="side-h"><span class="pill alert">Without Takt</span><h2>Found at the end of the line.</h2></div>
+      <div class="shot"><img src="img/line-off-1600.webp" srcset="img/line-off-900.webp 900w, img/line-off-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 560px" width="1600" height="821" alt="Illustration: four robots on a car door line. The connector fitted at station 2 is short of its seat, the end-of-line test shows FAIL, and a person comes to take the door for rework."></div>
+      <ol class="beats">
+        <li><span class="st">ST 2</span>A connector goes in, but not all the way. The AI says “done”.</li>
+        <li><span class="st">ST 4</span>A panel is bolted on over it.</li>
+        <li class="end"><span class="st">END</span>The final test fails. The door goes back for rework.</li>
+      </ol>
+    </article>
+    <article class="side on">
+      <div class="side-h"><span class="pill go">With Takt</span><h2>Caught at station 2, before the part moves on.</h2></div>
+      <div class="shot"><img src="img/line-on-1600.webp" srcset="img/line-on-900.webp 900w, img/line-on-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 560px" width="1600" height="821" alt="Illustration: the same line with Takt. The connector at station 2 is seated and the end-of-line test shows PASS."></div>
+      <ol class="beats">
+        <li><span class="st">ST 2</span>The cell's force sensor shows the connector isn't seated.</li>
+        <li><span class="st">ST 2</span>Takt says retry. The robot pushes it home.</li>
+        <li class="end"><span class="st">END</span>The final test passes.</li>
+      </ol>
+    </article>
+  </div>
+  <p class="foot-note">Illustrations from our video.</p>
+</section>
+
+<!-- the problem -->
+<section class="sec wrap" id="problem">
+  <span class="pill alert">The problem</span>
+  <h2>“Right most of the time” isn't good enough on a production line.</h2>
+  <p class="sub">On an assembly line, every station gets a fixed time per part, called the takt time (that's where the name comes from). If a step goes wrong and nobody notices, the next stations build on top of it, and the mistake turns up at the end of the line, or at the customer.</p>
+
+  <div class="gap card">
+    <p class="gap-h">How far a learned robot still has to go</p>
+    <div class="g-nums">
+      <div><b>96%</b><span>success reported for a humanoid robot pilot sorting parts at two car plants, November 2026 (number of attempts not published)</span></div>
+      <div class="neg"><b>40,000</b><span>misses per million parts at a 96% success rate (our arithmetic)</span></div>
+      <div class="pos"><b>22</b><span>misses per million parts when people pick parts at a car maker (Fager et al., 2021)</span></div>
+    </div>
+    <div class="g-bars" aria-hidden="true">
+      <div class="gb"><span class="gl">Robot pilot</span><span class="gt"><i class="neg" style="width:100%"></i></span><span class="gv">40,000</span></div>
+      <div class="gb"><span class="gl">People</span><span class="gt"><i class="pos" style="width:.06%"></i></span><span class="gv">22</span></div>
+    </div>
+    <p class="small">Misses per million parts. These come from different tasks, so it isn't a like-for-like comparison. It shows the size of the gap.</p>
+  </div>
+
+  <p class="bridge">Better AI will shrink that gap, but it won't close it overnight. Until it does, each miss has to be caught at the station where it happened, before the part moves on. That's Takt's job.</p>
+  <p class="bridge">Takt doesn't spot misses itself. The cell's checker does that, and Takt makes sure the checker's verdict is the one that counts. When the checker can't tell, Takt stops and calls a person. So we measure two things separately, under Proof: whether anything gets past Takt, and how often the checker spots a real miss.</p>
+
+  <div class="trio">
+    <figure class="voice card">
+      <blockquote cite="https://spectrum.ieee.org/humanoid-robot-scaling">“But the reality of the situation is that currently AI is not robust enough to meet the requirements of the market.”</blockquote>
+      <figcaption>Melonee Wise, former chief product officer at Agility Robotics, in <a href="https://spectrum.ieee.org/humanoid-robot-scaling" rel="noopener">IEEE Spectrum</a>, September 2025</figcaption>
+    </figure>
+    <div class="fact card"><span class="pill qnx">Who it's for</span><p>Companies that build robot cells and put AI-driven robots into them, on QNX, and need to show their customer exactly what the AI is and isn't allowed to decide.</p></div>
+    <div class="fact card"><span class="pill hold">Why now</span><p>The EU Machinery Regulation 2023/1230 applies from 20 January 2027. For machines whose control system learns and changes its own behaviour, it asks for data on its safety-related decisions to be recorded, and for the machine to stay correctable at all times (Annex III, section 1.2.1). Takt's record and operator-only release fit that kind of rule, though Takt itself isn't certified.</p></div>
+  </div>
+</section>
+
+<!-- how it works -->
+<section class="sec band" id="how">
+  <div class="wrap">
+  <span class="pill go">How it works</span>
+  <h2>After every step, Takt asks one question: did it really work?</h2>
+
+  <ol class="steps3">
+    <li><span class="n">1</span><div><b>The robot's AI does a step</b><p>It reports “done”. Takt doesn't count that as proof.</p></div></li>
+    <li><span class="n">2</span><div><b>The cell checks its own sensors</b><p>A checker reads force, position or a camera and says: it worked, it failed, or it can't tell.</p></div></li>
+    <li><span class="n">3</span><div><b>Takt decides what happens next</b><p>By fixed rules, with a time limit and a set number of retries for each station.</p></div></li>
+  </ol>
+
+  <div class="flow card">
+    <div class="f-in">
+      <span class="f-l">after each step</span>
+      <span class="pill check big">Did it work?</span>
+      <span class="f-s">answered by the cell's own sensors, not the AI</span>
+      <span class="sens"><span class="pill check">force</span><span class="pill check">position</span><span class="pill check">camera</span></span>
+    </div>
+    <svg class="fan" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150 C50 150 50 50 100 50" stroke="#10A37F"/><path d="M0 150 L100 150" stroke="#E8930C"/><path d="M0 150 C50 150 50 250 100 250" stroke="#E5484D"/></svg>
+    <ul class="outs">
+      <li class="o commit"><span class="mc"><img src="img/mascot-commit.svg" alt=""></span><b>COMMIT</b><span>Yes, and the sensor reading is fresh. The part moves on.</span></li>
+      <li class="o recover"><span class="mc"><img src="img/mascot-recover.svg" alt=""></span><b>RECOVER</b><span>No, but there's time and a retry left. The robot tries again at the same station.</span></li>
+      <li class="o hold"><span class="mc"><img src="img/mascot-hold.svg" alt=""></span><b>HOLD</b><span>Can't tell, no evidence, or out of time. The line stops and a person is called.</span></li>
+    </ul>
+  </div>
+
+  <div class="rule card">
+    <p class="r1">Checking a step isn't new.</p>
+    <p class="r2">What Takt adds: no step counts until the checker agrees, and the AI can't overrule it.</p>
+  </div>
+
+  <h3 class="h-mini">Who is allowed to do what</h3>
+  <ol class="roles">
+    <li><span class="pill qnx">Robot's AI</span><span>Does the steps. Can't mark a step as done, and can't restart a stopped line.</span></li>
+    <li><span class="pill check">Cell's checker</span><span>The only one allowed to say whether a step worked.</span></li>
+    <li class="me"><span class="pill go">Takt</span><span>Makes the call, keeps the clock and the retry count, and records every decision.</span></li>
+    <li><span class="pill hold">A person</span><span>Called every time the line stops. Only an operator can restart it.</span></li>
+  </ol>
+
+  <div class="refuse card">
+    <p class="r-text"><b>What if the AI tries to cheat?</b>In test case 9 below, the line is stopped and the AI tries to restart it by itself. Takt refuses. When the operator does it, it works.</p>
+    <pre class="r-log" aria-label="The AI's restart is refused, the operator's is accepted"><span>AI        restart the line   </span><span class="chip REFUSED">REFUSED</span>
+<span>Operator  restart the line   </span><span class="chip RELEASED">RELEASED</span></pre>
+  </div>
+
+  <details class="more">
+    <summary>How Takt reads the checker's score</summary>
+    <div class="more-body">
+      <p>The checker gives a score from 0 (surely failed) to 1 (surely worked).</p>
+      <figure class="scale" aria-label="The checker's score from 0 to 1. At 0.2 or below the step failed: retry if time and a retry are left, otherwise stop. Between 0.2 and 0.8: stop and call a person. At 0.8 or above, with a fresh reading: move on.">
+        <div class="sc-bar">
+          <span class="z rec"><b>Failed</b><em>retry, or stop</em></span>
+          <span class="z hld"><b>Can't tell</b><em>stop, call a person</em></span>
+          <span class="z com"><b>Worked</b><em>move on</em></span>
+        </div>
+        <div class="sc-ticks"><span style="--x:0%">0</span><span style="--x:20%">0.2</span><span style="--x:80%">0.8</span><span style="--x:100%">1</span></div>
+      </figure>
+      <p>A missing or old sensor reading means stop, whatever the score. These cut-offs are the demo cell's settings. For the real robot recordings, they were chosen on a separate set of recordings, not the sealed test set.</p>
+    </div>
+  </details>
+  </div>
+</section>
+
+<!-- why QNX -->
+<section class="sec wrap" id="qnx-why">
+  <span class="pill qnx">Why QNX</span>
+  <h2>Takt has to keep working even when the AI doesn't.</h2>
+  <p class="sub">On QNX, Takt runs as its own program with its own protected memory, separate from the AI. The AI can only send it messages. Whether the AI freezes, lies or crashes, or Takt itself is killed, the step ends up stopped, never passed.</p>
+
+  <div class="qbox card" role="img" aria-label="On QNX 8.0 the robot's AI and Takt run as separate programs, each with its own protected memory. The AI and the checker send messages to Takt, which is a QNX resource manager at /dev/takt. Takt's reply is the decision: commit, recover or hold. A kernel timer checks that the AI keeps checking in; if it stops, Takt holds.">
+    <div class="q-top"><b>QNX 8.0</b><span>two separate programs, each with its own protected memory</span></div>
+    <div class="q-in">
+      <div class="q-ai"><b>Robot's AI</b><span>a learned model, which can freeze or crash</span><code>sends: step started · “I'm alive”</code><span class="q-no">Can't say a step worked. Can't restart a stopped line.</span></div>
+      <div class="q-pipe" aria-hidden="true">
+        <span class="q-a r"><i>step</i></span>
+        <span class="q-lock"></span>
+        <span class="q-a l"><i>decision</i></span>
+      </div>
+      <div class="q-takt">
+        <span class="mc"><img src="img/mascot-check.svg" alt=""></span>
+        <b>Takt <code>/dev/takt</code></b><span>a QNX resource manager</span>
+        <code class="reply">answers: COMMIT · RECOVER · HOLD</code>
+        <span class="q-timer">kernel timer: if the AI stops checking in <em>HOLD</em></span>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="h-mini">The five QNX features Takt relies on</h3>
+  <ul class="mech">
+    <li><span class="pill qnx">Resource manager</span><span>Takt shows up as a device, <code>/dev/takt</code>. Every step goes through it.</span></li>
+    <li><span class="pill qnx">Message passing</span><span>The AI sends a step and waits for Takt's answer. A crashed AI can't skip the answer.</span></li>
+    <li><span class="pill check">Security policy</span><span>Only the checker may say a step worked. Takt asks QNX's security policy on every verdict, release and rule change, and the policy goes by each program's security type, not its user, so even root, the all-powerful admin, can't change Takt's rules.</span></li>
+    <li><span class="pill qnx">Kernel timer</span><span>The AI has to check in regularly. If it freezes, the timer fires and the step is stopped.</span></li>
+    <li><span class="pill recover">Launch manager</span><span>If Takt itself dies, it restarts with the line stopped, until an operator restarts it.</span></li>
+  </ul>
+  <p class="small">If Takt goes quiet, the cell controller also stops the line on its own. Every decision goes into a record where each entry is chained to the one before it, so changing any entry shows. You can test that yourself in “Try it”.</p>
+
+  <details class="more">
+    <summary>Isn't this already done?</summary>
+    <div class="more-body">
+      <p>Parts of it are. Checkers that tell whether a step worked exist, and any of them can be Takt's checker. Safety controllers stop dangerous motion, and runtime monitors limit what a learned controller may command. Neither decides whether a learned step actually got its result.</p>
+      <p><b>Takt changes who gets the last word.</b> The checker's verdict is enforced by a separate QNX program the AI can't change, with a retry limit and a deadline for each station.</p>
+    </div>
+  </details>
+</section>
+
+<!-- proof -->
+<section class="sec band" id="proof">
+  <div class="wrap">
+  <span class="pill check">Proof</span>
+  <h2>We tried hard to break it.</h2>
+  <p class="sub">Two questions matter. Can anything get a bad step past Takt? And how good is the checker at spotting a real miss? Here is what we measured, and where it falls short.</p>
+  <p class="realsim"><span><b>Real</b> Takt's own code on QNX 8.0 (in virtual machines), and recordings from a real robot for the checker.</span><span><b>Simulated</b> The robot's AI and the cell controller.</span></p>
+
+  <div class="boards">
+    <div class="board card">
+      <div class="b-h"><span class="pill qnx">Takt on QNX 8.0</span><h3>Can anything get a bad step past Takt?</h3></div>
+      <p class="b-how">We ran Takt on QNX 8.0 in virtual machines, on Intel and ARM, and attacked it with our own fault and attack sets.</p>
+      <ul class="big">
+        <li><b>150,244</b><span>faults injected into the AI, its connection to Takt, or its checker</span><em class="z0">0 bad results</em></li>
+        <li><b>160,800</b><span>times we killed, froze or cut off Takt itself</span><em class="z0">line never moved on</em></li>
+        <li><b>2,400</b><span>tries to change Takt's rules as a normal user, and 2,400 more as root</span><em class="z0">0 worked</em></li>
+        <li><b>9</b><span>test cases with known right answers. All 9 match in your browser. On QNX, all 9 end safely, and 8 match exactly. The ninth is a step that runs past its time limit: on QNX the kernel timer stops the line first, so Takt turns the late result away instead of stopping the line itself. Either way, the step doesn't go through.</span><em class="zq">QNX: all 9 safe</em></li>
+      </ul>
+      <p class="src">Under our own test conditions. Each number traces to a row in CLAIMS.md: Q1, Q11, Q6, A2.</p>
+    </div>
+
+    <div class="board card">
+      <div class="b-h"><span class="pill check">The checker</span><h3>How often does the checker spot a real miss?</h3></div>
+      <p class="b-how">The checker is the part that reads sensor data and says whether a step worked. We tested it on recordings from a real robot, kept sealed until the final test so we couldn't tune to them.</p>
+      <div class="real">
+        <p class="hit">caught about 6 in 10 misses</p>
+        <div class="pbar"><i style="width:61.5%"></i></div>
+        <span class="lab2">40 of 65 failed steps caught · 1 of 24 good steps wrongly flagged</span>
+        <span class="pill recover">Not factory grade yet. Improving it is our next step.</span>
+        <p class="b-why">Takt is built for a checker that isn't perfect: when it can't tell, Takt stops and calls a person instead of guessing.</p>
+      </div>
+      <details class="more inner">
+        <summary>Why we don't lead with our simulation results</summary>
+        <div class="more-body">
+          <p>In simulation, the checker caught 2,279 of 2,400 failed inserts (95%) and wrongly flagged 41 of 6,000 good ones (0.7%). On real data, the same sensor did no better than a coin toss (AUC 0.41). So we now use simulation only to choose which sensor to try, and quote real recordings for how well it works.</p>
+        </div>
+      </details>
+      <p class="src">CLAIMS.md rows R1, S1, S2.</p>
+    </div>
+  </div>
+
+  <div class="two">
+    <details class="more" open data-fold-phone>
+      <summary>What we got wrong</summary>
+      <div class="more-body">
+        <p>Simulation looked excellent and fell apart on real data, as above. Since then we seal part of every real dataset before any tuning, and only those sealed results count.</p>
+        <p>Our own kill test found that if Takt restarted while the line was stopped, it came back idle, so the AI could have moved the cell. Fixed: Takt now always comes back with the line stopped.</p>
+      </div>
+    </details>
+    <details class="more" open data-fold-phone>
+      <summary>What these tests don't show</summary>
+      <div class="more-body">
+        <ul class="limits">
+          <li>The robot's AI and the cell controller are simulated. The checker ran on real recordings, not live sensors.</li>
+          <li>The checker is the weak part. When it can't tell, Takt stops for a person.</li>
+          <li>Takt isn't a safety system. Safety stays with the cell's own safety controller.</li>
+          <li>The record file has one known weak spot: an AI running as root that already has the record's disk open can damage the file. Takt keeps its own copy, which stays intact, so the damage shows.</li>
+          <li>No timing figures: the QNX licence doesn't allow publishing performance results.</li>
+        </ul>
+        <p class="next-up"><b>Next:</b> run the checker on live sensors in a real cell, and raise how many real misses it catches toward factory grade.</p>
+      </div>
+    </details>
+  </div>
+  </div>
+</section>
+
+<!-- try it -->
+<section class="band try" id="try">
+  <div class="wrap">
+    <span class="pill go">Try it yourself</span>
+    <h2>Make Takt decide, right here in your browser.</h2>
+    <p class="sub">Nothing to install. Every decision below comes from Takt's real decision code (the same C code that runs on QNX), compiled to run in your browser. The robot cell around it is simulated.</p>
+
+    <div id="coreBanner"></div>
+
+    <div class="h-row"><p class="h-mini">Here's what you can do. Pick one:</p><a href="#" data-repo-link hidden>Or read the code on GitHub →</a></div>
+    <nav class="tabs" role="tablist" aria-label="Ways to try it">
+      <button role="tab" aria-selected="true" data-tab="try"><i>1</i><span>Watch a mistake, with and without Takt<small>Pick one of 9 test cases and play it both ways</small></span></button>
+      <button role="tab" aria-selected="false" data-tab="own"><i>2</i><span>Play the robot and try to cheat<small>Send the messages yourself and try to get a bad step through</small></span></button>
+      <button role="tab" aria-selected="false" data-tab="replay"><i>3</i><span>Tamper with a real QNX record<small>Check a recorded run, change one byte, check again</small></span></button>
+      <button role="tab" aria-selected="false" data-tab="qnx"><i>4</i><span>Run it on QNX yourself<small>One command, with your own free QNX licence</small></span></button>
+    </nav>
+
+    <!-- 1: scenarios -->
+    <section class="panel on" id="p-try" role="tabpanel">
+      <ol class="guide" id="guide" aria-label="How to use this">
+        <li data-g="pick"><span class="gn">1</span><span><b>Pick a test case</b> from the list. We've picked one for you.</span></li>
+        <li data-g="off"><span class="gn">2</span><span><b>Press Play with Takt off.</b> This is a normal cell that trusts the AI.</span></li>
+        <li data-g="on"><span class="gn">3</span><span><b>Switch Takt on and press Play again.</b> Compare what gets through.</span></li>
+      </ol>
+      <div class="grid">
+        <div>
+          <p class="list-h">9 test cases</p>
+          <div class="list" id="scenarioList"></div>
+          <div class="row"><button class="btn" id="runAll">Check all 9 against the right answers</button></div>
+          <div id="allResult"></div>
+        </div>
+        <div class="card stagecard">
+          <div class="stage">
+            <span class="mc"><img id="stageMascot" src="img/mascot-idle.svg" alt=""></span>
+            <div>
+              <h3 id="scTitle">Pick a test case</h3>
+              <p class="shows" id="scShows">Each one sends Takt the same messages the AI and the checker send on QNX.</p>
+              <div id="scNote"></div>
+              <div class="controls">
+                <div class="seg" role="group" aria-label="Takt on or off"><button id="tOn" aria-pressed="true">Takt on</button><button id="tOff" aria-pressed="false">Takt off</button></div>
+                <button class="btn primary" id="play" disabled>▶ Play</button><button class="btn" id="stepBtn" disabled>Next step</button>
+              </div>
+              <div id="offNote"></div><div id="startHint"></div>
+            </div>
+          </div>
+          <div class="caption" id="caption" aria-live="polite"></div>
+          <div id="cmp"></div>
+          <div class="tscroll"><table class="t" id="scTable"><thead><tr><th>Time</th><th>What happened</th><th id="hDec">Takt's answer</th><th id="hWhy">Why</th><th id="hExp">Right answer?</th></tr></thead><tbody></tbody></table></div>
+          <div id="opTry"></div>
+          <div id="contract"></div>
+          <div id="dial" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2: free play -->
+    <section class="panel" id="p-own" role="tabpanel">
+      <div class="card">
+        <div class="stage">
+          <span class="mc"><img id="ownMascot" src="img/mascot-idle.svg" alt=""></span>
+          <div>
+            <h3>Play the robot and try to cheat</h3>
+            <p class="shows">You send the messages yourself: as the AI, as the checker, or by letting time pass. Your goal: get a step to count without the checker saying it worked.</p>
+            <ol class="how">
+              <li>Press <b>AI: start a step</b>.</li>
+              <li>Pick what the checker reports, or press <b>Wait 1 second</b> and send nothing.</li>
+              <li>If the line stops, try <b>AI: restart the line</b>. Then try the operator's button.</li>
+            </ol>
+            <div class="row"><span class="clock">clock <span id="clock">0.0</span> s</span><span class="clock">retries left <span id="retries">-</span></span><span class="clock">line <span id="lineState">idle</span></span></div>
+          </div>
+        </div>
+        <div class="pads">
+          <div class="pad"><p class="pad-h">You are the AI</p>
+            <button class="btn" data-ev="begin">AI: start a step</button>
+            <button class="btn" data-ev="hb">AI: “I'm alive”</button>
+            <button class="btn" data-ev="dup">Send the last result again</button>
+            <button class="btn" data-ev="relai">AI: restart the line</button>
+          </div>
+          <div class="pad"><p class="pad-h">You are the checker</p>
+            <button class="btn" data-ev="ok">Checker: it worked</button>
+            <button class="btn" data-ev="fail">Checker: it failed</button>
+            <button class="btn" data-ev="unsure">Checker: can't tell</button>
+            <button class="btn" data-ev="noev">Checker: no evidence</button>
+            <button class="btn" data-ev="stale">Checker: worked, old reading</button>
+          </div>
+          <div class="pad"><p class="pad-h">Time</p>
+            <button class="btn" data-ev="wait">Wait 1 second</button>
+            <button class="btn" data-ev="reset">Start over</button>
+          </div>
+        </div>
+        <div id="opOwn"></div>
+        <div class="tscroll"><table class="t" id="ownTable"><thead><tr><th>Time</th><th>You sent</th><th>Takt's answer</th><th>Why</th><th>Retries left</th></tr></thead><tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <!-- 3: replay -->
+    <section class="panel" id="p-replay" role="tabpanel">
+      <div class="card">
+        <h3>Tamper with a real record from QNX 8.0</h3>
+        <p class="shows">Takt writes every decision into a record. Each entry carries a fingerprint (a SHA-256 hash) of the entry before it, so changing any entry breaks the chain from that point on.</p>
+        <ol class="how">
+          <li>Press <b>Check the record</b>. Every link should check out.</li>
+          <li>Press <b>Change one byte</b> to alter one entry in your browser's copy.</li>
+          <li>Press <b>Check the record</b> again. The break shows exactly where.</li>
+        </ol>
+        <p class="shows src-line" id="runSource">Loading the run…</p>
+        <div class="row">
+          <button class="btn primary" id="verify" disabled>Check the record</button>
+          <label class="row">Entry to change <input id="tamperAt" type="number" min="0" value="3" class="num"></label>
+          <button class="btn" id="tamper" disabled>Change one byte</button>
+          <button class="btn" id="untamper" disabled>Undo</button>
+        </div>
+        <div id="verifyOut"></div>
+        <div class="tscroll"><table class="t" id="runTable"><thead><tr><th>#</th><th>Time</th><th>Event</th><th>Decision</th><th>Why</th><th>Link</th></tr></thead><tbody></tbody></table></div>
+        <p class="foot" id="chainHow"></p>
+      </div>
+    </section>
+
+    <!-- 4: QNX -->
+    <section class="panel" id="p-qnx" role="tabpanel">
+      <div class="card">
+        <h3>Run the same test cases on QNX 8.0</h3>
+        <p class="shows">One script builds Takt with your own QNX tools, starts QNX 8.0 in a virtual machine, runs all 9 test cases against <code>/dev/takt</code>, and checks each answer against the same right answers as this page.</p>
+        <div class="need">
+          <p class="need-h">You'll need</p>
+          <ul>
+            <li>The free QNX SDP 8.0 non-commercial licence, installed (the commands below assume <code>~/qnx800</code>)</li>
+            <li>QEMU, which runs the QNX virtual machine</li>
+            <li>git</li>
+          </ul>
+        </div>
+        <p class="need-h">Then</p>
+<pre class="cmd" id="qnxCmd"><span id="cloneLine">git clone <span class="ph">[link to the Takt code]</span> takt</span> && cd takt
+source ~/qnx800/qnxsdp-env.sh
+./judge.sh            # build, start QNX, run the 9 cases, compare
+./story.sh            # optional: play one recorded story on QNX</pre>
+        <p class="shows"><b>What you should see:</b> one PASS or FAIL line per test case, then the summary “8/9 scenarios match on QNX 8.0”. The ninth ends safely too: it's the out-of-time case explained under Proof, where QNX's kernel timer holds the step first. The step doesn't go through either way, and the output says why. <code>./story.sh</code> includes the AI trying to say its own step worked, as root, and being refused.</p>
+        <div class="note">Why there's no ready-made QNX image to download: QNX's non-commercial licence lets you demonstrate your system “provided that you do not leave copies with those who are not already licensed by QNX”. So the script builds the image on your machine, from your own free SDP. We don't publish timing output: the licence doesn't allow publishing performance results.</div>
+      </div>
+    </section>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap footer">
+  <div class="f-row">
+    <span class="brand sm"><span class="mc"><img src="img/mascot-idle.svg" alt=""></span>Takt</span>
+    <span>Apache-2.0</span>
+    <a href="#" data-repo-link hidden>Code on GitHub</a>
+    <a href="#" data-video-link hidden target="_blank" rel="noopener">Video</a>
+  </div>
+  <p class="foot" id="coreFoot"></p>
+</footer>
+
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/landing.js"></script>
+</body>
+</html>

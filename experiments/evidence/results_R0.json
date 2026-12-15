@@ -1,0 +1,32 @@
+{
+ "round": "R0",
+ "change": "baseline: logistic regression on F/T window stats + verb",
+ "why": "simplest checker, F/T is the contact signal",
+ "cfg": {
+  "model": "logit",
+  "groups": [
+   "ft"
+  ]
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.14715719063545152,
+  "lo": 0.10702341137123746,
+  "hi": 0.18729096989966554,
+  "fa": 0.03368176538908246,
+  "auroc": 0.7263610667640359
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.08695652173913043,
+  "lo": 0.056856187290969896,
+  "hi": 0.12040133779264214,
+  "fa": 0.034068912117692605,
+  "auroc": 0.6764761101982735
+ },
+ "latency_ms": 0.6933880003998638,
+ "kept": true,
+ "vs": "-",
+ "base": null,
+ "note": null
+}

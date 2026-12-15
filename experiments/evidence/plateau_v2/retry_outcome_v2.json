@@ -1,0 +1,62 @@
+{
+ "SIMULATION sealed v2": {
+  "1%": {
+   "p": 0.2,
+   "catch": 0.9985,
+   "fa": 0.1562,
+   "pass_indep": 0.4,
+   "pass_pessimistic": 0.5,
+   "false_stops": 125.0,
+   "no_checker": 200.0
+  },
+  "5%": {
+   "p": 0.2,
+   "catch": 0.999,
+   "fa": 0.2474,
+   "pass_indep": 0.2,
+   "pass_pessimistic": 0.4,
+   "false_stops": 197.9,
+   "no_checker": 200.0
+  }
+ },
+ "DROID sealed v2, 4 labs per-cell": {
+  "1%": {
+   "p": 0.311,
+   "catch": 0.1589,
+   "fa": 0.0164,
+   "pass_indep": 274.9,
+   "pass_pessimistic": 293.7,
+   "false_stops": 11.3,
+   "no_checker": 311.5
+  },
+  "5%": {
+   "p": 0.311,
+   "catch": 0.3709,
+   "fa": 0.059,
+   "pass_indep": 218.6,
+   "pass_pessimistic": 251.4,
+   "false_stops": 40.6,
+   "no_checker": 311.5
+  }
+ },
+ "REASSEMBLE dev, B0 (no operator signal)": {
+  "1%": {
+   "p": 0.106,
+   "catch": 0.7405,
+   "fa": 0.0105,
+   "pass_indep": 29.7,
+   "pass_pessimistic": 43.1,
+   "false_stops": 9.3,
+   "no_checker": 106.0
+  },
+  "5%": {
+   "p": 0.106,
+   "catch": 0.8397,
+   "fa": 0.0601,
+   "pass_indep": 18.5,
+   "pass_pessimistic": 27.9,
+   "false_stops": 53.7,
+   "no_checker": 106.0
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "hypothesis": "Early and place failures leave the gripper still moving after the step ends (fingers closing on nothing after a missed pick, opening or slipping after a bad place). The change in gripper position in the 1 s after the step is not in r2 (r3's end-state inputs had the post-step gripper MEAN, learned inside the model, and drifted).",
+ "change": "R: add a non-learned layer P = |robust z| of the post-step gripper position change vs good runs of the same verb (experiments/probes/p_layer.py), max-fused with L. H unchanged.",
+ "R": {
+  "model": "unchanged from r2",
+  "layers": [["L", 1.0], ["P", 1.0]]
+ },
+ "probe_evidence_dev_only": "experiments/probes/RESULTS.md: dev 5% job FA, L 207/299 at 61/1133 good chains -> L+P 221/299 at 42/1133; paired chain bootstrap delta catch +4.6 pts [0.7, 8.7], delta FA -1.7 pts [-2.9, -0.4]."
+}

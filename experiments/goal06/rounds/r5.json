@@ -1,0 +1,47 @@
+{
+ "hypothesis": "r4 (per-verb ranking) found the failures (238/299, place 10/11) but its cut, set on training parts, flagged 11% of good chains on new parts; r3 and goal02 show the same drift. Setting the cut at half the target on the training chains should bring realised false alarms on new parts under 5% and keep most of r4's catch.",
+ "change": "Branch from r4: chain-level cut calibrated at 0.5 x target on the training folds (2.5% for the 5% point). Fixed in advance, no other margin tried. H unchanged. Judged against the current best (r2).",
+ "R": {
+  "model": {
+   "fuse": [
+    {
+     "groups": [
+      "ft",
+      "grip"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    },
+    {
+     "groups": [
+      "jointvel",
+      "joint"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    }
+   ]
+  },
+  "layers": [
+   [
+    "L",
+    1.0
+   ]
+  ],
+  "pct_by_verb": true,
+  "cut_margin": 0.5
+ },
+ "H": {
+  "model": "indomain",
+  "groups": [
+   "ft",
+   "joint"
+  ]
+ }
+}

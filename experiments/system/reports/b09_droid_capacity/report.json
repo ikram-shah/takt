@@ -1,0 +1,2733 @@
+{
+ "batch": "b09_droid_capacity",
+ "datasets": {
+  "droid:CLVR": {
+   "n_configs": 3,
+   "data_sha": "2db3e853fe8fa6d8575262f31e10b52afc23bcca916422337da5a7bbb6559b3c",
+   "split_sha": "4f1be614773fd9c75237e1673e561588326b139e6f81a59b0d88a551dd74d2a2",
+   "looks_used": 2,
+   "looks_allowed": 3,
+   "incumbent": {
+    "config": {
+     "features": [
+      "x"
+     ],
+     "model": "bag5",
+     "cut": "global"
+    },
+    "config_sha": "2d637e13c274a004",
+    "is_batch_baseline": false,
+    "val": {
+     "1%": {
+      "caught": 53,
+      "n_fail": 113,
+      "flagged": 1,
+      "n_good": 118,
+      "catch_ci": [
+       0.3796,
+       0.5605
+      ],
+      "fa_ci": [
+       0.0015,
+       0.0464
+      ],
+      "by_type": {
+       "none": [
+        53,
+        113
+       ]
+      }
+     },
+     "5%": {
+      "caught": 72,
+      "n_fail": 113,
+      "flagged": 2,
+      "n_good": 118,
+      "catch_ci": [
+       0.5454,
+       0.72
+      ],
+      "fa_ci": [
+       0.0047,
+       0.0597
+      ],
+      "by_type": {
+       "none": [
+        72,
+        113
+       ]
+      }
+     }
+    },
+    "escapes": {
+     "1%": {
+      "cycles": 231,
+      "escapes_lo": 60,
+      "escapes_hi": 113,
+      "per_1000_lo": 259.7,
+      "per_1000_hi": 489.2,
+      "no_checker_per_1000": 489.2,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     },
+     "5%": {
+      "cycles": 231,
+      "escapes_lo": 41,
+      "escapes_hi": 113,
+      "per_1000_lo": 177.5,
+      "per_1000_hi": 489.2,
+      "no_checker_per_1000": 489.2,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     }
+    },
+    "shuffled": {
+     "auc": 0.4713,
+     "caught": 2,
+     "n_fail": 278,
+     "catch_ci": [
+      0.002,
+      0.0258
+     ]
+    },
+    "search": {
+     "1%": {
+      "caught": 70,
+      "n_fail": 278,
+      "flagged": 1,
+      "n_good": 268,
+      "catch_ci": [
+       0.2044,
+       0.306
+      ],
+      "fa_ci": [
+       0.0007,
+       0.0208
+      ],
+      "by_type": {
+       "none": [
+        70,
+        278
+       ]
+      }
+     },
+     "5%": {
+      "caught": 150,
+      "n_fail": 278,
+      "flagged": 16,
+      "n_good": 268,
+      "catch_ci": [
+       0.4808,
+       0.5972
+      ],
+      "fa_ci": [
+       0.0371,
+       0.0948
+      ],
+      "by_type": {
+       "none": [
+        150,
+        278
+       ]
+      }
+     }
+    },
+    "gates": {
+     "gates": {
+      "1_false_alarms_under_1pct": {
+       "pass_": true,
+       "detail": "1/118 flagged, Wilson [0.0015, 0.0464]"
+      },
+      "2_no_type_with_50plus_failures_drops": {
+       "pass_": true,
+       "detail": "none (types with >= 50 failures, validation and search)"
+      },
+      "3_small_types_not_decided": {
+       "pass_": true,
+       "detail": "no small types"
+      },
+      "4_wilson_cis_present": {
+       "pass_": true,
+       "detail": "catch [0.3796, 0.5605], fa [0.0015, 0.0464]"
+      },
+      "5_shuffled_label_leak_test": {
+       "pass_": true,
+       "detail": "row null (n=50): AUC 0.4973\u00b10.032 (within-fold 0.5001), catch-FA -0.0016, real AUC p=0.0196 | group null (n=50): AUC 0.4668\u00b10.0517 (within-fold 0.4975), catch-FA -0.0045, real AUC p=0.0196"
+      },
+      "6_split_hygiene": {
+       "pass_": true,
+       "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.4091}"
+      },
+      "7_operator_retry_leak_control": {
+       "pass_": true,
+       "detail": "n/a (no operator retries in this dataset)"
+      },
+      "8_beats_incumbent": {
+       "pass_": true,
+       "detail": "53 vs incumbent none"
+      }
+     },
+     "all_pass": true,
+     "too_good": [
+      "validation catch > search catch + 10 points"
+     ]
+    }
+   },
+   "top_search": [
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "gbm_deep",
+      "cut": "global"
+     },
+     "config_sha": "07a173f4ba400021",
+     "tags": {},
+     "auc": 0.8675,
+     "1%": {
+      "caught": 73,
+      "n_fail": 278,
+      "flagged": 1,
+      "n_good": 268,
+      "catch_ci": [
+       0.2143,
+       0.3173
+      ],
+      "fa_ci": [
+       0.0007,
+       0.0208
+      ],
+      "by_type": {
+       "none": [
+        73,
+        278
+       ]
+      }
+     },
+     "5%": {
+      "caught": 149,
+      "n_fail": 278,
+      "flagged": 12,
+      "n_good": 268,
+      "catch_ci": [
+       0.4773,
+       0.5937
+      ],
+      "fa_ci": [
+       0.0258,
+       0.0766
+      ],
+      "by_type": {
+       "none": [
+        149,
+        278
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "bag5",
+      "cut": "global"
+     },
+     "config_sha": "2d637e13c274a004",
+     "tags": {},
+     "auc": 0.863,
+     "1%": {
+      "caught": 70,
+      "n_fail": 278,
+      "flagged": 1,
+      "n_good": 268,
+      "catch_ci": [
+       0.2044,
+       0.306
+      ],
+      "fa_ci": [
+       0.0007,
+       0.0208
+      ],
+      "by_type": {
+       "none": [
+        70,
+        278
+       ]
+      }
+     },
+     "5%": {
+      "caught": 150,
+      "n_fail": 278,
+      "flagged": 16,
+      "n_good": 268,
+      "catch_ci": [
+       0.4808,
+       0.5972
+      ],
+      "fa_ci": [
+       0.0371,
+       0.0948
+      ],
+      "by_type": {
+       "none": [
+        150,
+        278
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "d437c7b616d2534c",
+     "tags": {},
+     "auc": 0.7806,
+     "1%": {
+      "caught": 18,
+      "n_fail": 278,
+      "flagged": 1,
+      "n_good": 268,
+      "catch_ci": [
+       0.0413,
+       0.1
+      ],
+      "fa_ci": [
+       0.0007,
+       0.0208
+      ],
+      "by_type": {
+       "none": [
+        18,
+        278
+       ]
+      }
+     },
+     "5%": {
+      "caught": 87,
+      "n_fail": 278,
+      "flagged": 12,
+      "n_good": 268,
+      "catch_ci": [
+       0.2613,
+       0.3697
+      ],
+      "fa_ci": [
+       0.0258,
+       0.0766
+      ],
+      "by_type": {
+       "none": [
+        87,
+        278
+       ]
+      }
+     }
+    }
+   ],
+   "validated": [
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "gbm_deep",
+      "cut": "global"
+     },
+     "config_sha": "07a173f4ba400021",
+     "tags": {},
+     "search": {
+      "1%": {
+       "caught": 73,
+       "n_fail": 278,
+       "flagged": 1,
+       "n_good": 268,
+       "catch_ci": [
+        0.2143,
+        0.3173
+       ],
+       "fa_ci": [
+        0.0007,
+        0.0208
+       ],
+       "by_type": {
+        "none": [
+         73,
+         278
+        ]
+       }
+      },
+      "5%": {
+       "caught": 149,
+       "n_fail": 278,
+       "flagged": 12,
+       "n_good": 268,
+       "catch_ci": [
+        0.4773,
+        0.5937
+       ],
+       "fa_ci": [
+        0.0258,
+        0.0766
+       ],
+       "by_type": {
+        "none": [
+         149,
+         278
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 44,
+       "n_fail": 113,
+       "flagged": 3,
+       "n_good": 118,
+       "catch_ci": [
+        0.3045,
+        0.4815
+       ],
+       "fa_ci": [
+        0.0087,
+        0.0721
+       ],
+       "by_type": {
+        "none": [
+         44,
+         113
+        ]
+       }
+      },
+      "5%": {
+       "caught": 80,
+       "n_fail": 113,
+       "flagged": 10,
+       "n_good": 118,
+       "catch_ci": [
+        0.6184,
+        0.7839
+       ],
+       "fa_ci": [
+        0.0467,
+        0.149
+       ],
+       "by_type": {
+        "none": [
+         80,
+         113
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9067,
+     "escapes": {
+      "1%": {
+       "cycles": 231,
+       "escapes_lo": 69,
+       "escapes_hi": 113,
+       "per_1000_lo": 298.7,
+       "per_1000_hi": 489.2,
+       "no_checker_per_1000": 489.2,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 231,
+       "escapes_lo": 33,
+       "escapes_hi": 113,
+       "per_1000_lo": 142.9,
+       "per_1000_hi": 489.2,
+       "no_checker_per_1000": 489.2,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4791,
+      "caught": 0,
+      "n_fail": 278,
+      "catch_ci": [
+       0.0,
+       0.0136
+      ]
+     },
+     "shuffled_group": {
+      "auc": 0.3425,
+      "caught": 1,
+      "n_fail": 278,
+      "catch_ci": [
+       0.0006,
+       0.0201
+      ]
+     },
+     "null_row": {
+      "kind": "row",
+      "n": 50,
+      "auc_mean": 0.4975,
+      "auc_sd": 0.0334,
+      "auc_within_mean": 0.499,
+      "catch_minus_fa_mean": 0.0004,
+      "p_real": 0.0196,
+      "n_groups": 24
+     },
+     "null_group": {
+      "kind": "group",
+      "n": 50,
+      "auc_mean": 0.4716,
+      "auc_sd": 0.0448,
+      "auc_within_mean": 0.4967,
+      "catch_minus_fa_mean": -0.0023,
+      "p_real": 0.0196,
+      "n_groups": 24
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": false,
+        "detail": "3/118 flagged, Wilson [0.0087, 0.0721]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:none 53->44/113"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.3045, 0.4815], fa [0.0087, 0.0721]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "row null (n=50): AUC 0.4975\u00b10.0334 (within-fold 0.499), catch-FA 0.0004, real AUC p=0.0196 | group null (n=50): AUC 0.4716\u00b10.0448 (within-fold 0.4967), catch-FA -0.0023, real AUC p=0.0196"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.4091}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "44 vs incumbent 53"
+       }
+      },
+      "all_pass": false,
+      "too_good": [
+       "validation catch > search catch + 10 points"
+      ]
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "d437c7b616d2534c",
+     "tags": {},
+     "search": {
+      "1%": {
+       "caught": 18,
+       "n_fail": 278,
+       "flagged": 1,
+       "n_good": 268,
+       "catch_ci": [
+        0.0413,
+        0.1
+       ],
+       "fa_ci": [
+        0.0007,
+        0.0208
+       ],
+       "by_type": {
+        "none": [
+         18,
+         278
+        ]
+       }
+      },
+      "5%": {
+       "caught": 87,
+       "n_fail": 278,
+       "flagged": 12,
+       "n_good": 268,
+       "catch_ci": [
+        0.2613,
+        0.3697
+       ],
+       "fa_ci": [
+        0.0258,
+        0.0766
+       ],
+       "by_type": {
+        "none": [
+         87,
+         278
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 6,
+       "n_fail": 113,
+       "flagged": 0,
+       "n_good": 118,
+       "catch_ci": [
+        0.0246,
+        0.111
+       ],
+       "fa_ci": [
+        0.0,
+        0.0315
+       ],
+       "by_type": {
+        "none": [
+         6,
+         113
+        ]
+       }
+      },
+      "5%": {
+       "caught": 38,
+       "n_fail": 113,
+       "flagged": 3,
+       "n_good": 118,
+       "catch_ci": [
+        0.2558,
+        0.4275
+       ],
+       "fa_ci": [
+        0.0087,
+        0.0721
+       ],
+       "by_type": {
+        "none": [
+         38,
+         113
+        ]
+       }
+      }
+     },
+     "auc_val": 0.8855,
+     "escapes": {
+      "1%": {
+       "cycles": 231,
+       "escapes_lo": 107,
+       "escapes_hi": 113,
+       "per_1000_lo": 463.2,
+       "per_1000_hi": 489.2,
+       "no_checker_per_1000": 489.2,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 231,
+       "escapes_lo": 75,
+       "escapes_hi": 113,
+       "per_1000_lo": 324.7,
+       "per_1000_hi": 489.2,
+       "no_checker_per_1000": 489.2,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4845,
+      "caught": 1,
+      "n_fail": 278,
+      "catch_ci": [
+       0.0006,
+       0.0201
+      ]
+     },
+     "shuffled_group": {
+      "auc": 0.4604,
+      "caught": 0,
+      "n_fail": 278,
+      "catch_ci": [
+       0.0,
+       0.0136
+      ]
+     },
+     "null_row": {
+      "kind": "row",
+      "n": 50,
+      "auc_mean": 0.5036,
+      "auc_sd": 0.0341,
+      "auc_within_mean": 0.5042,
+      "catch_minus_fa_mean": -0.0006,
+      "p_real": 0.0196,
+      "n_groups": 24
+     },
+     "null_group": {
+      "kind": "group",
+      "n": 50,
+      "auc_mean": 0.4886,
+      "auc_sd": 0.0505,
+      "auc_within_mean": 0.4969,
+      "catch_minus_fa_mean": -0.0004,
+      "p_real": 0.0196,
+      "n_groups": 24
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "0/118 flagged, Wilson [0.0, 0.0315]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:none 53->6/113; search:none 70->18/278"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.0246, 0.111], fa [0.0, 0.0315]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "row null (n=50): AUC 0.5036\u00b10.0341 (within-fold 0.5042), catch-FA -0.0006, real AUC p=0.0196 | group null (n=50): AUC 0.4886\u00b10.0505 (within-fold 0.4969), catch-FA -0.0004, real AUC p=0.0196"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.4091}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "6 vs incumbent 53"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    }
+   ],
+   "triage_search": {
+    "failures": 278,
+    "caught_best": 73,
+    "misses": 205,
+    "learnable_from_recorded": 15,
+    "needs_missing_signal": 190,
+    "by_missing_signal": {
+     "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 190
+    },
+    "ceiling": [
+     88,
+     278
+    ],
+    "ceiling_rate": 0.3165,
+    "union_flagged_good": [
+     2,
+     268
+    ],
+    "note": "learnable = caught out-of-fold at the 1% point by some robot-valid config in this batch (union of configs: an optimistic upper bound; the union's own false alarms are shown)"
+   },
+   "hygiene": {
+    "search_validation_disjoint": true,
+    "sealed_not_in_working_cache": true,
+    "cv_folds_disjoint": true,
+    "adjacent_group_label_auc_within_0.30_0.70": true,
+    "adjacent_group_label_auc": 0.4091
+   }
+  },
+  "droid:RAIL": {
+   "n_configs": 3,
+   "data_sha": "5abad3c04088c7e71e57a4aed15d933a56f36aa647b4bf9351a554d960f28e4f",
+   "split_sha": "f58e4725c3fe92b54464b83cd636439d66b3604daae597434cd828bb9c536325",
+   "looks_used": 2,
+   "looks_allowed": 3,
+   "incumbent": {
+    "config": {
+     "features": [
+      "x"
+     ],
+     "model": "bag5",
+     "cut": "global"
+    },
+    "config_sha": "2d637e13c274a004",
+    "is_batch_baseline": false,
+    "val": {
+     "1%": {
+      "caught": 260,
+      "n_fail": 769,
+      "flagged": 0,
+      "n_good": 186,
+      "catch_ci": [
+       0.3055,
+       0.3723
+      ],
+      "fa_ci": [
+       0.0,
+       0.0202
+      ],
+      "by_type": {
+       "none": [
+        260,
+        769
+       ]
+      }
+     },
+     "5%": {
+      "caught": 418,
+      "n_fail": 769,
+      "flagged": 2,
+      "n_good": 186,
+      "catch_ci": [
+       0.5082,
+       0.5785
+      ],
+      "fa_ci": [
+       0.003,
+       0.0384
+      ],
+      "by_type": {
+       "none": [
+        418,
+        769
+       ]
+      }
+     }
+    },
+    "escapes": {
+     "1%": {
+      "cycles": 955,
+      "escapes_lo": 509,
+      "escapes_hi": 769,
+      "per_1000_lo": 533.0,
+      "per_1000_hi": 805.2,
+      "no_checker_per_1000": 805.2,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     },
+     "5%": {
+      "cycles": 955,
+      "escapes_lo": 351,
+      "escapes_hi": 769,
+      "per_1000_lo": 367.5,
+      "per_1000_hi": 805.2,
+      "no_checker_per_1000": 805.2,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     }
+    },
+    "shuffled": {
+     "auc": 0.5061,
+     "caught": 32,
+     "n_fail": 1733,
+     "catch_ci": [
+      0.0131,
+      0.026
+     ]
+    },
+    "search": {
+     "1%": {
+      "caught": 645,
+      "n_fail": 1733,
+      "flagged": 5,
+      "n_good": 565,
+      "catch_ci": [
+       0.3497,
+       0.3952
+      ],
+      "fa_ci": [
+       0.0038,
+       0.0205
+      ],
+      "by_type": {
+       "none": [
+        645,
+        1733
+       ]
+      }
+     },
+     "5%": {
+      "caught": 971,
+      "n_fail": 1733,
+      "flagged": 30,
+      "n_good": 565,
+      "catch_ci": [
+       0.5368,
+       0.5835
+      ],
+      "fa_ci": [
+       0.0374,
+       0.0748
+      ],
+      "by_type": {
+       "none": [
+        971,
+        1733
+       ]
+      }
+     }
+    },
+    "gates": {
+     "gates": {
+      "1_false_alarms_under_1pct": {
+       "pass_": true,
+       "detail": "0/186 flagged, Wilson [0.0, 0.0202]"
+      },
+      "2_no_type_with_50plus_failures_drops": {
+       "pass_": true,
+       "detail": "none (types with >= 50 failures, validation and search)"
+      },
+      "3_small_types_not_decided": {
+       "pass_": true,
+       "detail": "no small types"
+      },
+      "4_wilson_cis_present": {
+       "pass_": true,
+       "detail": "catch [0.3055, 0.3723], fa [0.0, 0.0202]"
+      },
+      "5_shuffled_label_leak_test": {
+       "pass_": true,
+       "detail": "row null (n=50): AUC 0.4956\u00b10.0183 (within-fold 0.4972), catch-FA -0.001, real AUC p=0.0196 | group null (n=50): AUC 0.4922\u00b10.023 (within-fold 0.5028), catch-FA -0.001, real AUC p=0.0196"
+      },
+      "6_split_hygiene": {
+       "pass_": true,
+       "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.5046}"
+      },
+      "7_operator_retry_leak_control": {
+       "pass_": true,
+       "detail": "n/a (no operator retries in this dataset)"
+      },
+      "8_beats_incumbent": {
+       "pass_": true,
+       "detail": "260 vs incumbent none"
+      }
+     },
+     "all_pass": true,
+     "too_good": []
+    }
+   },
+   "top_search": [
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "bag5",
+      "cut": "global"
+     },
+     "config_sha": "2d637e13c274a004",
+     "tags": {},
+     "auc": 0.875,
+     "1%": {
+      "caught": 645,
+      "n_fail": 1733,
+      "flagged": 5,
+      "n_good": 565,
+      "catch_ci": [
+       0.3497,
+       0.3952
+      ],
+      "fa_ci": [
+       0.0038,
+       0.0205
+      ],
+      "by_type": {
+       "none": [
+        645,
+        1733
+       ]
+      }
+     },
+     "5%": {
+      "caught": 971,
+      "n_fail": 1733,
+      "flagged": 30,
+      "n_good": 565,
+      "catch_ci": [
+       0.5368,
+       0.5835
+      ],
+      "fa_ci": [
+       0.0374,
+       0.0748
+      ],
+      "by_type": {
+       "none": [
+        971,
+        1733
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "gbm_deep",
+      "cut": "global"
+     },
+     "config_sha": "07a173f4ba400021",
+     "tags": {},
+     "auc": 0.8729,
+     "1%": {
+      "caught": 441,
+      "n_fail": 1733,
+      "flagged": 6,
+      "n_good": 565,
+      "catch_ci": [
+       0.2345,
+       0.2755
+      ],
+      "fa_ci": [
+       0.0049,
+       0.023
+      ],
+      "by_type": {
+       "none": [
+        441,
+        1733
+       ]
+      }
+     },
+     "5%": {
+      "caught": 937,
+      "n_fail": 1733,
+      "flagged": 27,
+      "n_good": 565,
+      "catch_ci": [
+       0.5172,
+       0.564
+      ],
+      "fa_ci": [
+       0.033,
+       0.0686
+      ],
+      "by_type": {
+       "none": [
+        937,
+        1733
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "d437c7b616d2534c",
+     "tags": {},
+     "auc": 0.8376,
+     "1%": {
+      "caught": 380,
+      "n_fail": 1733,
+      "flagged": 5,
+      "n_good": 565,
+      "catch_ci": [
+       0.2004,
+       0.2394
+      ],
+      "fa_ci": [
+       0.0038,
+       0.0205
+      ],
+      "by_type": {
+       "none": [
+        380,
+        1733
+       ]
+      }
+     },
+     "5%": {
+      "caught": 772,
+      "n_fail": 1733,
+      "flagged": 25,
+      "n_good": 565,
+      "catch_ci": [
+       0.4222,
+       0.469
+      ],
+      "fa_ci": [
+       0.0301,
+       0.0645
+      ],
+      "by_type": {
+       "none": [
+        772,
+        1733
+       ]
+      }
+     }
+    }
+   ],
+   "validated": [
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "gbm_deep",
+      "cut": "global"
+     },
+     "config_sha": "07a173f4ba400021",
+     "tags": {},
+     "search": {
+      "1%": {
+       "caught": 441,
+       "n_fail": 1733,
+       "flagged": 6,
+       "n_good": 565,
+       "catch_ci": [
+        0.2345,
+        0.2755
+       ],
+       "fa_ci": [
+        0.0049,
+        0.023
+       ],
+       "by_type": {
+        "none": [
+         441,
+         1733
+        ]
+       }
+      },
+      "5%": {
+       "caught": 937,
+       "n_fail": 1733,
+       "flagged": 27,
+       "n_good": 565,
+       "catch_ci": [
+        0.5172,
+        0.564
+       ],
+       "fa_ci": [
+        0.033,
+        0.0686
+       ],
+       "by_type": {
+        "none": [
+         937,
+         1733
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 255,
+       "n_fail": 769,
+       "flagged": 0,
+       "n_good": 186,
+       "catch_ci": [
+        0.2992,
+        0.3656
+       ],
+       "fa_ci": [
+        0.0,
+        0.0202
+       ],
+       "by_type": {
+        "none": [
+         255,
+         769
+        ]
+       }
+      },
+      "5%": {
+       "caught": 440,
+       "n_fail": 769,
+       "flagged": 4,
+       "n_good": 186,
+       "catch_ci": [
+        0.5369,
+        0.6067
+       ],
+       "fa_ci": [
+        0.0084,
+        0.054
+       ],
+       "by_type": {
+        "none": [
+         440,
+         769
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9038,
+     "escapes": {
+      "1%": {
+       "cycles": 955,
+       "escapes_lo": 514,
+       "escapes_hi": 769,
+       "per_1000_lo": 538.2,
+       "per_1000_hi": 805.2,
+       "no_checker_per_1000": 805.2,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 955,
+       "escapes_lo": 329,
+       "escapes_hi": 769,
+       "per_1000_lo": 344.5,
+       "per_1000_hi": 805.2,
+       "no_checker_per_1000": 805.2,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.511,
+      "caught": 15,
+      "n_fail": 1733,
+      "catch_ci": [
+       0.0053,
+       0.0142
+      ]
+     },
+     "shuffled_group": {
+      "auc": 0.5153,
+      "caught": 11,
+      "n_fail": 1733,
+      "catch_ci": [
+       0.0035,
+       0.0113
+      ]
+     },
+     "null_row": {
+      "kind": "row",
+      "n": 50,
+      "auc_mean": 0.4962,
+      "auc_sd": 0.0179,
+      "auc_within_mean": 0.4975,
+      "catch_minus_fa_mean": -0.0007,
+      "p_real": 0.0196,
+      "n_groups": 124
+     },
+     "null_group": {
+      "kind": "group",
+      "n": 50,
+      "auc_mean": 0.4916,
+      "auc_sd": 0.024,
+      "auc_within_mean": 0.5016,
+      "catch_minus_fa_mean": -0.0023,
+      "p_real": 0.0196,
+      "n_groups": 124
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "0/186 flagged, Wilson [0.0, 0.0202]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:none 260->255/769; search:none 645->441/1733"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.2992, 0.3656], fa [0.0, 0.0202]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "row null (n=50): AUC 0.4962\u00b10.0179 (within-fold 0.4975), catch-FA -0.0007, real AUC p=0.0196 | group null (n=50): AUC 0.4916\u00b10.024 (within-fold 0.5016), catch-FA -0.0023, real AUC p=0.0196"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.5046}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "255 vs incumbent 260"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "d437c7b616d2534c",
+     "tags": {},
+     "search": {
+      "1%": {
+       "caught": 380,
+       "n_fail": 1733,
+       "flagged": 5,
+       "n_good": 565,
+       "catch_ci": [
+        0.2004,
+        0.2394
+       ],
+       "fa_ci": [
+        0.0038,
+        0.0205
+       ],
+       "by_type": {
+        "none": [
+         380,
+         1733
+        ]
+       }
+      },
+      "5%": {
+       "caught": 772,
+       "n_fail": 1733,
+       "flagged": 25,
+       "n_good": 565,
+       "catch_ci": [
+        0.4222,
+        0.469
+       ],
+       "fa_ci": [
+        0.0301,
+        0.0645
+       ],
+       "by_type": {
+        "none": [
+         772,
+         1733
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 181,
+       "n_fail": 769,
+       "flagged": 0,
+       "n_good": 186,
+       "catch_ci": [
+        0.2067,
+        0.2666
+       ],
+       "fa_ci": [
+        0.0,
+        0.0202
+       ],
+       "by_type": {
+        "none": [
+         181,
+         769
+        ]
+       }
+      },
+      "5%": {
+       "caught": 338,
+       "n_fail": 769,
+       "flagged": 2,
+       "n_good": 186,
+       "catch_ci": [
+        0.4048,
+        0.4748
+       ],
+       "fa_ci": [
+        0.003,
+        0.0384
+       ],
+       "by_type": {
+        "none": [
+         338,
+         769
+        ]
+       }
+      }
+     },
+     "auc_val": 0.8696,
+     "escapes": {
+      "1%": {
+       "cycles": 955,
+       "escapes_lo": 588,
+       "escapes_hi": 769,
+       "per_1000_lo": 615.7,
+       "per_1000_hi": 805.2,
+       "no_checker_per_1000": 805.2,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 955,
+       "escapes_lo": 431,
+       "escapes_hi": 769,
+       "per_1000_lo": 451.3,
+       "per_1000_hi": 805.2,
+       "no_checker_per_1000": 805.2,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4932,
+      "caught": 13,
+      "n_fail": 1733,
+      "catch_ci": [
+       0.0044,
+       0.0128
+      ]
+     },
+     "shuffled_group": {
+      "auc": 0.5248,
+      "caught": 14,
+      "n_fail": 1733,
+      "catch_ci": [
+       0.0048,
+       0.0135
+      ]
+     },
+     "null_row": {
+      "kind": "row",
+      "n": 50,
+      "auc_mean": 0.4994,
+      "auc_sd": 0.0156,
+      "auc_within_mean": 0.5004,
+      "catch_minus_fa_mean": -0.0002,
+      "p_real": 0.0196,
+      "n_groups": 124
+     },
+     "null_group": {
+      "kind": "group",
+      "n": 50,
+      "auc_mean": 0.4997,
+      "auc_sd": 0.0281,
+      "auc_within_mean": 0.5012,
+      "catch_minus_fa_mean": -0.0018,
+      "p_real": 0.0196,
+      "n_groups": 124
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "0/186 flagged, Wilson [0.0, 0.0202]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:none 260->181/769; search:none 645->380/1733"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.2067, 0.2666], fa [0.0, 0.0202]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "row null (n=50): AUC 0.4994\u00b10.0156 (within-fold 0.5004), catch-FA -0.0002, real AUC p=0.0196 | group null (n=50): AUC 0.4997\u00b10.0281 (within-fold 0.5012), catch-FA -0.0018, real AUC p=0.0196"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.5046}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "181 vs incumbent 260"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    }
+   ],
+   "triage_search": {
+    "failures": 1733,
+    "caught_best": 645,
+    "misses": 1088,
+    "learnable_from_recorded": 98,
+    "needs_missing_signal": 990,
+    "by_missing_signal": {
+     "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 990
+    },
+    "ceiling": [
+     743,
+     1733
+    ],
+    "ceiling_rate": 0.4287,
+    "union_flagged_good": [
+     9,
+     565
+    ],
+    "note": "learnable = caught out-of-fold at the 1% point by some robot-valid config in this batch (union of configs: an optimistic upper bound; the union's own false alarms are shown)"
+   },
+   "hygiene": {
+    "search_validation_disjoint": true,
+    "sealed_not_in_working_cache": true,
+    "cv_folds_disjoint": true,
+    "adjacent_group_label_auc_within_0.30_0.70": true,
+    "adjacent_group_label_auc": 0.5046
+   }
+  },
+  "droid:RPL": {
+   "n_configs": 2,
+   "data_sha": "cf058dc89b0949704a3add4795814363ce24c631a20182bc1c8cdc818ebc449d",
+   "split_sha": "b115b11416af40848ec860d37e779176f64dfaf593203b5ff5a4715649eede29",
+   "looks_used": 1,
+   "looks_allowed": 3,
+   "incumbent": {
+    "config": {
+     "features": [
+      "x"
+     ],
+     "model": "logreg",
+     "cut": "global"
+    },
+    "config_sha": "d437c7b616d2534c",
+    "is_batch_baseline": false,
+    "val": {
+     "1%": {
+      "caught": 7,
+      "n_fail": 40,
+      "flagged": 0,
+      "n_good": 75,
+      "catch_ci": [
+       0.0875,
+       0.3195
+      ],
+      "fa_ci": [
+       0.0,
+       0.0487
+      ],
+      "by_type": {
+       "none": [
+        7,
+        40
+       ]
+      }
+     },
+     "5%": {
+      "caught": 20,
+      "n_fail": 40,
+      "flagged": 0,
+      "n_good": 75,
+      "catch_ci": [
+       0.352,
+       0.648
+      ],
+      "fa_ci": [
+       0.0,
+       0.0487
+      ],
+      "by_type": {
+       "none": [
+        20,
+        40
+       ]
+      }
+     }
+    },
+    "escapes": {
+     "1%": {
+      "cycles": 115,
+      "escapes_lo": 33,
+      "escapes_hi": 40,
+      "per_1000_lo": 287.0,
+      "per_1000_hi": 347.8,
+      "no_checker_per_1000": 347.8,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     },
+     "5%": {
+      "cycles": 115,
+      "escapes_lo": 20,
+      "escapes_hi": 40,
+      "per_1000_lo": 173.9,
+      "per_1000_hi": 347.8,
+      "no_checker_per_1000": 347.8,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     }
+    },
+    "shuffled": {
+     "auc": 0.4765,
+     "caught": 13,
+     "n_fail": 524,
+     "catch_ci": [
+      0.0146,
+      0.042
+     ]
+    },
+    "search": {
+     "1%": {
+      "caught": 136,
+      "n_fail": 524,
+      "flagged": 4,
+      "n_good": 493,
+      "catch_ci": [
+       0.2239,
+       0.2987
+      ],
+      "fa_ci": [
+       0.0032,
+       0.0207
+      ],
+      "by_type": {
+       "none": [
+        136,
+        524
+       ]
+      }
+     },
+     "5%": {
+      "caught": 300,
+      "n_fail": 524,
+      "flagged": 57,
+      "n_good": 493,
+      "catch_ci": [
+       0.5298,
+       0.6142
+      ],
+      "fa_ci": [
+       0.0903,
+       0.1469
+      ],
+      "by_type": {
+       "none": [
+        300,
+        524
+       ]
+      }
+     }
+    },
+    "gates": {
+     "gates": {
+      "1_false_alarms_under_1pct": {
+       "pass_": true,
+       "detail": "0/75 flagged, Wilson [0.0, 0.0487]"
+      },
+      "2_no_type_with_50plus_failures_drops": {
+       "pass_": true,
+       "detail": "none (types with >= 50 failures, validation and search)"
+      },
+      "3_small_types_not_decided": {
+       "pass_": true,
+       "detail": "reported only: ['none']"
+      },
+      "4_wilson_cis_present": {
+       "pass_": true,
+       "detail": "catch [0.0875, 0.3195], fa [0.0, 0.0487]"
+      },
+      "5_shuffled_label_leak_test": {
+       "pass_": true,
+       "detail": "row null (n=50): AUC 0.4984\u00b10.0165 (within-fold 0.4979), catch-FA -0.0017, real AUC p=0.0196 | group null (n=50): AUC 0.4717\u00b10.065 (within-fold 0.4793), catch-FA -0.0014, real AUC p=0.0196"
+      },
+      "6_split_hygiene": {
+       "pass_": true,
+       "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.5337}"
+      },
+      "7_operator_retry_leak_control": {
+       "pass_": true,
+       "detail": "n/a (no operator retries in this dataset)"
+      },
+      "8_beats_incumbent": {
+       "pass_": true,
+       "detail": "7 vs incumbent none"
+      }
+     },
+     "all_pass": true,
+     "too_good": []
+    }
+   },
+   "top_search": [
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "d437c7b616d2534c",
+     "tags": {},
+     "auc": 0.855,
+     "1%": {
+      "caught": 136,
+      "n_fail": 524,
+      "flagged": 4,
+      "n_good": 493,
+      "catch_ci": [
+       0.2239,
+       0.2987
+      ],
+      "fa_ci": [
+       0.0032,
+       0.0207
+      ],
+      "by_type": {
+       "none": [
+        136,
+        524
+       ]
+      }
+     },
+     "5%": {
+      "caught": 300,
+      "n_fail": 524,
+      "flagged": 57,
+      "n_good": 493,
+      "catch_ci": [
+       0.5298,
+       0.6142
+      ],
+      "fa_ci": [
+       0.0903,
+       0.1469
+      ],
+      "by_type": {
+       "none": [
+        300,
+        524
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "gbm_deep",
+      "cut": "global"
+     },
+     "config_sha": "07a173f4ba400021",
+     "tags": {},
+     "auc": 0.8598,
+     "1%": {
+      "caught": 65,
+      "n_fail": 524,
+      "flagged": 4,
+      "n_good": 493,
+      "catch_ci": [
+       0.0985,
+       0.155
+      ],
+      "fa_ci": [
+       0.0032,
+       0.0207
+      ],
+      "by_type": {
+       "none": [
+        65,
+        524
+       ]
+      }
+     },
+     "5%": {
+      "caught": 264,
+      "n_fail": 524,
+      "flagged": 49,
+      "n_good": 493,
+      "catch_ci": [
+       0.4611,
+       0.5464
+      ],
+      "fa_ci": [
+       0.076,
+       0.129
+      ],
+      "by_type": {
+       "none": [
+        264,
+        524
+       ]
+      }
+     }
+    }
+   ],
+   "validated": [
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "gbm_deep",
+      "cut": "global"
+     },
+     "config_sha": "07a173f4ba400021",
+     "tags": {},
+     "search": {
+      "1%": {
+       "caught": 65,
+       "n_fail": 524,
+       "flagged": 4,
+       "n_good": 493,
+       "catch_ci": [
+        0.0985,
+        0.155
+       ],
+       "fa_ci": [
+        0.0032,
+        0.0207
+       ],
+       "by_type": {
+        "none": [
+         65,
+         524
+        ]
+       }
+      },
+      "5%": {
+       "caught": 264,
+       "n_fail": 524,
+       "flagged": 49,
+       "n_good": 493,
+       "catch_ci": [
+        0.4611,
+        0.5464
+       ],
+       "fa_ci": [
+        0.076,
+        0.129
+       ],
+       "by_type": {
+        "none": [
+         264,
+         524
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 4,
+       "n_fail": 40,
+       "flagged": 0,
+       "n_good": 75,
+       "catch_ci": [
+        0.0396,
+        0.2305
+       ],
+       "fa_ci": [
+        0.0,
+        0.0487
+       ],
+       "by_type": {
+        "none": [
+         4,
+         40
+        ]
+       }
+      },
+      "5%": {
+       "caught": 19,
+       "n_fail": 40,
+       "flagged": 0,
+       "n_good": 75,
+       "catch_ci": [
+        0.3294,
+        0.625
+       ],
+       "fa_ci": [
+        0.0,
+        0.0487
+       ],
+       "by_type": {
+        "none": [
+         19,
+         40
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9233,
+     "escapes": {
+      "1%": {
+       "cycles": 115,
+       "escapes_lo": 36,
+       "escapes_hi": 40,
+       "per_1000_lo": 313.0,
+       "per_1000_hi": 347.8,
+       "no_checker_per_1000": 347.8,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 115,
+       "escapes_lo": 21,
+       "escapes_hi": 40,
+       "per_1000_lo": 182.6,
+       "per_1000_hi": 347.8,
+       "no_checker_per_1000": 347.8,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.5124,
+      "caught": 0,
+      "n_fail": 524,
+      "catch_ci": [
+       0.0,
+       0.0073
+      ]
+     },
+     "shuffled_group": {
+      "auc": 0.3557,
+      "caught": 7,
+      "n_fail": 524,
+      "catch_ci": [
+       0.0065,
+       0.0273
+      ]
+     },
+     "null_row": {
+      "kind": "row",
+      "n": 50,
+      "auc_mean": 0.4927,
+      "auc_sd": 0.0218,
+      "auc_within_mean": 0.4938,
+      "catch_minus_fa_mean": -0.0014,
+      "p_real": 0.0196,
+      "n_groups": 46
+     },
+     "null_group": {
+      "kind": "group",
+      "n": 50,
+      "auc_mean": 0.4426,
+      "auc_sd": 0.0713,
+      "auc_within_mean": 0.4795,
+      "catch_minus_fa_mean": -0.0057,
+      "p_real": 0.0196,
+      "n_groups": 46
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "0/75 flagged, Wilson [0.0, 0.0487]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "search:none 136->65/524"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "reported only: ['none']"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.0396, 0.2305], fa [0.0, 0.0487]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "row null (n=50): AUC 0.4927\u00b10.0218 (within-fold 0.4938), catch-FA -0.0014, real AUC p=0.0196 | group null (n=50): AUC 0.4426\u00b10.0713 (within-fold 0.4795), catch-FA -0.0057, real AUC p=0.0196"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.5337}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "4 vs incumbent 7"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    }
+   ],
+   "triage_search": {
+    "failures": 524,
+    "caught_best": 136,
+    "misses": 388,
+    "learnable_from_recorded": 20,
+    "needs_missing_signal": 368,
+    "by_missing_signal": {
+     "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 368
+    },
+    "ceiling": [
+     156,
+     524
+    ],
+    "ceiling_rate": 0.2977,
+    "union_flagged_good": [
+     8,
+     493
+    ],
+    "note": "learnable = caught out-of-fold at the 1% point by some robot-valid config in this batch (union of configs: an optimistic upper bound; the union's own false alarms are shown)"
+   },
+   "hygiene": {
+    "search_validation_disjoint": true,
+    "sealed_not_in_working_cache": true,
+    "cv_folds_disjoint": true,
+    "adjacent_group_label_auc_within_0.30_0.70": true,
+    "adjacent_group_label_auc": 0.5337
+   }
+  },
+  "droid:TRI": {
+   "n_configs": 3,
+   "data_sha": "67ffab40ad1889e7940f93bea57690be578123535146ecd8352185cbaf55a760",
+   "split_sha": "76c5d9a4d77bbf7b195c65b9451f2033d31125323022f43939307dfbeb202e2e",
+   "looks_used": 2,
+   "looks_allowed": 3,
+   "incumbent": {
+    "config": {
+     "features": [
+      "x"
+     ],
+     "model": "bag5",
+     "cut": "global"
+    },
+    "config_sha": "2d637e13c274a004",
+    "is_batch_baseline": false,
+    "val": {
+     "1%": {
+      "caught": 74,
+      "n_fail": 314,
+      "flagged": 0,
+      "n_good": 175,
+      "catch_ci": [
+       0.1921,
+       0.2856
+      ],
+      "fa_ci": [
+       0.0,
+       0.0215
+      ],
+      "by_type": {
+       "none": [
+        74,
+        314
+       ]
+      }
+     },
+     "5%": {
+      "caught": 164,
+      "n_fail": 314,
+      "flagged": 10,
+      "n_good": 175,
+      "catch_ci": [
+       0.4671,
+       0.5769
+      ],
+      "fa_ci": [
+       0.0313,
+       0.102
+      ],
+      "by_type": {
+       "none": [
+        164,
+        314
+       ]
+      }
+     }
+    },
+    "escapes": {
+     "1%": {
+      "cycles": 489,
+      "escapes_lo": 240,
+      "escapes_hi": 314,
+      "per_1000_lo": 490.8,
+      "per_1000_hi": 642.1,
+      "no_checker_per_1000": 642.1,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     },
+     "5%": {
+      "cycles": 489,
+      "escapes_lo": 150,
+      "escapes_hi": 314,
+      "per_1000_lo": 306.7,
+      "per_1000_hi": 642.1,
+      "no_checker_per_1000": 642.1,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     }
+    },
+    "shuffled": {
+     "auc": 0.4915,
+     "caught": 8,
+     "n_fail": 1111,
+     "catch_ci": [
+      0.0037,
+      0.0141
+     ]
+    },
+    "search": {
+     "1%": {
+      "caught": 260,
+      "n_fail": 1111,
+      "flagged": 4,
+      "n_good": 585,
+      "catch_ci": [
+       0.2101,
+       0.2598
+      ],
+      "fa_ci": [
+       0.0027,
+       0.0174
+      ],
+      "by_type": {
+       "none": [
+        260,
+        1111
+       ]
+      }
+     },
+     "5%": {
+      "caught": 548,
+      "n_fail": 1111,
+      "flagged": 31,
+      "n_good": 585,
+      "catch_ci": [
+       0.4639,
+       0.5226
+      ],
+      "fa_ci": [
+       0.0376,
+       0.0742
+      ],
+      "by_type": {
+       "none": [
+        548,
+        1111
+       ]
+      }
+     }
+    },
+    "gates": {
+     "gates": {
+      "1_false_alarms_under_1pct": {
+       "pass_": true,
+       "detail": "0/175 flagged, Wilson [0.0, 0.0215]"
+      },
+      "2_no_type_with_50plus_failures_drops": {
+       "pass_": true,
+       "detail": "none (types with >= 50 failures, validation and search)"
+      },
+      "3_small_types_not_decided": {
+       "pass_": true,
+       "detail": "no small types"
+      },
+      "4_wilson_cis_present": {
+       "pass_": true,
+       "detail": "catch [0.1921, 0.2856], fa [0.0, 0.0215]"
+      },
+      "5_shuffled_label_leak_test": {
+       "pass_": true,
+       "detail": "row null (n=50): AUC 0.4984\u00b10.0159 (within-fold 0.5001), catch-FA 0.0, real AUC p=0.0196 | group null (n=50): AUC 0.4988\u00b10.0237 (within-fold 0.5051), catch-FA -0.0011, real AUC p=0.0196"
+      },
+      "6_split_hygiene": {
+       "pass_": true,
+       "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.4635}"
+      },
+      "7_operator_retry_leak_control": {
+       "pass_": true,
+       "detail": "n/a (no operator retries in this dataset)"
+      },
+      "8_beats_incumbent": {
+       "pass_": true,
+       "detail": "74 vs incumbent none"
+      }
+     },
+     "all_pass": true,
+     "too_good": []
+    }
+   },
+   "top_search": [
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "bag5",
+      "cut": "global"
+     },
+     "config_sha": "2d637e13c274a004",
+     "tags": {},
+     "auc": 0.8585,
+     "1%": {
+      "caught": 260,
+      "n_fail": 1111,
+      "flagged": 4,
+      "n_good": 585,
+      "catch_ci": [
+       0.2101,
+       0.2598
+      ],
+      "fa_ci": [
+       0.0027,
+       0.0174
+      ],
+      "by_type": {
+       "none": [
+        260,
+        1111
+       ]
+      }
+     },
+     "5%": {
+      "caught": 548,
+      "n_fail": 1111,
+      "flagged": 31,
+      "n_good": 585,
+      "catch_ci": [
+       0.4639,
+       0.5226
+      ],
+      "fa_ci": [
+       0.0376,
+       0.0742
+      ],
+      "by_type": {
+       "none": [
+        548,
+        1111
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "gbm_deep",
+      "cut": "global"
+     },
+     "config_sha": "07a173f4ba400021",
+     "tags": {},
+     "auc": 0.8565,
+     "1%": {
+      "caught": 229,
+      "n_fail": 1111,
+      "flagged": 4,
+      "n_good": 585,
+      "catch_ci": [
+       0.1834,
+       0.2309
+      ],
+      "fa_ci": [
+       0.0027,
+       0.0174
+      ],
+      "by_type": {
+       "none": [
+        229,
+        1111
+       ]
+      }
+     },
+     "5%": {
+      "caught": 534,
+      "n_fail": 1111,
+      "flagged": 28,
+      "n_good": 585,
+      "catch_ci": [
+       0.4514,
+       0.51
+      ],
+      "fa_ci": [
+       0.0333,
+       0.0683
+      ],
+      "by_type": {
+       "none": [
+        534,
+        1111
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "d437c7b616d2534c",
+     "tags": {},
+     "auc": 0.8475,
+     "1%": {
+      "caught": 54,
+      "n_fail": 1111,
+      "flagged": 5,
+      "n_good": 585,
+      "catch_ci": [
+       0.0374,
+       0.0629
+      ],
+      "fa_ci": [
+       0.0037,
+       0.0199
+      ],
+      "by_type": {
+       "none": [
+        54,
+        1111
+       ]
+      }
+     },
+     "5%": {
+      "caught": 502,
+      "n_fail": 1111,
+      "flagged": 30,
+      "n_good": 585,
+      "catch_ci": [
+       0.4228,
+       0.4812
+      ],
+      "fa_ci": [
+       0.0362,
+       0.0723
+      ],
+      "by_type": {
+       "none": [
+        502,
+        1111
+       ]
+      }
+     }
+    }
+   ],
+   "validated": [
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "gbm_deep",
+      "cut": "global"
+     },
+     "config_sha": "07a173f4ba400021",
+     "tags": {},
+     "search": {
+      "1%": {
+       "caught": 229,
+       "n_fail": 1111,
+       "flagged": 4,
+       "n_good": 585,
+       "catch_ci": [
+        0.1834,
+        0.2309
+       ],
+       "fa_ci": [
+        0.0027,
+        0.0174
+       ],
+       "by_type": {
+        "none": [
+         229,
+         1111
+        ]
+       }
+      },
+      "5%": {
+       "caught": 534,
+       "n_fail": 1111,
+       "flagged": 28,
+       "n_good": 585,
+       "catch_ci": [
+        0.4514,
+        0.51
+       ],
+       "fa_ci": [
+        0.0333,
+        0.0683
+       ],
+       "by_type": {
+        "none": [
+         534,
+         1111
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 81,
+       "n_fail": 314,
+       "flagged": 2,
+       "n_good": 175,
+       "catch_ci": [
+        0.2127,
+        0.3091
+       ],
+       "fa_ci": [
+        0.0031,
+        0.0407
+       ],
+       "by_type": {
+        "none": [
+         81,
+         314
+        ]
+       }
+      },
+      "5%": {
+       "caught": 156,
+       "n_fail": 314,
+       "flagged": 10,
+       "n_good": 175,
+       "catch_ci": [
+        0.4419,
+        0.5518
+       ],
+       "fa_ci": [
+        0.0313,
+        0.102
+       ],
+       "by_type": {
+        "none": [
+         156,
+         314
+        ]
+       }
+      }
+     },
+     "auc_val": 0.8447,
+     "escapes": {
+      "1%": {
+       "cycles": 489,
+       "escapes_lo": 233,
+       "escapes_hi": 314,
+       "per_1000_lo": 476.5,
+       "per_1000_hi": 642.1,
+       "no_checker_per_1000": 642.1,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 489,
+       "escapes_lo": 158,
+       "escapes_hi": 314,
+       "per_1000_lo": 323.1,
+       "per_1000_hi": 642.1,
+       "no_checker_per_1000": 642.1,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4935,
+      "caught": 8,
+      "n_fail": 1111,
+      "catch_ci": [
+       0.0037,
+       0.0141
+      ]
+     },
+     "shuffled_group": {
+      "auc": 0.5125,
+      "caught": 3,
+      "n_fail": 1111,
+      "catch_ci": [
+       0.0009,
+       0.0079
+      ]
+     },
+     "null_row": {
+      "kind": "row",
+      "n": 50,
+      "auc_mean": 0.4981,
+      "auc_sd": 0.0189,
+      "auc_within_mean": 0.4995,
+      "catch_minus_fa_mean": -0.0003,
+      "p_real": 0.0196,
+      "n_groups": 280
+     },
+     "null_group": {
+      "kind": "group",
+      "n": 50,
+      "auc_mean": 0.499,
+      "auc_sd": 0.0237,
+      "auc_within_mean": 0.5042,
+      "catch_minus_fa_mean": -0.0013,
+      "p_real": 0.0196,
+      "n_groups": 280
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": false,
+        "detail": "2/175 flagged, Wilson [0.0031, 0.0407]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "search:none 260->229/1111"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.2127, 0.3091], fa [0.0031, 0.0407]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "row null (n=50): AUC 0.4981\u00b10.0189 (within-fold 0.4995), catch-FA -0.0003, real AUC p=0.0196 | group null (n=50): AUC 0.499\u00b10.0237 (within-fold 0.5042), catch-FA -0.0013, real AUC p=0.0196"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.4635}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": true,
+        "detail": "81 vs incumbent 74"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "x"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "d437c7b616d2534c",
+     "tags": {},
+     "search": {
+      "1%": {
+       "caught": 54,
+       "n_fail": 1111,
+       "flagged": 5,
+       "n_good": 585,
+       "catch_ci": [
+        0.0374,
+        0.0629
+       ],
+       "fa_ci": [
+        0.0037,
+        0.0199
+       ],
+       "by_type": {
+        "none": [
+         54,
+         1111
+        ]
+       }
+      },
+      "5%": {
+       "caught": 502,
+       "n_fail": 1111,
+       "flagged": 30,
+       "n_good": 585,
+       "catch_ci": [
+        0.4228,
+        0.4812
+       ],
+       "fa_ci": [
+        0.0362,
+        0.0723
+       ],
+       "by_type": {
+        "none": [
+         502,
+         1111
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 15,
+       "n_fail": 314,
+       "flagged": 0,
+       "n_good": 175,
+       "catch_ci": [
+        0.0292,
+        0.0773
+       ],
+       "fa_ci": [
+        0.0,
+        0.0215
+       ],
+       "by_type": {
+        "none": [
+         15,
+         314
+        ]
+       }
+      },
+      "5%": {
+       "caught": 155,
+       "n_fail": 314,
+       "flagged": 15,
+       "n_good": 175,
+       "catch_ci": [
+        0.4387,
+        0.5487
+       ],
+       "fa_ci": [
+        0.0526,
+        0.1366
+       ],
+       "by_type": {
+        "none": [
+         155,
+         314
+        ]
+       }
+      }
+     },
+     "auc_val": 0.8021,
+     "escapes": {
+      "1%": {
+       "cycles": 489,
+       "escapes_lo": 299,
+       "escapes_hi": 314,
+       "per_1000_lo": 611.5,
+       "per_1000_hi": 642.1,
+       "no_checker_per_1000": 642.1,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 489,
+       "escapes_lo": 159,
+       "escapes_hi": 314,
+       "per_1000_lo": 325.2,
+       "per_1000_hi": 642.1,
+       "no_checker_per_1000": 642.1,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.5126,
+      "caught": 14,
+      "n_fail": 1111,
+      "catch_ci": [
+       0.0075,
+       0.021
+      ]
+     },
+     "shuffled_group": {
+      "auc": 0.4702,
+      "caught": 1,
+      "n_fail": 1111,
+      "catch_ci": [
+       0.0002,
+       0.0051
+      ]
+     },
+     "null_row": {
+      "kind": "row",
+      "n": 50,
+      "auc_mean": 0.5053,
+      "auc_sd": 0.0184,
+      "auc_within_mean": 0.5058,
+      "catch_minus_fa_mean": -0.0005,
+      "p_real": 0.0196,
+      "n_groups": 280
+     },
+     "null_group": {
+      "kind": "group",
+      "n": 50,
+      "auc_mean": 0.5003,
+      "auc_sd": 0.0218,
+      "auc_within_mean": 0.5013,
+      "catch_minus_fa_mean": -0.0001,
+      "p_real": 0.0196,
+      "n_groups": 280
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "0/175 flagged, Wilson [0.0, 0.0215]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:none 74->15/314; search:none 260->54/1111"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.0292, 0.0773], fa [0.0, 0.0215]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "row null (n=50): AUC 0.5053\u00b10.0184 (within-fold 0.5058), catch-FA -0.0005, real AUC p=0.0196 | group null (n=50): AUC 0.5003\u00b10.0218 (within-fold 0.5013), catch-FA -0.0001, real AUC p=0.0196"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.4635}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "15 vs incumbent 74"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    }
+   ],
+   "triage_search": {
+    "failures": 1111,
+    "caught_best": 260,
+    "misses": 851,
+    "learnable_from_recorded": 24,
+    "needs_missing_signal": 827,
+    "by_missing_signal": {
+     "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 827
+    },
+    "ceiling": [
+     284,
+     1111
+    ],
+    "ceiling_rate": 0.2556,
+    "union_flagged_good": [
+     10,
+     585
+    ],
+    "note": "learnable = caught out-of-fold at the 1% point by some robot-valid config in this batch (union of configs: an optimistic upper bound; the union's own false alarms are shown)"
+   },
+   "hygiene": {
+    "search_validation_disjoint": true,
+    "sealed_not_in_working_cache": true,
+    "cv_folds_disjoint": true,
+    "adjacent_group_label_auc_within_0.30_0.70": true,
+    "adjacent_group_label_auc": 0.4635
+   }
+  }
+ },
+ "gates_sha": "53d16347f73f67961c830abf9c3f422dc36678a6789a4c4dba356cd400cb90d6",
+ "git": [
+  "8411cce68aae84110b259a86ef5f1080552bff3e",
+  false
+ ],
+ "code_sha": "789528bbe5db3cdf",
+ "minutes": 121.5,
+ "t": "Tue Dec  8 08:28:43 2026"
+}

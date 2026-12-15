@@ -1,0 +1,33 @@
+{
+ "round": "R1",
+ "change": "+ gripper width stats",
+ "why": "failed grasps/drops should show in gripper closure",
+ "cfg": {
+  "model": "logit",
+  "groups": [
+   "ft",
+   "grip"
+  ]
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.41471571906354515,
+  "lo": 0.35785953177257523,
+  "hi": 0.47165551839464837,
+  "fa": 0.05032907471931862,
+  "auroc": 0.7922731210111911
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.09698996655518395,
+  "lo": 0.06354515050167224,
+  "hi": 0.13043478260869565,
+  "fa": 0.03484320557491289,
+  "auroc": 0.6886925964338477
+ },
+ "latency_ms": 0.7762375007587252,
+ "kept": true,
+ "vs": "R0",
+ "base": null,
+ "note": "re-judged after rule fix"
+}

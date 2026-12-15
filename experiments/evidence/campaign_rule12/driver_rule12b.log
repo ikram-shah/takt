@@ -1,0 +1,11 @@
+2026-12-12T00:58:37Z x86_64 s12100 start
+2026-12-12T00:58:37Z aarch64le s13100 start
+2026-12-12T01:04:40Z x86_64 s12100 end: trials: 1200  fail lines: 0
+2026-12-12T01:04:40Z x86_64 s12101 start
+2026-12-12T01:04:40Z aarch64le s13100 end: trials: 1200  fail lines: 0
+2026-12-12T01:04:40Z aarch64le s13101 start
+2026-12-12T01:10:43Z aarch64le s13101 end: trials: 154  fail lines: 0
+2026-12-12T01:10:43Z aarch64le s13102 start
+2026-12-12T01:19:41Z x86_64 s12101 STALLED (ssh silent): rebooting the guest
+2026-12-12T01:26:47Z aarch64le s13102 end: trials: 0  fail lines: 0
+2026-12-12T01:26:47Z aarch64le s13103 start

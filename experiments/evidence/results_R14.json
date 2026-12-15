@@ -1,0 +1,37 @@
+{
+ "round": "R14",
+ "change": "window length: stats from a 64-step window instead of 128",
+ "why": "64 frames x 16 values = 1024 floats, the CHECK window limit",
+ "cfg": {
+  "model": "gbm",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ],
+  "inner_fa": 0.03,
+  "dur": true,
+  "grid": 64
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.5250836120401338,
+  "lo": 0.47157190635451507,
+  "hi": 0.5785953177257525,
+  "fa": 0.057297715834301204,
+  "auroc": 0.9239392632817871
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.10367892976588629,
+  "lo": 0.07023411371237458,
+  "hi": 0.14046822742474915,
+  "fa": 0.03948896631823461,
+  "auroc": 0.6712917105281898
+ },
+ "latency_ms": 4.3836859995280975,
+ "kept": false,
+ "vs": "R9",
+ "base": null,
+ "note": null
+}

@@ -1,0 +1,10 @@
+PASS  clean
+PASS  missed-then-ok
+PASS  retry-storm
+PASS  out-of-time
+PASS  hung-policy
+PASS  stale-sensor
+PASS  duplicate-id
+PASS  unsure
+PASS  ai-release
+all scenarios match

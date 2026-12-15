@@ -1,0 +1,442 @@
+{
+ "round": "R22",
+ "per_dataset": {
+  "hsr": {
+   "steps": 356,
+   "failures": 261,
+   "good": 95,
+   "let_through": [
+    0,
+    261,
+    [
+     0.0,
+     0.0145
+    ]
+   ],
+   "to_person": [
+    140,
+    356,
+    [
+     0.3439,
+     0.4449
+    ]
+   ],
+   "good_committed": [
+    0,
+    95,
+    [
+     0.0,
+     0.0389
+    ]
+   ],
+   "rejected": [
+    216,
+    356
+   ],
+   "reject_precision": [
+    204,
+    216,
+    [
+     0.9054,
+     0.9679
+    ]
+   ],
+   "goods_rejected": [
+    12,
+    95
+   ],
+   "looked_again": [
+    141,
+    356
+   ]
+  },
+  "reassemble": {
+   "steps": 3608,
+   "failures": 355,
+   "good": 3253,
+   "let_through": [
+    1,
+    355,
+    [
+     0.0005,
+     0.0158
+    ]
+   ],
+   "to_person": [
+    2407,
+    3608,
+    [
+     0.6516,
+     0.6823
+    ]
+   ],
+   "good_committed": [
+    881,
+    3253,
+    [
+     0.2558,
+     0.2864
+    ]
+   ],
+   "rejected": [
+    319,
+    3608
+   ],
+   "reject_precision": [
+    269,
+    319,
+    [
+     0.7993,
+     0.879
+    ]
+   ],
+   "goods_rejected": [
+    50,
+    3253
+   ],
+   "looked_again": [
+    2818,
+    3608
+   ]
+  },
+  "droid:CLVR": {
+   "steps": 777,
+   "failures": 391,
+   "good": 386,
+   "let_through": [
+    0,
+    391,
+    [
+     0.0,
+     0.0097
+    ]
+   ],
+   "to_person": [
+    516,
+    777,
+    [
+     0.6301,
+     0.6964
+    ]
+   ],
+   "good_committed": [
+    31,
+    386,
+    [
+     0.0572,
+     0.1117
+    ]
+   ],
+   "rejected": [
+    230,
+    777
+   ],
+   "reject_precision": [
+    219,
+    230,
+    [
+     0.9164,
+     0.9731
+    ]
+   ],
+   "goods_rejected": [
+    11,
+    386
+   ],
+   "looked_again": [
+    544,
+    777
+   ]
+  },
+  "droid:RAIL": {
+   "steps": 3253,
+   "failures": 2502,
+   "good": 751,
+   "let_through": [
+    23,
+    2502,
+    [
+     0.0061,
+     0.0138
+    ]
+   ],
+   "to_person": [
+    952,
+    3253,
+    [
+     0.2773,
+     0.3085
+    ]
+   ],
+   "good_committed": [
+    176,
+    751,
+    [
+     0.2055,
+     0.266
+    ]
+   ],
+   "rejected": [
+    2102,
+    3253
+   ],
+   "reject_precision": [
+    2001,
+    2102,
+    [
+     0.942,
+     0.9603
+    ]
+   ],
+   "goods_rejected": [
+    101,
+    751
+   ],
+   "looked_again": [
+    1011,
+    3253
+   ]
+  },
+  "droid:RPL": {
+   "steps": 1132,
+   "failures": 564,
+   "good": 568,
+   "let_through": [
+    7,
+    564,
+    [
+     0.006,
+     0.0254
+    ]
+   ],
+   "to_person": [
+    774,
+    1132,
+    [
+     0.6561,
+     0.7102
+    ]
+   ],
+   "good_committed": [
+    16,
+    568,
+    [
+     0.0174,
+     0.0453
+    ]
+   ],
+   "rejected": [
+    335,
+    1132
+   ],
+   "reject_precision": [
+    297,
+    335,
+    [
+     0.8481,
+     0.9162
+    ]
+   ],
+   "goods_rejected": [
+    38,
+    568
+   ],
+   "looked_again": [
+    790,
+    1132
+   ]
+  },
+  "droid:TRI": {
+   "steps": 2185,
+   "failures": 1425,
+   "good": 760,
+   "let_through": [
+    9,
+    1425,
+    [
+     0.0033,
+     0.012
+    ]
+   ],
+   "to_person": [
+    1248,
+    2185,
+    [
+     0.5503,
+     0.5918
+    ]
+   ],
+   "good_committed": [
+    128,
+    760,
+    [
+     0.1435,
+     0.1967
+    ]
+   ],
+   "rejected": [
+    800,
+    2185
+   ],
+   "reject_precision": [
+    763,
+    800,
+    [
+     0.9369,
+     0.9663
+    ]
+   ],
+   "goods_rejected": [
+    37,
+    760
+   ],
+   "looked_again": [
+    1284,
+    2185
+   ]
+  },
+  "droid:IRIS": {
+   "steps": 365,
+   "failures": 178,
+   "good": 187,
+   "let_through": [
+    0,
+    178,
+    [
+     0.0,
+     0.0211
+    ]
+   ],
+   "to_person": [
+    253,
+    365,
+    [
+     0.644,
+     0.7382
+    ]
+   ],
+   "good_committed": [
+    0,
+    187,
+    [
+     0.0,
+     0.0201
+    ]
+   ],
+   "rejected": [
+    112,
+    365
+   ],
+   "reject_precision": [
+    97,
+    112,
+    [
+     0.7907,
+     0.9171
+    ]
+   ],
+   "goods_rejected": [
+    15,
+    187
+   ],
+   "looked_again": [
+    261,
+    365
+   ]
+  },
+  "droid:PennPAL": {
+   "steps": 166,
+   "failures": 88,
+   "good": 78,
+   "let_through": [
+    0,
+    88,
+    [
+     0.0,
+     0.0418
+    ]
+   ],
+   "to_person": [
+    134,
+    166,
+    [
+     0.7405,
+     0.86
+    ]
+   ],
+   "good_committed": [
+    0,
+    78,
+    [
+     0.0,
+     0.0469
+    ]
+   ],
+   "rejected": [
+    32,
+    166
+   ],
+   "reject_precision": [
+    31,
+    32,
+    [
+     0.8426,
+     0.9945
+    ]
+   ],
+   "goods_rejected": [
+    1,
+    78
+   ],
+   "looked_again": [
+    138,
+    166
+   ]
+  }
+ },
+ "pooled": {
+  "steps": 11842,
+  "failures": 5764,
+  "good": 6078,
+  "let_through": [
+   40,
+   5764,
+   [
+    0.0051,
+    0.0094
+   ]
+  ],
+  "to_person": [
+   6424,
+   11842,
+   [
+    0.5335,
+    0.5514
+   ]
+  ],
+  "good_committed": [
+   1232,
+   6078,
+   [
+    0.1928,
+    0.213
+   ]
+  ],
+  "rejected": [
+   4146,
+   11842
+  ],
+  "reject_precision": [
+   3881,
+   4146,
+   [
+    0.9282,
+    0.9431
+   ]
+  ],
+  "goods_rejected": [
+   265,
+   6078
+  ]
+ }
+}

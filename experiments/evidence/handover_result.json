@@ -1,0 +1,66 @@
+{
+ "0.5": {
+  "thr": 0.45651734041279035,
+  "catch": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "fa": 0.0,
+  "caught_n": "0/110",
+  "fa_n": "0/41",
+  "auroc": 0.532039911308204,
+  "diag_catch_at_5pct_on_handover": 0.06363636363636363,
+  "diag_fa": 0.04878048780487805,
+  "score_median_succ": 0.00022501784352678885,
+  "score_median_fail": 0.0002439994324781922
+ },
+ "1.0": {
+  "thr": 0.6998395800011499,
+  "catch": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "fa": 0.0,
+  "caught_n": "0/110",
+  "fa_n": "0/41",
+  "auroc": 0.6864745011086474,
+  "diag_catch_at_5pct_on_handover": 0.38181818181818183,
+  "diag_fa": 0.04878048780487805,
+  "score_median_succ": 0.006867577693107808,
+  "score_median_fail": 0.02197522454220505
+ },
+ "by_robot_task": {
+  "Kinova Gen3 / human to robot handover": {
+   "caught": "0/18",
+   "fa": "0/6"
+  },
+  "Kinova Gen3 / robot to human handover": {
+   "caught": "0/23",
+   "fa": "0/7"
+  },
+  "Toyota HSR / human to robot handover": {
+   "caught": "0/33",
+   "fa": "0/16"
+  },
+  "Toyota HSR / robot to human handover": {
+   "caught": "0/36",
+   "fa": "0/12"
+  }
+ },
+ "ref_val_on_reassemble_dev": {
+  "full": {
+   "frac": 1.0,
+   "catch": 0.10033444816053512,
+   "lo": 0.06688963210702341,
+   "hi": 0.13377926421404682,
+   "fa": 0.07084785133565621,
+   "auroc": 0.7032487955075444
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.07357859531772576,
+   "lo": 0.046822742474916385,
+   "hi": 0.10367892976588629,
+   "fa": 0.03368176538908246,
+   "auroc": 0.6559482699461491
+  }
+ }
+}

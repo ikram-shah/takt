@@ -1,0 +1,1467 @@
+rule12/aarch64le_s13000: trace0: records=2300 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13000: trace1: records=2252 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13000: trace2: records=2282 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13000: trace3: records=2352 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13000: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13000: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13000: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13000: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13000: trials: 1200  fail lines: 0
+rule12/aarch64le_s13001: trace0: records=2222 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13001: trace1: records=2452 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13001: trace2: records=2434 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13001: trace3: records=2381 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13001: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13001: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13001: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13001: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13001: trials: 1200  fail lines: 0
+rule12/aarch64le_s13002: trace0: records=2318 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13002: trace1: records=2332 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13002: trace2: records=2332 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13002: trace3: records=2269 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13002: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13002: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13002: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13002: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13002: trials: 1200  fail lines: 0
+rule12/aarch64le_s13003: trace0: records=2312 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13003: trace1: records=2413 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13003: trace2: records=2386 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13003: trace3: records=2396 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13003: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13003: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13003: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13003: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13003: trials: 1200  fail lines: 0
+rule12/aarch64le_s13004: trace0: records=2338 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13004: trace1: records=2298 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13004: trace2: records=2290 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13004: trace3: records=2398 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13004: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13004: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13004: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13004: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13004: trials: 1200  fail lines: 0
+rule12/aarch64le_s13006: trace0: records=2309 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13006: trace1: records=2353 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13006: trace2: records=2319 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13006: trace3: records=2242 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13006: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13006: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13006: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13006: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13006: trials: 1200  fail lines: 0
+rule12/aarch64le_s13007: trace0: records=2383 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13007: trace1: records=2368 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13007: trace2: records=2342 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13007: trace3: records=2313 chain=ok head=matches takt-mgr
+rule12/aarch64le_s13007: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13007: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13007: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13007: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/aarch64le_s13007: trials: 1200  fail lines: 0
+rule12/x86_64_s12000: trace0: records=2398 chain=ok head=matches takt-mgr
+rule12/x86_64_s12000: trace1: records=2353 chain=ok head=matches takt-mgr
+rule12/x86_64_s12000: trace2: records=2319 chain=ok head=matches takt-mgr
+rule12/x86_64_s12000: trace3: records=2369 chain=ok head=matches takt-mgr
+rule12/x86_64_s12000: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12000: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12000: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12000: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12000: trials: 1200  fail lines: 0
+rule12/x86_64_s12001: trace0: records=2267 chain=ok head=matches takt-mgr
+rule12/x86_64_s12001: trace1: records=2411 chain=ok head=matches takt-mgr
+rule12/x86_64_s12001: trace2: records=2283 chain=ok head=matches takt-mgr
+rule12/x86_64_s12001: trace3: records=2394 chain=ok head=matches takt-mgr
+rule12/x86_64_s12001: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12001: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12001: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12001: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12001: trials: 1200  fail lines: 0
+rule12/x86_64_s12002: trace0: records=2410 chain=ok head=matches takt-mgr
+rule12/x86_64_s12002: trace1: records=2244 chain=ok head=matches takt-mgr
+rule12/x86_64_s12002: trace2: records=2329 chain=ok head=matches takt-mgr
+rule12/x86_64_s12002: trace3: records=2327 chain=ok head=matches takt-mgr
+rule12/x86_64_s12002: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12002: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12002: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12002: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12002: trials: 1200  fail lines: 0
+rule12/x86_64_s12003: trace0: records=2369 chain=ok head=matches takt-mgr
+rule12/x86_64_s12003: trace1: records=2294 chain=ok head=matches takt-mgr
+rule12/x86_64_s12003: trace2: records=2250 chain=ok head=matches takt-mgr
+rule12/x86_64_s12003: trace3: records=2308 chain=ok head=matches takt-mgr
+rule12/x86_64_s12003: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12003: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12003: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12003: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12003: trials: 1200  fail lines: 0
+rule12/x86_64_s12004: trace0: records=2353 chain=ok head=matches takt-mgr
+rule12/x86_64_s12004: trace1: records=2352 chain=ok head=matches takt-mgr
+rule12/x86_64_s12004: trace2: records=2382 chain=ok head=matches takt-mgr
+rule12/x86_64_s12004: trace3: records=2325 chain=ok head=matches takt-mgr
+rule12/x86_64_s12004: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12004: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12004: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12004: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12004: trials: 1200  fail lines: 0
+rule12/x86_64_s12005: trace0: records=2289 chain=ok head=matches takt-mgr
+rule12/x86_64_s12005: trace1: records=2321 chain=ok head=matches takt-mgr
+rule12/x86_64_s12005: trace2: records=2386 chain=ok head=matches takt-mgr
+rule12/x86_64_s12005: trace3: records=2450 chain=ok head=matches takt-mgr
+rule12/x86_64_s12005: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12005: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12005: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12005: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12005: trials: 1200  fail lines: 0
+rule12/x86_64_s12006: trace0: records=2334 chain=ok head=matches takt-mgr
+rule12/x86_64_s12006: trace1: records=2295 chain=ok head=matches takt-mgr
+rule12/x86_64_s12006: trace2: records=2345 chain=ok head=matches takt-mgr
+rule12/x86_64_s12006: trace3: records=2391 chain=ok head=matches takt-mgr
+rule12/x86_64_s12006: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12006: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12006: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12006: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12006: trials: 1200  fail lines: 0
+rule12/x86_64_s12007: trace0: records=2397 chain=ok head=matches takt-mgr
+rule12/x86_64_s12007: trace1: records=2316 chain=ok head=matches takt-mgr
+rule12/x86_64_s12007: trace2: records=2389 chain=ok head=matches takt-mgr
+rule12/x86_64_s12007: trace3: records=2248 chain=ok head=matches takt-mgr
+rule12/x86_64_s12007: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12007: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12007: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12007: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12/x86_64_s12007: trials: 1200  fail lines: 0
+rule12b/aarch64le_s13100: trace0: records=2418 chain=ok head=matches takt-mgr
+rule12b/aarch64le_s13100: trace1: records=2350 chain=ok head=matches takt-mgr
+rule12b/aarch64le_s13100: trace2: records=2246 chain=ok head=matches takt-mgr
+rule12b/aarch64le_s13100: trace3: records=2358 chain=ok head=matches takt-mgr
+rule12b/aarch64le_s13100: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12b/aarch64le_s13100: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12b/aarch64le_s13100: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12b/aarch64le_s13100: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12b/aarch64le_s13100: trials: 1200  fail lines: 0
+rule12b/x86_64_s12100: trace0: records=2261 chain=ok head=matches takt-mgr
+rule12b/x86_64_s12100: trace1: records=2332 chain=ok head=matches takt-mgr
+rule12b/x86_64_s12100: trace2: records=2384 chain=ok head=matches takt-mgr
+rule12b/x86_64_s12100: trace3: records=2399 chain=ok head=matches takt-mgr
+rule12b/x86_64_s12100: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12b/x86_64_s12100: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12b/x86_64_s12100: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12b/x86_64_s12100: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12b/x86_64_s12100: trials: 1200  fail lines: 0
+rule12c/aarch64le_s13200: trace0: records=2450 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13200: trace1: records=2227 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13200: trace2: records=2473 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13200: trace3: records=2293 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13200: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13200: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13200: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13200: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13200: trials: 1200  fail lines: 0
+rule12c/aarch64le_s13201: trace0: records=2353 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13201: trace1: records=2305 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13201: trace2: records=2362 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13201: trace3: records=2377 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13201: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13201: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13201: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13201: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13201: trials: 1200  fail lines: 0
+rule12c/aarch64le_s13202: trace0: records=2214 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13202: trace1: records=2327 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13202: trace2: records=2379 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13202: trace3: records=2387 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13202: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13202: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13202: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13202: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13202: trials: 1200  fail lines: 0
+rule12c/aarch64le_s13203: trace0: records=2265 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13203: trace1: records=2372 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13203: trace2: records=2379 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13203: trace3: records=2381 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13203: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13203: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13203: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13203: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13203: trials: 1200  fail lines: 0
+rule12c/aarch64le_s13204: trace0: records=2369 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13204: trace1: records=2321 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13204: trace2: records=2292 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13204: trace3: records=2372 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13204: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13204: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13204: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13204: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13204: trials: 1200  fail lines: 0
+rule12c/aarch64le_s13205: trace0: records=2372 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13205: trace1: records=2382 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13205: trace2: records=2324 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13205: trace3: records=2378 chain=ok head=matches takt-mgr
+rule12c/aarch64le_s13205: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13205: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13205: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13205: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/aarch64le_s13205: trials: 1200  fail lines: 0
+rule12c/x86_64_s12200: trace0: records=2337 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12200: trace1: records=2329 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12200: trace2: records=2310 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12200: trace3: records=2356 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12200: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12200: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12200: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12200: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12200: trials: 1200  fail lines: 0
+rule12c/x86_64_s12201: trace0: records=2269 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12201: trace1: records=2318 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12201: trace2: records=2413 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12201: trace3: records=2333 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12201: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12201: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12201: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12201: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12201: trials: 1200  fail lines: 0
+rule12c/x86_64_s12202: trace0: records=2290 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12202: trace1: records=2311 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12202: trace2: records=2385 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12202: trace3: records=2290 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12202: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12202: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12202: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12202: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12202: trials: 1200  fail lines: 0
+rule12c/x86_64_s12203: trace0: records=2358 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12203: trace1: records=2432 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12203: trace2: records=2332 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12203: trace3: records=2433 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12203: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12203: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12203: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12203: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12203: trials: 1200  fail lines: 0
+rule12c/x86_64_s12204: trace0: records=2305 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12204: trace1: records=2303 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12204: trace2: records=2410 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12204: trace3: records=2478 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12204: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12204: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12204: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12204: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12204: trials: 1200  fail lines: 0
+rule12c/x86_64_s12205: trace0: records=2261 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12205: trace1: records=2376 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12205: trace2: records=2342 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12205: trace3: records=2397 chain=ok head=matches takt-mgr
+rule12c/x86_64_s12205: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12205: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12205: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12205: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12c/x86_64_s12205: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13400: trace0: records=2352 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13400: trace1: records=2317 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13400: trace2: records=2326 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13400: trace3: records=2437 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13400: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13400: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13400: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13400: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13400: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13402: trace0: records=2334 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13402: trace1: records=2307 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13402: trace2: records=2333 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13402: trace3: records=2323 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13402: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13402: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13402: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13402: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13402: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13404: trace0: records=2377 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13404: trace1: records=2378 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13404: trace2: records=2330 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13404: trace3: records=2375 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13404: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13404: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13404: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13404: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13404: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13406: trace0: records=2347 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13406: trace1: records=2215 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13406: trace2: records=2277 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13406: trace3: records=2399 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13406: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13406: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13406: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13406: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13406: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13408: trace0: records=2254 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13408: trace1: records=2335 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13408: trace2: records=2403 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13408: trace3: records=2350 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13408: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13408: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13408: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13408: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13408: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13410: trace0: records=2409 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13410: trace1: records=2307 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13410: trace2: records=2431 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13410: trace3: records=2351 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13410: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13410: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13410: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13410: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13410: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13412: trace0: records=2384 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13412: trace1: records=2509 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13412: trace2: records=2396 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13412: trace3: records=2335 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13412: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13412: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13412: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13412: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13412: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13416: trace0: records=2318 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13416: trace1: records=2304 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13416: trace2: records=2297 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13416: trace3: records=2309 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13416: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13416: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13416: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13416: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13416: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13418: trace0: records=2322 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13418: trace1: records=2426 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13418: trace2: records=2245 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13418: trace3: records=2358 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13418: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13418: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13418: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13418: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13418: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13420: trace0: records=2281 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13420: trace1: records=2384 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13420: trace2: records=2352 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13420: trace3: records=2358 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13420: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13420: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13420: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13420: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13420: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13422: trace0: records=2369 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13422: trace1: records=2399 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13422: trace2: records=2416 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13422: trace3: records=2343 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13422: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13422: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13422: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13422: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13422: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13424: trace0: records=2399 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13424: trace1: records=2442 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13424: trace2: records=2234 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13424: trace3: records=2351 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13424: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13424: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13424: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13424: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13424: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13426: trace0: records=2316 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13426: trace1: records=2375 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13426: trace2: records=2366 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13426: trace3: records=2258 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13426: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13426: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13426: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13426: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13426: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13428: trace0: records=2425 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13428: trace1: records=2297 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13428: trace2: records=2314 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13428: trace3: records=2359 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13428: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13428: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13428: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13428: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13428: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13430: trace0: records=2331 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13430: trace1: records=2289 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13430: trace2: records=2324 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13430: trace3: records=2323 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13430: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13430: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13430: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13430: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13430: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13432: trace0: records=2417 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13432: trace1: records=2421 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13432: trace2: records=2449 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13432: trace3: records=2424 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13432: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13432: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13432: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13432: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13432: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13434: trace0: records=2291 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13434: trace1: records=2331 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13434: trace2: records=2383 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13434: trace3: records=2325 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13434: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13434: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13434: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13434: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13434: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13436: trace0: records=2315 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13436: trace1: records=2367 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13436: trace2: records=2413 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13436: trace3: records=2324 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13436: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13436: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13436: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13436: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13436: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13438: trace0: records=2331 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13438: trace1: records=2270 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13438: trace2: records=2366 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13438: trace3: records=2352 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13438: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13438: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13438: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13438: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13438: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13440: trace0: records=2341 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13440: trace1: records=2283 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13440: trace2: records=2330 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13440: trace3: records=2276 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13440: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13440: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13440: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13440: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13440: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13442: trace0: records=2245 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13442: trace1: records=2308 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13442: trace2: records=2280 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13442: trace3: records=2404 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13442: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13442: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13442: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13442: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13442: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13444: trace0: records=2316 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13444: trace1: records=2332 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13444: trace2: records=2357 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13444: trace3: records=2382 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13444: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13444: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13444: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13444: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13444: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13446: trace0: records=2364 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13446: trace1: records=2355 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13446: trace2: records=2315 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13446: trace3: records=2372 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13446: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13446: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13446: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13446: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13446: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13448: trace0: records=2398 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13448: trace1: records=2307 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13448: trace2: records=2295 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13448: trace3: records=2406 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13448: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13448: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13448: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13448: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13448: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13450: trace0: records=2352 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13450: trace1: records=2353 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13450: trace2: records=2302 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13450: trace3: records=2257 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13450: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13450: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13450: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13450: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13450: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13452: trace0: records=2332 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13452: trace1: records=2327 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13452: trace2: records=2270 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13452: trace3: records=2334 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13452: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13452: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13452: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13452: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13452: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13454: trace0: records=2417 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13454: trace1: records=2237 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13454: trace2: records=2338 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13454: trace3: records=2352 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13454: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13454: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13454: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13454: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13454: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13456: trace0: records=2281 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13456: trace1: records=2315 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13456: trace2: records=2261 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13456: trace3: records=2364 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13456: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13456: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13456: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13456: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13456: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13458: trace0: records=2293 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13458: trace1: records=2436 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13458: trace2: records=2303 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13458: trace3: records=2346 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13458: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13458: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13458: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13458: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13458: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13460: trace0: records=2356 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13460: trace1: records=2368 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13460: trace2: records=2299 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13460: trace3: records=2274 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13460: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13460: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13460: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13460: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13460: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13462: trace0: records=2425 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13462: trace1: records=2392 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13462: trace2: records=2297 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13462: trace3: records=2247 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13462: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13462: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13462: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13462: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13462: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13464: trace0: records=2359 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13464: trace1: records=2318 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13464: trace2: records=2262 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13464: trace3: records=2316 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13464: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13464: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13464: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13464: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13464: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13466: trace0: records=2251 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13466: trace1: records=2391 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13466: trace2: records=2256 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13466: trace3: records=2451 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13466: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13466: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13466: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13466: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13466: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13468: trace0: records=2413 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13468: trace1: records=2406 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13468: trace2: records=2330 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13468: trace3: records=2299 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13468: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13468: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13468: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13468: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13468: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13470: trace0: records=2345 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13470: trace1: records=2263 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13470: trace2: records=2271 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13470: trace3: records=2302 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13470: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13470: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13470: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13470: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13470: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13472: trace0: records=2354 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13472: trace1: records=2344 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13472: trace2: records=2338 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13472: trace3: records=2354 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13472: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13472: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13472: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13472: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13472: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13474: trace0: records=2395 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13474: trace1: records=2371 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13474: trace2: records=2369 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13474: trace3: records=2396 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13474: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13474: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13474: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13474: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13474: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13476: trace0: records=2349 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13476: trace1: records=2329 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13476: trace2: records=2361 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13476: trace3: records=2388 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13476: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13476: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13476: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13476: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13476: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13478: trace0: records=2332 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13478: trace1: records=2261 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13478: trace2: records=2339 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13478: trace3: records=2243 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13478: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13478: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13478: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13478: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13478: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13480: trace0: records=2288 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13480: trace1: records=2327 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13480: trace2: records=2337 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13480: trace3: records=2389 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13480: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13480: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13480: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13480: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13480: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13484: trace0: records=2348 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13484: trace1: records=2357 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13484: trace2: records=2366 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13484: trace3: records=2398 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13484: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13484: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13484: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13484: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13484: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13486: trace0: records=2386 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13486: trace1: records=2370 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13486: trace2: records=2353 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13486: trace3: records=2463 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13486: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13486: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13486: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13486: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13486: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13488: trace0: records=2284 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13488: trace1: records=2392 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13488: trace2: records=2233 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13488: trace3: records=2467 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13488: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13488: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13488: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13488: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13488: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13490: trace0: records=2374 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13490: trace1: records=2281 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13490: trace2: records=2346 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13490: trace3: records=2439 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13490: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13490: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13490: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13490: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13490: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13492: trace0: records=2258 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13492: trace1: records=2370 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13492: trace2: records=2341 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13492: trace3: records=2289 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13492: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13492: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13492: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13492: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13492: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13494: trace0: records=2310 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13494: trace1: records=2458 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13494: trace2: records=2438 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13494: trace3: records=2268 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13494: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13494: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13494: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13494: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13494: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13496: trace0: records=2404 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13496: trace1: records=2302 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13496: trace2: records=2394 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13496: trace3: records=2339 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13496: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13496: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13496: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13496: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13496: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13498: trace0: records=2342 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13498: trace1: records=2449 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13498: trace2: records=2305 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13498: trace3: records=2314 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13498: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13498: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13498: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13498: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13498: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13500: trace0: records=2377 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13500: trace1: records=2294 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13500: trace2: records=2308 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13500: trace3: records=2340 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13500: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13500: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13500: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13500: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13500: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13502: trace0: records=2283 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13502: trace1: records=2323 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13502: trace2: records=2399 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13502: trace3: records=2266 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13502: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13502: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13502: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13502: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13502: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13504: trace0: records=2275 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13504: trace1: records=2326 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13504: trace2: records=2343 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13504: trace3: records=2449 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13504: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13504: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13504: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13504: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13504: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13506: trace0: records=2469 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13506: trace1: records=2456 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13506: trace2: records=2361 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13506: trace3: records=2297 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13506: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13506: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13506: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13506: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13506: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13508: trace0: records=2340 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13508: trace1: records=2390 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13508: trace2: records=2492 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13508: trace3: records=2332 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13508: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13508: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13508: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13508: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13508: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13510: trace0: records=2242 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13510: trace1: records=2194 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13510: trace2: records=2275 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13510: trace3: records=2236 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13510: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13510: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13510: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13510: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13510: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13512: trace0: records=2327 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13512: trace1: records=2400 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13512: trace2: records=2377 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13512: trace3: records=2339 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13512: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13512: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13512: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13512: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13512: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13514: trace0: records=2322 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13514: trace1: records=2330 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13514: trace2: records=2301 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13514: trace3: records=2359 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13514: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13514: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13514: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13514: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13514: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13516: trace0: records=2397 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13516: trace1: records=2283 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13516: trace2: records=2332 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13516: trace3: records=2369 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13516: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13516: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13516: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13516: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13516: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13518: trace0: records=2343 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13518: trace1: records=2410 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13518: trace2: records=2230 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13518: trace3: records=2357 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13518: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13518: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13518: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13518: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13518: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13520: trace0: records=2384 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13520: trace1: records=2384 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13520: trace2: records=2231 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13520: trace3: records=2458 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13520: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13520: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13520: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13520: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13520: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13522: trace0: records=2430 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13522: trace1: records=2318 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13522: trace2: records=2479 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13522: trace3: records=2258 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13522: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13522: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13522: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13522: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13522: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13524: trace0: records=2400 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13524: trace1: records=2324 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13524: trace2: records=2343 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13524: trace3: records=2323 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13524: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13524: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13524: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13524: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13524: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13526: trace0: records=2413 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13526: trace1: records=2386 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13526: trace2: records=2289 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13526: trace3: records=2340 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13526: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13526: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13526: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13526: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13526: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13528: trace0: records=2383 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13528: trace1: records=2288 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13528: trace2: records=2308 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13528: trace3: records=2448 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13528: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13528: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13528: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13528: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13528: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13530: trace0: records=2310 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13530: trace1: records=2322 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13530: trace2: records=2410 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13530: trace3: records=2341 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13530: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13530: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13530: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13530: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13530: trials: 1200  fail lines: 0
+rule12d/aarch64le_s13532: trace0: records=2351 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13532: trace1: records=2393 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13532: trace2: records=2336 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13532: trace3: records=2372 chain=ok head=matches takt-mgr
+rule12d/aarch64le_s13532: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13532: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13532: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13532: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/aarch64le_s13532: trials: 1200  fail lines: 0
+rule12d/x86_64_s12400: trace0: records=2413 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12400: trace1: records=2348 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12400: trace2: records=2305 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12400: trace3: records=2317 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12400: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12400: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12400: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12400: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12400: trials: 1200  fail lines: 0
+rule12d/x86_64_s12402: trace0: records=2334 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12402: trace1: records=2399 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12402: trace2: records=2384 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12402: trace3: records=2344 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12402: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12402: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12402: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12402: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12402: trials: 1200  fail lines: 0
+rule12d/x86_64_s12404: trace0: records=2447 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12404: trace1: records=2303 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12404: trace2: records=2380 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12404: trace3: records=2359 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12404: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12404: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12404: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12404: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12404: trials: 1200  fail lines: 0
+rule12d/x86_64_s12406: trace0: records=2313 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12406: trace1: records=2285 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12406: trace2: records=2350 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12406: trace3: records=2353 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12406: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12406: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12406: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12406: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12406: trials: 1200  fail lines: 0
+rule12d/x86_64_s12408: trace0: records=2337 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12408: trace1: records=2277 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12408: trace2: records=2322 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12408: trace3: records=2340 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12408: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12408: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12408: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12408: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12408: trials: 1200  fail lines: 0
+rule12d/x86_64_s12410: trace0: records=2388 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12410: trace1: records=2385 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12410: trace2: records=2448 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12410: trace3: records=2382 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12410: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12410: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12410: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12410: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12410: trials: 1200  fail lines: 0
+rule12d/x86_64_s12412: trace0: records=2306 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12412: trace1: records=2274 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12412: trace2: records=2405 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12412: trace3: records=2329 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12412: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12412: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12412: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12412: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12412: trials: 1200  fail lines: 0
+rule12d/x86_64_s12414: trace0: records=2479 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12414: trace1: records=2554 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12414: trace2: records=2376 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12414: trace3: records=2395 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12414: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12414: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12414: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12414: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12414: trials: 1200  fail lines: 0
+rule12d/x86_64_s12416: trace0: records=2381 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12416: trace1: records=2392 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12416: trace2: records=2440 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12416: trace3: records=2440 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12416: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12416: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12416: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12416: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12416: trials: 1200  fail lines: 0
+rule12d/x86_64_s12418: trace0: records=2312 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12418: trace1: records=2376 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12418: trace2: records=2433 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12418: trace3: records=2349 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12418: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12418: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12418: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12418: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12418: trials: 1200  fail lines: 0
+rule12d/x86_64_s12420: trace0: records=2348 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12420: trace1: records=2385 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12420: trace2: records=2298 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12420: trace3: records=2402 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12420: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12420: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12420: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12420: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12420: trials: 1200  fail lines: 0
+rule12d/x86_64_s12422: trace0: records=2384 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12422: trace1: records=2300 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12422: trace2: records=2358 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12422: trace3: records=2378 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12422: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12422: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12422: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12422: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12422: trials: 1200  fail lines: 0
+rule12d/x86_64_s12424: trace0: records=2416 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12424: trace1: records=2407 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12424: trace2: records=2365 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12424: trace3: records=2358 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12424: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12424: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12424: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12424: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12424: trials: 1200  fail lines: 0
+rule12d/x86_64_s12426: trace0: records=2311 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12426: trace1: records=2309 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12426: trace2: records=2411 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12426: trace3: records=2436 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12426: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12426: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12426: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12426: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12426: trials: 1200  fail lines: 0
+rule12d/x86_64_s12428: trace0: records=2354 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12428: trace1: records=2349 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12428: trace2: records=2384 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12428: trace3: records=2325 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12428: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12428: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12428: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12428: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12428: trials: 1200  fail lines: 0
+rule12d/x86_64_s12430: trace0: records=2412 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12430: trace1: records=2288 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12430: trace2: records=2203 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12430: trace3: records=2336 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12430: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12430: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12430: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12430: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12430: trials: 1200  fail lines: 0
+rule12d/x86_64_s12432: trace0: records=2313 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12432: trace1: records=2301 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12432: trace2: records=2368 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12432: trace3: records=2451 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12432: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12432: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12432: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12432: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12432: trials: 1200  fail lines: 0
+rule12d/x86_64_s12434: trace0: records=2426 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12434: trace1: records=2404 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12434: trace2: records=2296 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12434: trace3: records=2428 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12434: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12434: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12434: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12434: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12434: trials: 1200  fail lines: 0
+rule12d/x86_64_s12436: trace0: records=2397 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12436: trace1: records=2312 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12436: trace2: records=2395 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12436: trace3: records=2337 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12436: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12436: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12436: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12436: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12436: trials: 1200  fail lines: 0
+rule12d/x86_64_s12438: trace0: records=2330 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12438: trace1: records=2442 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12438: trace2: records=2418 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12438: trace3: records=2274 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12438: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12438: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12438: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12438: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12438: trials: 1200  fail lines: 0
+rule12d/x86_64_s12440: trace0: records=2308 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12440: trace1: records=2356 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12440: trace2: records=2434 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12440: trace3: records=2261 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12440: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12440: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12440: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12440: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12440: trials: 1200  fail lines: 0
+rule12d/x86_64_s12442: trace0: records=2344 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12442: trace1: records=2359 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12442: trace2: records=2327 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12442: trace3: records=2396 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12442: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12442: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12442: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12442: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12442: trials: 1200  fail lines: 0
+rule12d/x86_64_s12444: trace0: records=2503 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12444: trace1: records=2245 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12444: trace2: records=2389 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12444: trace3: records=2357 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12444: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12444: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12444: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12444: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12444: trials: 1200  fail lines: 0
+rule12d/x86_64_s12446: trace0: records=2266 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12446: trace1: records=2357 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12446: trace2: records=2425 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12446: trace3: records=2308 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12446: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12446: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12446: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12446: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12446: trials: 1200  fail lines: 0
+rule12d/x86_64_s12448: trace0: records=2322 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12448: trace1: records=2383 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12448: trace2: records=2336 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12448: trace3: records=2369 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12448: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12448: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12448: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12448: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12448: trials: 1200  fail lines: 0
+rule12d/x86_64_s12450: trace0: records=2211 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12450: trace1: records=2336 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12450: trace2: records=2342 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12450: trace3: records=2370 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12450: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12450: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12450: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12450: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12450: trials: 1200  fail lines: 0
+rule12d/x86_64_s12452: trace0: records=2435 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12452: trace1: records=2461 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12452: trace2: records=2336 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12452: trace3: records=2302 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12452: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12452: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12452: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12452: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12452: trials: 1200  fail lines: 0
+rule12d/x86_64_s12454: trace0: records=2311 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12454: trace1: records=2382 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12454: trace2: records=2420 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12454: trace3: records=2365 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12454: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12454: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12454: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12454: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12454: trials: 1200  fail lines: 0
+rule12d/x86_64_s12456: trace0: records=2356 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12456: trace1: records=2446 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12456: trace2: records=2467 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12456: trace3: records=2362 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12456: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12456: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12456: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12456: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12456: trials: 1200  fail lines: 0
+rule12d/x86_64_s12458: trace0: records=2385 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12458: trace1: records=2369 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12458: trace2: records=2245 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12458: trace3: records=2309 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12458: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12458: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12458: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12458: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12458: trials: 1200  fail lines: 0
+rule12d/x86_64_s12460: trace0: records=2320 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12460: trace1: records=2271 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12460: trace2: records=2274 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12460: trace3: records=2224 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12460: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12460: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12460: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12460: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12460: trials: 1200  fail lines: 0
+rule12d/x86_64_s12462: trace0: records=2365 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12462: trace1: records=2229 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12462: trace2: records=2244 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12462: trace3: records=2243 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12462: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12462: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12462: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12462: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12462: trials: 1200  fail lines: 0
+rule12d/x86_64_s12464: trace0: records=2413 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12464: trace1: records=2374 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12464: trace2: records=2413 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12464: trace3: records=2276 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12464: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12464: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12464: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12464: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12464: trials: 1200  fail lines: 0
+rule12d/x86_64_s12466: trace0: records=2411 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12466: trace1: records=2397 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12466: trace2: records=2258 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12466: trace3: records=2383 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12466: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12466: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12466: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12466: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12466: trials: 1200  fail lines: 0
+rule12d/x86_64_s12468: trace0: records=2462 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12468: trace1: records=2377 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12468: trace2: records=2288 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12468: trace3: records=2406 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12468: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12468: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12468: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12468: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12468: trials: 1200  fail lines: 0
+rule12d/x86_64_s12470: trace0: records=2352 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12470: trace1: records=2328 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12470: trace2: records=2332 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12470: trace3: records=2399 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12470: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12470: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12470: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12470: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12470: trials: 1200  fail lines: 0
+rule12d/x86_64_s12472: trace0: records=2416 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12472: trace1: records=2361 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12472: trace2: records=2273 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12472: trace3: records=2319 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12472: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12472: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12472: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12472: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12472: trials: 1200  fail lines: 0
+rule12d/x86_64_s12474: trace0: records=2456 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12474: trace1: records=2369 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12474: trace2: records=2419 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12474: trace3: records=2400 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12474: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12474: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12474: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12474: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12474: trials: 1200  fail lines: 0
+rule12d/x86_64_s12476: trace0: records=2421 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12476: trace1: records=2293 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12476: trace2: records=2311 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12476: trace3: records=2372 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12476: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12476: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12476: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12476: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12476: trials: 1200  fail lines: 0
+rule12d/x86_64_s12478: trace0: records=2280 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12478: trace1: records=2288 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12478: trace2: records=2481 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12478: trace3: records=2310 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12478: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12478: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12478: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12478: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12478: trials: 1200  fail lines: 0
+rule12d/x86_64_s12480: trace0: records=2386 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12480: trace1: records=2307 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12480: trace2: records=2280 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12480: trace3: records=2390 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12480: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12480: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12480: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12480: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12480: trials: 1200  fail lines: 0
+rule12d/x86_64_s12482: trace0: records=2429 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12482: trace1: records=2374 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12482: trace2: records=2366 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12482: trace3: records=2347 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12482: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12482: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12482: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12482: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12482: trials: 1200  fail lines: 0
+rule12d/x86_64_s12484: trace0: records=2393 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12484: trace1: records=2433 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12484: trace2: records=2390 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12484: trace3: records=2269 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12484: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12484: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12484: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12484: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12484: trials: 1200  fail lines: 0
+rule12d/x86_64_s12486: trace0: records=2404 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12486: trace1: records=2184 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12486: trace2: records=2386 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12486: trace3: records=2423 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12486: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12486: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12486: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12486: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12486: trials: 1200  fail lines: 0
+rule12d/x86_64_s12488: trace0: records=2383 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12488: trace1: records=2320 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12488: trace2: records=2354 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12488: trace3: records=2360 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12488: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12488: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12488: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12488: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12488: trials: 1200  fail lines: 0
+rule12d/x86_64_s12490: trace0: records=2350 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12490: trace1: records=2470 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12490: trace2: records=2372 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12490: trace3: records=2327 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12490: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12490: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12490: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12490: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12490: trials: 1200  fail lines: 0
+rule12d/x86_64_s12492: trace0: records=2264 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12492: trace1: records=2296 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12492: trace2: records=2246 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12492: trace3: records=2280 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12492: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12492: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12492: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12492: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12492: trials: 1200  fail lines: 0
+rule12d/x86_64_s12494: trace0: records=2353 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12494: trace1: records=2238 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12494: trace2: records=2411 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12494: trace3: records=2429 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12494: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12494: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12494: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12494: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12494: trials: 1200  fail lines: 0
+rule12d/x86_64_s12496: trace0: records=2329 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12496: trace1: records=2392 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12496: trace2: records=2281 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12496: trace3: records=2418 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12496: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12496: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12496: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12496: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12496: trials: 1200  fail lines: 0
+rule12d/x86_64_s12498: trace0: records=2414 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12498: trace1: records=2437 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12498: trace2: records=2322 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12498: trace3: records=2300 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12498: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12498: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12498: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12498: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12498: trials: 1200  fail lines: 0
+rule12d/x86_64_s12500: trace0: records=2329 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12500: trace1: records=2303 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12500: trace2: records=2297 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12500: trace3: records=2351 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12500: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12500: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12500: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12500: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12500: trials: 1200  fail lines: 0
+rule12d/x86_64_s12502: trace0: records=2404 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12502: trace1: records=2375 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12502: trace2: records=2453 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12502: trace3: records=2430 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12502: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12502: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12502: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12502: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12502: trials: 1200  fail lines: 0
+rule12d/x86_64_s12504: trace0: records=2337 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12504: trace1: records=2360 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12504: trace2: records=2360 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12504: trace3: records=2403 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12504: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12504: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12504: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12504: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12504: trials: 1200  fail lines: 0
+rule12d/x86_64_s12506: trace0: records=2357 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12506: trace1: records=2390 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12506: trace2: records=2290 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12506: trace3: records=2410 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12506: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12506: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12506: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12506: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12506: trials: 1200  fail lines: 0
+rule12d/x86_64_s12508: trace0: records=2335 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12508: trace1: records=2476 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12508: trace2: records=2356 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12508: trace3: records=2412 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12508: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12508: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12508: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12508: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12508: trials: 1200  fail lines: 0
+rule12d/x86_64_s12510: trace0: records=2278 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12510: trace1: records=2388 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12510: trace2: records=2255 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12510: trace3: records=2389 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12510: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12510: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12510: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12510: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12510: trials: 1200  fail lines: 0
+rule12d/x86_64_s12512: trace0: records=2364 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12512: trace1: records=2402 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12512: trace2: records=2291 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12512: trace3: records=2329 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12512: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12512: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12512: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12512: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12512: trials: 1200  fail lines: 0
+rule12d/x86_64_s12514: trace0: records=2338 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12514: trace1: records=2440 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12514: trace2: records=2317 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12514: trace3: records=2222 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12514: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12514: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12514: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12514: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12514: trials: 1200  fail lines: 0
+rule12d/x86_64_s12516: trace0: records=2408 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12516: trace1: records=2419 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12516: trace2: records=2368 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12516: trace3: records=2310 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12516: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12516: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12516: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12516: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12516: trials: 1200  fail lines: 0
+rule12d/x86_64_s12518: trace0: records=2371 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12518: trace1: records=2367 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12518: trace2: records=2334 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12518: trace3: records=2428 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12518: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12518: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12518: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12518: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12518: trials: 1200  fail lines: 0
+rule12d/x86_64_s12520: trace0: records=2327 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12520: trace1: records=2347 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12520: trace2: records=2316 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12520: trace3: records=2329 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12520: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12520: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12520: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12520: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12520: trials: 1200  fail lines: 0
+rule12d/x86_64_s12522: trace0: records=2419 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12522: trace1: records=2490 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12522: trace2: records=2250 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12522: trace3: records=2373 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12522: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12522: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12522: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12522: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12522: trials: 1200  fail lines: 0
+rule12d/x86_64_s12524: trace0: records=2398 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12524: trace1: records=2473 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12524: trace2: records=2475 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12524: trace3: records=2322 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12524: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12524: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12524: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12524: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12524: trials: 1200  fail lines: 0
+rule12d/x86_64_s12526: trace0: records=2274 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12526: trace1: records=2365 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12526: trace2: records=2341 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12526: trace3: records=2332 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12526: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12526: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12526: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12526: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12526: trials: 1200  fail lines: 0
+rule12d/x86_64_s12528: trace0: records=2494 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12528: trace1: records=2316 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12528: trace2: records=2337 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12528: trace3: records=2364 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12528: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12528: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12528: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12528: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12528: trials: 1200  fail lines: 0
+rule12d/x86_64_s12530: trace0: records=2399 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12530: trace1: records=2321 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12530: trace2: records=2196 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12530: trace3: records=2399 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12530: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12530: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12530: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12530: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12530: trials: 1200  fail lines: 0
+rule12d/x86_64_s12532: trace0: records=2291 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12532: trace1: records=2299 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12532: trace2: records=2243 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12532: trace3: records=2381 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12532: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12532: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12532: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12532: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12532: trials: 1200  fail lines: 0
+rule12d/x86_64_s12534: trace0: records=2268 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12534: trace1: records=2347 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12534: trace2: records=2479 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12534: trace3: records=2484 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12534: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12534: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12534: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12534: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12534: trials: 1200  fail lines: 0
+rule12d/x86_64_s12536: trace0: records=2257 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12536: trace1: records=2285 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12536: trace2: records=2310 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12536: trace3: records=2454 chain=ok head=matches takt-mgr
+rule12d/x86_64_s12536: takt-faults /dev/takt0: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12536: takt-faults /dev/takt1: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12536: takt-faults /dev/takt2: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12536: takt-faults /dev/takt3: 300 trials, 300 pass, 0 fail, 0 fork failures (not counted)
+rule12d/x86_64_s12536: trials: 1200  fail lines: 0

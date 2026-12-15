@@ -1,0 +1,35 @@
+{
+ "round": "R3",
+ "change": "+ wrist-camera ResNet18 embedding (PCA16)",
+ "why": "a visual check of the end state (e.g. part not seated)",
+ "cfg": {
+  "model": "logit",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ],
+  "img": true
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.411371237458194,
+  "lo": 0.35785953177257523,
+  "hi": 0.46488294314381273,
+  "fa": 0.04413472706155633,
+  "auroc": 0.7835085852052979
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.09364548494983277,
+  "lo": 0.06020066889632107,
+  "hi": 0.12709030100334448,
+  "fa": 0.037553232675183894,
+  "auroc": 0.6553060466103944
+ },
+ "latency_ms": 0.7216360008897027,
+ "kept": false,
+ "vs": "R2b",
+ "base": null,
+ "note": null
+}

@@ -1,0 +1,34 @@
+{
+ "REASSEMBLE dev": {
+  "per_doubling": 0.17622848537369887,
+  "in_budget_points": [
+   50,
+   100,
+   200,
+   400,
+   700,
+   1000
+  ],
+  "at_1000": 0.7995069606644225,
+  "projection": false
+ },
+ "DROID RAIL": {
+  "per_doubling": 0.1834951456310677,
+  "in_budget_points": [
+   100,
+   200,
+   400
+  ],
+  "at_1000": 0.7904638284146064,
+  "projection": true
+ },
+ "DROID TRI": {
+  "per_doubling": 0.10821917808219186,
+  "in_budget_points": [
+   100,
+   400
+  ],
+  "at_1000": 0.584153862323427,
+  "projection": true
+ }
+}

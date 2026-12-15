@@ -1,0 +1,54 @@
+{
+ "dataset": "reassemble",
+ "config_sha": "387fb47d252c143b",
+ "config": {
+  "features": [
+   "stat",
+   "post"
+  ],
+  "model": "gbm",
+  "cut": "global"
+ },
+ "t_pass": 1.2555613550826028e-05,
+ "t_fail": 0.23369680951388924,
+ "q": 0.01,
+ "sealed_sha256": "62ae9a01f210a06746ffbf38296f4952027a94c2a528c134cbf00e2e764a6d1e",
+ "sealed_rows": 978,
+ "sealed_failures": 119,
+ "sealed_good": 859,
+ "failures_let_through_as_good": [
+  3,
+  119,
+  [
+   0.0086,
+   0.0715
+  ]
+ ],
+ "decided": [
+  552,
+  978,
+  [
+   0.5331,
+   0.5952
+  ]
+ ],
+ "correct_among_decided": [
+  542,
+  552,
+  [
+   0.967,
+   0.9901
+  ]
+ ],
+ "goods_rejected": [
+  7,
+  859
+ ],
+ "sent_to_person": 426,
+ "validation_scores_reproduced": true,
+ "git": [
+  "9e71c3e1d0e15a554426e72fa18b0bbceda3d128",
+  true
+ ],
+ "t": "Thu Dec 10 21:55:53 2026"
+}

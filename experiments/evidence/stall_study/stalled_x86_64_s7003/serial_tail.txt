@@ -1,0 +1,50 @@
+  266259   5 io-usb-otg          21r RECEIVE        1                           
+  266259   6 io-usb-otg          10r RECEIVE        2                           
+  266259   7 io-usb-otg          21r RECEIVE        1                           
+  266259   8 io-usb-otg          21r RECEIVE        1                           
+  413718   1 sh                  10r SIGSUSPEND                                 
+  630786   1 plc-sim             10r RECEIVE        1                           
+  647186   1 takt-mgr            21r RECEIVE        1                           
+  647186   2 takt-mgr            10r RECEIVE        2                           
+  663572   1 takt-bridge         10r REPLY          147469                      
+  663575   1 plc-sim             21r RECEIVE        1                           
+  688149   1 takt-mgr            21r RECEIVE        1                           
+  688149   2 takt-mgr            10r RECEIVE        2                           
+  704536   1 takt-bridge         10r REPLY          147469                      
+  704537   1 plc-sim             10r RECEIVE        1                           
+  729114   1 takt-mgr            21r RECEIVE        1                           
+  729114   2 takt-mgr            10r RECEIVE        2                           
+  745499   1 takt-bridge         10r REPLY          147469                      
+  745500   1 plc-sim             10r RECEIVE        1                           
+  770077   1 takt-mgr            21r RECEIVE        1                           
+  770077   2 takt-mgr            10r RECEIVE        2                           
+  786462   1 takt-bridge         10r REPLY          147469                      
+  819231   1 takt-faults         10r REPLY          49160                       
+  819232   1 takt-faults         10r REPLY          1                           
+  819234   1 takt-faults         10r REPLY          49160                       
+  819235   1 takt-faults         10r REPLY          1                           
+17526817   1 takt-faults         10r REPLY          49160                       
+17535014   1 takt-faults         10r REPLY          49160                       
+17543204   1 sshd-session        10r REPLY          49160                       
+17547301   1 sshd-session        10r REPLY          49160                       
+17551399   1 sshd                10r REPLY          1                           
+17551400   1 (Loading)           10r SEND           49160                       
+17551401   1 sshd                10r REPLY          1                           
+17551402   1 (Loading)           10r SEND           49160                       
+17551403   1 sshd                10r REPLY          1                           
+17551404   1 (Loading)           10r SEND           49160                       
+17551405   1 sshd                10r REPLY          1                           
+17551406   1 (Loading)           10r SEND           49160                       
+17551407   1 sshd                10r REPLY          1                           
+17551408   1 (Loading)           10r SEND           49160                       
+17551409   1 sshd                10r REPLY          1                           
+17551410   1 (Loading)           10r SEND           49160                       
+17551411   1 sshd                10r REPLY          1                           
+17551412   1 (Loading)           10r SEND           49160                       
+17551413   1 sshd                10r REPLY          1                           
+17551414   1 (Loading)           10r SEND           49160                       
+17551415   1 sshd                10r REPLY          1                           
+17551416   1 (Loading)           10r SEND           49160                       
+17551417   1 pidin               10r REPLY          1                           
+SNAP-END
+# 

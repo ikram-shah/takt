@@ -1,0 +1,53 @@
+{
+ "label": "SIMULATION -> REAL gap check (train on sim, test on REASSEMBLE validation inserts)",
+ "n_val": 167,
+ "n_val_fail": 35,
+ "sim_trained": {
+  "auc": 0.4067,
+  "cut_from_sim_goods": {
+   "caught": 33,
+   "n_fail": 35,
+   "flagged": 130,
+   "n_good": 132,
+   "catch_ci": [
+    0.8139,
+    0.9842
+   ],
+   "fa_ci": [
+    0.9464,
+    0.9958
+   ]
+  },
+  "cut_reset_from_real_goods": {
+   "caught": 0,
+   "n_fail": 35,
+   "flagged": 2,
+   "n_good": 132,
+   "catch_ci": [
+    0.0,
+    0.0989
+   ],
+   "fa_ci": [
+    0.0042,
+    0.0536
+   ]
+  }
+ },
+ "real_trained_reference": {
+  "auc": 0.7684,
+  "cut_from_search_oof_goods": {
+   "caught": 1,
+   "n_fail": 35,
+   "flagged": 1,
+   "n_good": 132,
+   "catch_ci": [
+    0.0051,
+    0.1453
+   ],
+   "fa_ci": [
+    0.0013,
+    0.0417
+   ]
+  }
+ }
+}

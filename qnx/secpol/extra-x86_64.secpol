@@ -1,0 +1,9 @@
+# extra-x86_64.secpol — base-system rule for the x86_64 secure image that a develop-mode run does not show.
+# Copyright 2026 Ikram Shah. SPDX-License-Identifier: Apache-2.0
+# Reported in the qnx-blueprint README (Apache-2.0; finding only, nothing copied): on x86_64 in --secpol=secure, sshd
+# dropped connections after key auth with "initgroups: root: Operation not permitted" until sshd_t was granted
+# setuid:0 and setgid:0, although the develop-mode run had logged no refusal. Without ssh the guest cannot be tested.
+allow sshd_t self:ability {
+    setuid:0
+    setgid:0
+};

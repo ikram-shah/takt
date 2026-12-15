@@ -1,0 +1,5 @@
+PASS frozen_disk_happy_path_commit_done
+PASS frozen_disk_watchdog_hold_safe_when_heartbeats_stop
+PASS frozen_disk_check_adaptive_rollback
+  state=IDLE reason=release job=102 segment=2/3 next=0 last_good=2
+  trace=/dev/takt-sink records=26 head=f130c272ec2808730edf33277396320f8e2aba2d6ffe3f863a3f4c89066fd5d1 trace_errors=0

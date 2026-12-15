@@ -1,0 +1,45 @@
+{
+ "hypothesis": "Remaining Handover misses are drops (human->robot 26/66 missed, robot->human 54/58) and failed human->robot grasps (22/57). When the robot receives, a missing or lost object should show in its hand joints (HSR hand motor and spring joints) and arm efforts, which F/T stats alone do not capture.",
+ "change": "H: in-domain model adds per-joint position and effort stats (all HSR joints, 128-step trial window). R unchanged.",
+ "R": {
+  "model": {
+   "fuse": [
+    {
+     "groups": [
+      "ft",
+      "grip"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    },
+    {
+     "groups": [
+      "jointvel",
+      "joint"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    }
+   ]
+  },
+  "layers": [
+   [
+    "L",
+    1.0
+   ]
+  ]
+ },
+ "H": {
+  "model": "indomain",
+  "groups": [
+   "ft",
+   "joint"
+  ]
+ }
+}

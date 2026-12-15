@@ -1,0 +1,22 @@
+{
+  "cmd": [
+    ".venv/bin/python",
+    "-m",
+    "takt.sim.recovery",
+    "--task",
+    "insertion",
+    "--episodes",
+    "130",
+    "--seed0",
+    "5000",
+    "--budgets",
+    "runs/budgets.json",
+    "--adaptive",
+    "--out",
+    "runs/rec_insertion_adaptive"
+  ],
+  "returncode": 0,
+  "wall_s": 675.3583309650421,
+  "peak_tree_rss_mb": 965.875,
+  "procs_at_peak": 1
+}

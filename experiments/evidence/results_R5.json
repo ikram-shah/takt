@@ -1,0 +1,35 @@
+{
+ "round": "R5",
+ "change": "threshold calibration: one threshold per verb",
+ "why": "score scales differ by action; one global cut over-flags some verbs",
+ "cfg": {
+  "model": "logit",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ],
+  "per_verb": true
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.38127090301003347,
+  "lo": 0.3277591973244147,
+  "hi": 0.43486622073578546,
+  "fa": 0.05071622144792876,
+  "auroc": 0.7923145547747881
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.05016722408026756,
+  "lo": 0.026755852842809364,
+  "hi": 0.07692307692307693,
+  "fa": 0.036004645760743324,
+  "auroc": 0.6738916791939061
+ },
+ "latency_ms": 0.8247135001511197,
+ "kept": false,
+ "vs": "R2b",
+ "base": null,
+ "note": null
+}

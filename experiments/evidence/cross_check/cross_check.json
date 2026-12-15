@@ -1,0 +1,110 @@
+{
+ "REASSEMBLE non-exam": {
+  "cell": "REASSEMBLE non-exam (r7)",
+  "failures": 474,
+  "caught": 398,
+  "through": 70,
+  "successes": 4112,
+  "false_alarms": 247,
+  "catch": 0.8396624472573839,
+  "catch_ci": [
+   0.8029038187906311,
+   0.8752631220177233
+  ],
+  "fa": 0.06006809338521401,
+  "fa_ci": [
+   0.05207186858906085,
+   0.06829291756121025
+  ],
+  "step_level_through": 76
+ },
+ "Handover Toyota HSR": {
+  "cell": "Handover Toyota HSR (r2 HSR model)",
+  "failures": 326,
+  "caught": 244,
+  "through": 82,
+  "successes": 119,
+  "false_alarms": 2,
+  "catch": 0.7484662576687117,
+  "catch_ci": [
+   0.702523213364549,
+   0.7968773674242424
+  ],
+  "fa": 0.01680672268907563,
+  "fa_ci": [
+   0.0,
+   0.042863300492610834
+  ]
+ },
+ "DROID RAIL": {
+  "cell": "DROID RAIL (per-cell model)",
+  "failures": 300,
+  "caught": 170,
+  "through": 130,
+  "successes": 400,
+  "false_alarms": 18,
+  "catch": 0.5666666666666667,
+  "catch_ci": [
+   0.5134161956905687,
+   0.6229554073892831
+  ],
+  "fa": 0.045,
+  "fa_ci": [
+   0.024995347394540946,
+   0.0678368847060823
+  ]
+ },
+ "DROID RPL": {
+  "cell": "DROID RPL (per-cell model)",
+  "failures": 294,
+  "caught": 168,
+  "through": 126,
+  "successes": 401,
+  "false_alarms": 28,
+  "catch": 0.5714285714285714,
+  "catch_ci": [
+   0.4698556939622899,
+   0.6905571695473975
+  ],
+  "fa": 0.06982543640897755,
+  "fa_ci": [
+   0.0,
+   0.1340601802757158
+  ]
+ },
+ "DROID TRI": {
+  "cell": "DROID TRI (per-cell model)",
+  "failures": 300,
+  "caught": 121,
+  "through": 179,
+  "successes": 400,
+  "false_alarms": 10,
+  "catch": 0.4033333333333333,
+  "catch_ci": [
+   0.3457363915080696,
+   0.4628250352751461
+  ],
+  "fa": 0.025,
+  "fa_ci": [
+   0.011959591539851572,
+   0.04045675460525394
+  ]
+ },
+ "POOLED": {
+  "failures": 1694,
+  "caught": 1101,
+  "through": 587,
+  "successes": 5432,
+  "false_alarms": 305,
+  "catch": 0.6499409681227863,
+  "catch_ci": [
+   0.615188942952412,
+   0.6832122087110468
+  ],
+  "fa": 0.05614874815905744,
+  "fa_ci": [
+   0.04746016649392873,
+   0.06447896438693193
+  ]
+ }
+}

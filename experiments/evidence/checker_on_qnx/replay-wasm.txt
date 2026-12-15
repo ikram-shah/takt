@@ -1,0 +1,2 @@
+verify: all 100 links check out
+tamper entry 50 -> broken at entry 50

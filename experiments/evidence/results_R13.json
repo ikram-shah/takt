@@ -1,0 +1,36 @@
+{
+ "round": "R13",
+ "change": "GBM -> small GRU on the raw 64x15 window",
+ "why": "a recurrent model can track the action as it unfolds (early catch)",
+ "cfg": {
+  "model": "gru",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ],
+  "inner_fa": 0.03,
+  "dur": true
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.15384615384615385,
+  "lo": 0.11036789297658862,
+  "hi": 0.19732441471571907,
+  "fa": 0.032520325203252036,
+  "auroc": 0.676230097226916
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.12709030100334448,
+  "lo": 0.0903010033444816,
+  "hi": 0.16722408026755853,
+  "fa": 0.047231900890437474,
+  "auroc": 0.6622863409713886
+ },
+ "latency_ms": 4.491646999667864,
+ "kept": false,
+ "vs": "R9",
+ "base": "R9",
+ "note": null
+}

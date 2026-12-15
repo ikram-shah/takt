@@ -1,0 +1,3 @@
+FAIL frozen_disk_happy_path_commit_done (HUNG: the supervisor waited for the disk)
+FAIL frozen_disk_watchdog_hold_safe_when_heartbeats_stop (HUNG: the supervisor waited for the disk)
+FAIL frozen_disk_check_adaptive_rollback (HUNG: the supervisor waited for the disk)

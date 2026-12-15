@@ -1,0 +1,142 @@
+{
+ "split": "validation",
+ "config_sha": "d8ae9b7784b7362b",
+ "batch": "b06_real_v3",
+ "n_features": 241,
+ "n_validation_rows": 89,
+ "refit_max_diff": 0.0,
+ "float32_max_diff": 1.2156687567710378e-07,
+ "tolerance_refit": 1e-12,
+ "tolerance_float32": 1e-05,
+ "verdicts_identical_all_89": true,
+ "operating_point": {
+  "source": "runs/system/checker_review/step2.json",
+  "t_pass": 0.01580348901808543,
+  "t_fail": 0.9151155892293228,
+  "q": 0.01,
+  "scale": "p_fail (higher = more likely failed)"
+ },
+ "rule_20": "validation rows sorted by row id; all unsure-band rows (at most 7), then lowest-id goods and failures alternately to 20",
+ "rows": [
+  {
+   "row": 1,
+   "stored_p_fail": 0.5851953649245821,
+   "label_failed": false,
+   "offline_verdict": "UNSURE"
+  },
+  {
+   "row": 8,
+   "stored_p_fail": 0.06669653368809597,
+   "label_failed": false,
+   "offline_verdict": "UNSURE"
+  },
+  {
+   "row": 13,
+   "stored_p_fail": 0.2931741115923896,
+   "label_failed": false,
+   "offline_verdict": "UNSURE"
+  },
+  {
+   "row": 14,
+   "stored_p_fail": 0.9937817266393251,
+   "label_failed": true,
+   "offline_verdict": "FAILED_RETRY"
+  },
+  {
+   "row": 20,
+   "stored_p_fail": 0.17341240110055486,
+   "label_failed": false,
+   "offline_verdict": "UNSURE"
+  },
+  {
+   "row": 21,
+   "stored_p_fail": 0.026667652808678406,
+   "label_failed": true,
+   "offline_verdict": "UNSURE"
+  },
+  {
+   "row": 26,
+   "stored_p_fail": 0.9932585751755462,
+   "label_failed": true,
+   "offline_verdict": "FAILED_RETRY"
+  },
+  {
+   "row": 30,
+   "stored_p_fail": 0.8842547878091659,
+   "label_failed": false,
+   "offline_verdict": "UNSURE"
+  },
+  {
+   "row": 32,
+   "stored_p_fail": 0.4184679888836728,
+   "label_failed": true,
+   "offline_verdict": "UNSURE"
+  },
+  {
+   "row": 37,
+   "stored_p_fail": 0.9921042495835891,
+   "label_failed": true,
+   "offline_verdict": "FAILED_RETRY"
+  },
+  {
+   "row": 41,
+   "stored_p_fail": 0.9967737630107023,
+   "label_failed": true,
+   "offline_verdict": "FAILED_RETRY"
+  },
+  {
+   "row": 52,
+   "stored_p_fail": 0.002917162944536016,
+   "label_failed": false,
+   "offline_verdict": "WORKED"
+  },
+  {
+   "row": 56,
+   "stored_p_fail": 0.9985266658705482,
+   "label_failed": true,
+   "offline_verdict": "FAILED_RETRY"
+  },
+  {
+   "row": 62,
+   "stored_p_fail": 0.9991639724587632,
+   "label_failed": true,
+   "offline_verdict": "FAILED_RETRY"
+  },
+  {
+   "row": 63,
+   "stored_p_fail": 0.9988306212853217,
+   "label_failed": true,
+   "offline_verdict": "FAILED_RETRY"
+  },
+  {
+   "row": 73,
+   "stored_p_fail": 0.9993404931105442,
+   "label_failed": true,
+   "offline_verdict": "FAILED_RETRY"
+  },
+  {
+   "row": 107,
+   "stored_p_fail": 0.9507749732391901,
+   "label_failed": true,
+   "offline_verdict": "FAILED_RETRY"
+  },
+  {
+   "row": 116,
+   "stored_p_fail": 0.9999003871513786,
+   "label_failed": true,
+   "offline_verdict": "FAILED_RETRY"
+  },
+  {
+   "row": 124,
+   "stored_p_fail": 0.001944204644689661,
+   "label_failed": false,
+   "offline_verdict": "WORKED"
+  },
+  {
+   "row": 217,
+   "stored_p_fail": 0.002130271404814387,
+   "label_failed": false,
+   "offline_verdict": "WORKED"
+  }
+ ]
+}

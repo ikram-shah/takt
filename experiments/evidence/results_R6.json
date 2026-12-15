@@ -1,0 +1,35 @@
+{
+ "round": "R6",
+ "change": "threshold calibration: set the cut at 3% inner false alarms (margin for unseen parts)",
+ "why": "realised FA on unseen parts runs above the inner estimate",
+ "cfg": {
+  "model": "logit",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ],
+  "inner_fa": 0.03
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.3511705685618729,
+  "lo": 0.2976588628762542,
+  "hi": 0.40468227424749165,
+  "fa": 0.027874564459930314,
+  "auroc": 0.7923145547747881
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.06020066889632107,
+  "lo": 0.033444816053511704,
+  "hi": 0.0903010033444816,
+  "fa": 0.024003097173828883,
+  "auroc": 0.6738916791939061
+ },
+ "latency_ms": 0.7262670005729888,
+ "kept": false,
+ "vs": "R2b",
+ "base": null,
+ "note": null
+}

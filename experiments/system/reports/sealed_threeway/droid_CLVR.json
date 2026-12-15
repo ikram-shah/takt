@@ -1,0 +1,53 @@
+{
+ "dataset": "droid:CLVR",
+ "config_sha": "2d637e13c274a004",
+ "config": {
+  "features": [
+   "x"
+  ],
+  "model": "bag5",
+  "cut": "global"
+ },
+ "t_pass": 0.0007994655630248678,
+ "t_fail": 0.9942406882324661,
+ "q": 0.01,
+ "sealed_sha256": "bb977179428c75b709b140131484cd3cde9888a6a50461c03785ef5af2f7eeb0",
+ "sealed_rows": 89,
+ "sealed_failures": 42,
+ "sealed_good": 47,
+ "failures_let_through_as_good": [
+  0,
+  42,
+  [
+   0.0,
+   0.0838
+  ]
+ ],
+ "decided": [
+  23,
+  89,
+  [
+   0.1788,
+   0.358
+  ]
+ ],
+ "correct_among_decided": [
+  23,
+  23,
+  [
+   0.8569,
+   1.0
+  ]
+ ],
+ "goods_rejected": [
+  0,
+  47
+ ],
+ "sent_to_person": 66,
+ "validation_scores_reproduced": true,
+ "git": [
+  "9e71c3e1d0e15a554426e72fa18b0bbceda3d128",
+  true
+ ],
+ "t": "Thu Dec 10 21:55:57 2026"
+}

@@ -1,0 +1,16 @@
+trace3: jobs=150 outcome_done=46 outcome_hold_safe=104 outcome_aborted=0
+trace3: steps: run=380 commit=187 rollback=66 hold_safe=104 done=46 release=150 config=0
+takt-faults /dev/takt0: 150 trials, 150 pass, 0 fail, 0 fork failures (not counted)
+takt-faults /dev/takt1: 150 trials, 150 pass, 0 fail, 0 fork failures (not counted)
+takt-faults /dev/takt2: 150 trials, 150 pass, 0 fail, 0 fork failures (not counted)
+takt-faults /dev/takt3: 150 trials, 150 pass, 0 fail, 0 fork failures (not counted)
+traces kept in /tmp/takt_protected_s5401
+trials: 600  fail lines: 0
+trace3: jobs=150 outcome_done=44 outcome_hold_safe=106 outcome_aborted=0
+trace3: steps: run=389 commit=192 rollback=62 hold_safe=106 done=44 release=150 config=0
+takt-faults /dev/takt0: 150 trials, 150 pass, 0 fail, 0 fork failures (not counted)
+takt-faults /dev/takt1: 150 trials, 150 pass, 0 fail, 0 fork failures (not counted)
+takt-faults /dev/takt2: 150 trials, 150 pass, 0 fail, 0 fork failures (not counted)
+takt-faults /dev/takt3: 150 trials, 150 pass, 0 fail, 0 fork failures (not counted)
+traces kept in /tmp/takt_protected_s5402
+trials: 600  fail lines: 0

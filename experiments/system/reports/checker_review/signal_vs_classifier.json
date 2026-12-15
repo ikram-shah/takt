@@ -1,0 +1,111 @@
+{
+ "label": "SIMULATION, b02r_sim validation (4,800 rows: 1,514 failures incl. 910 held-out types, 3,286 good), 1% point, global cut",
+ "configs": {
+  "robot\u00b7gbm": {
+   "caught": 932,
+   "n_fail": 1514,
+   "ci": [
+    0.5908,
+    0.6398
+   ],
+   "flagged": 32,
+   "n_good": 3286,
+   "seen": [
+    490,
+    604
+   ],
+   "unseen": [
+    442,
+    910
+   ]
+  },
+  "robot\u00b7logreg": {
+   "caught": 706,
+   "n_fail": 1514,
+   "ci": [
+    0.4413,
+    0.4915
+   ],
+   "flagged": 26,
+   "n_good": 3286,
+   "seen": [
+    455,
+    604
+   ],
+   "unseen": [
+    251,
+    910
+   ]
+  },
+  "robot+tap\u00b7gbm": {
+   "caught": 1367,
+   "n_fail": 1514,
+   "ci": [
+    0.887,
+    0.9168
+   ],
+   "flagged": 12,
+   "n_good": 3286,
+   "seen": [
+    604,
+    604
+   ],
+   "unseen": [
+    763,
+    910
+   ]
+  },
+  "robot+tap\u00b7logreg": {
+   "caught": 1424,
+   "n_fail": 1514,
+   "ci": [
+    0.9275,
+    0.9514
+   ],
+   "flagged": 23,
+   "n_good": 3286,
+   "seen": [
+    604,
+    604
+   ],
+   "unseen": [
+    820,
+    910
+   ]
+  }
+ },
+ "paired_on_failures": [
+  {
+   "a": "robot\u00b7gbm",
+   "b": "robot+tap\u00b7gbm",
+   "a_only": 1,
+   "b_only": 436,
+   "p_exact": 2.468288961541841e-129,
+   "delta": 435
+  },
+  {
+   "a": "robot\u00b7logreg",
+   "b": "robot+tap\u00b7logreg",
+   "a_only": 0,
+   "b_only": 718,
+   "p_exact": 1.450417759929779e-216,
+   "delta": 718
+  },
+  {
+   "a": "robot\u00b7gbm",
+   "b": "robot\u00b7logreg",
+   "a_only": 326,
+   "b_only": 100,
+   "p_exact": 4.987327242747043e-29,
+   "delta": -226
+  },
+  {
+   "a": "robot+tap\u00b7gbm",
+   "b": "robot+tap\u00b7logreg",
+   "a_only": 11,
+   "b_only": 68,
+   "p_exact": 3.544560973532992e-11,
+   "delta": 57
+  }
+ ]
+}

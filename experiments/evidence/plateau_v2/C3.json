@@ -1,0 +1,49 @@
+{
+ "Handover Toyota HSR": {
+  "1%": {
+   "caught": 212,
+   "n_fail": 326,
+   "flagged": 0,
+   "n_good": 119
+  },
+  "5%": {
+   "caught": 241,
+   "n_fail": 326,
+   "flagged": 0,
+   "n_good": 119
+  },
+  "unseen": {
+   "1%": {
+    "no approach": "89/96",
+    "no grasp/release": "47/106",
+    "drop": "41/124"
+   },
+   "5%": {
+    "no approach": "95/96",
+    "no grasp/release": "49/106",
+    "drop": "43/124"
+   }
+  },
+  "unseen_caught": {
+   "1%": 177,
+   "5%": 187
+  },
+  "known_by_type": {
+   "1%": {
+    "drop": 46,
+    "no approach": 92,
+    "no grasp/release": 74
+   },
+   "5%": {
+    "drop": 60,
+    "no approach": 95,
+    "no grasp/release": 86
+   }
+  },
+  "type_n": {
+   "drop": 124,
+   "no approach": 96,
+   "no grasp/release": 106
+  }
+ }
+}

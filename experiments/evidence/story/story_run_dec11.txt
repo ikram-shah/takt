@@ -1,0 +1,55 @@
+## 1. QNX
+QNX 8.0.0
+## 2. Takt comes up (plc-sim, takt-mgr under slm, takt-bridge)
+PASS takt-mgr serves /dev/takt, interlock on, abilities dropped
+## 3-6. commit, adaptive rollback, watchdog, interlock (takt-demo)
+  === Scenario N: normal commit (job 10) ===
+    plc: fixture=clamped line=running line_stops=0 clamps=1 n_segments=0 goal_mask=0x0 commits=0 unsafe_commits=0 unsafe_releases=0 denied=0 pose=1 velocity_mm_s=0 gripper=closed payload=1 object=1 object_pose=1 path=clear sensors=live lease_ms=1000 latched=0 laps  CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+    CHECK lift (goal held 10/10)       -> state=COMMIT    reason=worked       next=2 pose=0 score=1000/1000
+    CHECK insert (goal held 10/10)     -> state=DONE      reason=worked       next=0 pose=0 score=1000/1000
+  state=DONE reason=worked job=10 segment=2/3 next=0 last_good=2
+  === Scenario A: adaptive rollback (job 11) ===
+    plc: fixture=clamped line=running line_stops=0 clamps=2 n_segments=3 goal_mask=0x7 commits=3 unsafe_commits=0 unsafe_releases=0 denied=0 pose=1 velocity_mm_s=0 gripper=closed payload=1 object=1 object_pose=1 path=clear sensors=live lease_ms=1000 latched=0 laps  CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+    CHECK lift (goal held 10/10)       -> state=COMMIT    reason=worked       next=2 pose=0 score=1000/1000
+    CHECK insert (1/10, grasp lost)    -> state=RECOVER   reason=retry_in_budget next=0 pose=100 score=100/1000
+    CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+    CHECK lift (goal held 10/10)       -> state=COMMIT    reason=worked       next=2 pose=0 score=1000/1000
+    CHECK insert (goal held 10/10)     -> state=DONE      reason=worked       next=0 pose=0 score=1000/1000
+  state=DONE reason=worked job=11 segment=2/3 next=0 last_good=2
+  === Scenario B: watchdog miss (job 12, heartbeat timeout 500 ms) ===
+    late HEARTBEAT                     -> state=HOLD_SAFE reason=watchdog     next=0 pose=0
+  state=HOLD_SAFE reason=watchdog job=12 segment=0/3 next=0 last_good=-1
+  === Scenario L: lying checker (job 13) ===
+    CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+    CHECK lift (lying: 10/10)          -> state=HOLD_SAFE reason=interlock    next=1 pose=0 score=1000/1000
+  state=HOLD_SAFE reason=interlock job=13 segment=1/3 next=1 last_good=0
+PASS 3 commit: job 10 reaches DONE
+PASS 4 rollback: job 11 RECOVERs to grasp, then DONE
+PASS 5 watchdog: job 12 HOLD_SAFE (watchdog)
+PASS 6 interlock: job 13 HOLD_SAFE (interlock)
+## 7. an AI process (uid 1000, through takt-bridge) runs job 80
+  AI: BEGIN 80 seg 0 -> OK state=RUN reason=begin next=0 pose=0 actions=0x1 verdict=0 score_milli=-1
+  AI: RESULT 80 seg 0 WORKED (its own verdict) -> ERR EPERM Operation not permitted
+PASS 7a the AI can't hand Takt its own verdict (RESULT refused: not_authorised)
+  AI: CHECK 80 seg 0 (takt-mgr's checker judges the window) -> OK state=COMMIT reason=worked next=1 pose=0 actions=0x0 verdict=0 score_milli=1000
+  AI: BEGIN 80 seg 1 -> OK state=RUN reason=begin next=1 pose=0 actions=0x0 verdict=0 score_milli=-1
+PASS 7 job 80: segment 0 committed, segment 1 moving
+## 8. takt-mgr killed mid-step (SIGKILL); slm restarts it
+  state=HOLD_SAFE reason=restart job=0 segment=0/0 next=0 last_good=-1
+line=stopped latched=1 takeovers=1 
+PASS 8a slm restarted takt-mgr (new process)
+PASS 8b it came up HOLD_SAFE (restart), line stopped and latched
+  AI: BEGIN 80 seg 1 again -> ERR EBUSY Resource busy
+  AI: RELEASE -> ERR EPERM Operation not permitted
+PASS 8c the AI can't resume the step
+PASS 8d the AI can't release the cell
+  operator: takt-ctl release 0 -> released job 0: state=0
+PASS 8e operator release: IDLE, latch cleared, line running
+## the record
+  records=39 chain=ok head=matches takt-mgr
+  jobs=5 outcome_done=2 outcome_hold_safe=3 outcome_aborted=0
+  steps: run=14 commit=8 rollback=1 hold_safe=3 done=2 release=5 config=0
+  mac: runs/story-dec11/story.jsonl: records=39 chain=ok  jobs=6 outcomes={'done': 2, 'hold_safe': 3, None: 1}
+PASS record: one chain across the restart (verified on the host)
+  judge-app/public/runs/story-dec11.json: 39 entries, chain verified, final link 643bff62adfc47ba...
+story: 0 failed checks

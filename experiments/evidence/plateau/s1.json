@@ -1,0 +1,68 @@
+{
+ "round": "s1",
+ "cfg": {
+  "feats": "rich",
+  "hypothesis": "rich trace features (quantiles, FFT bands, time-of-extremes, quarter stats, largest steps)"
+ },
+ "cv_0.01": {
+  "caught": 7986,
+  "n_fail": 8000,
+  "catch_ci": [
+   0.997375,
+   0.999125
+  ],
+  "flagged": 329,
+  "n_good": 32000,
+  "fa_ci": [
+   0.0091875,
+   0.01128125
+  ],
+  "by_mode": {
+   "dropped": "2666/2666",
+   "half_seated": "2653/2667",
+   "misaligned": "2667/2667"
+  },
+  "by_noise": {
+   "low": "3944/3947",
+   "mid": "4042/4053"
+  }
+ },
+ "cv_0.05": {
+  "caught": 7997,
+  "n_fail": 8000,
+  "catch_ci": [
+   0.999125,
+   1.0
+  ],
+  "flagged": 1517,
+  "n_good": 32000,
+  "fa_ci": [
+   0.04506171875,
+   0.04968828125
+  ],
+  "by_mode": {
+   "dropped": "2666/2666",
+   "half_seated": "2664/2667",
+   "misaligned": "2667/2667"
+  },
+  "by_noise": {
+   "low": "3946/3947",
+   "mid": "4051/4053"
+  }
+ },
+ "leave_one_type_out": {
+  "dropped": {
+   "0.01": "813/2666",
+   "0.05": "1238/2666"
+  },
+  "half_seated": {
+   "0.01": "1610/2667",
+   "0.05": "1638/2667"
+  },
+  "misaligned": {
+   "0.01": "2666/2667",
+   "0.05": "2667/2667"
+  }
+ },
+ "secs": 437
+}

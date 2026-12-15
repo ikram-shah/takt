@@ -1,0 +1,61 @@
+{
+ "REASSEMBLE non-exam": {
+  "1%": {
+   "caught": 442,
+   "n_fail": 474,
+   "flagged": 38,
+   "n_good": 4112
+  },
+  "5%": {
+   "caught": 459,
+   "n_fail": 474,
+   "flagged": 188,
+   "n_good": 4112
+  },
+  "unseen": {
+   "1%": {
+    "pick": "65/94",
+    "insert": "12/239",
+    "remove": "87/121",
+    "place": "2/19"
+   },
+   "5%": {
+    "pick": "80/94",
+    "insert": "63/239",
+    "remove": "107/121",
+    "place": "2/19"
+   }
+  },
+  "unseen_caught": {
+   "1%": 166,
+   "5%": 252
+  },
+  "known_by_type": {
+   "1%": {
+    "insert": 228,
+    "other": 1,
+    "pick": 89,
+    "place": 8,
+    "remove": 116
+   },
+   "5%": {
+    "insert": 232,
+    "other": 1,
+    "pick": 92,
+    "place": 14,
+    "remove": 120
+   }
+  },
+  "type_n": {
+   "insert": 239,
+   "other": 1,
+   "pick": 94,
+   "place": 19,
+   "remove": 121
+  },
+  "not_retried_failures": {
+   "1%": "108/132",
+   "5%": "117/132"
+  }
+ }
+}

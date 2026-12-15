@@ -1,0 +1,10 @@
+2026-12-13T01:35:37Z start (build=build)
+2026-12-13T01:35:39Z policy secure-aarch64.secpol: 0 errors, 1 warning
+2026-12-13T01:35:39Z policy secure-x86_64.secpol: 0 errors, 1 warning
+2026-12-13T01:36:07Z aarch64le boot proof: policy md5 87f7b655bb25e7262379591125780e3b matches
+2026-12-13T01:36:07Z x86_64 boot proof: policy md5 f4b91f285b97dc00e555e02997e45b23 matches
+2026-12-13T01:37:13Z x86_64 suite: 171 PASS, 0 FAIL lines; ## exit codes: unit=0 integration=0 mac_bridge_failures=0 py_client=0 plugin=0 prio_control=0
+2026-12-13T01:37:13Z aarch64le suite: 171 PASS, 0 FAIL lines; ## exit codes: unit=0 integration=0 mac_bridge_failures=0 py_client=0 plugin=0 prio_control=0
+2026-12-13T01:37:25Z x86_64 matrix: 69 rows
+2026-12-13T01:37:25Z aarch64le matrix: 69 rows
+2026-12-13T01:37:26Z ALL DONE

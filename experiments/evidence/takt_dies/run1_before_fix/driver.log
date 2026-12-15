@@ -1,0 +1,25 @@
+2026-12-11T06:25:35Z x86_64 s1000 start
+2026-12-11T06:25:36Z aarch64le s2000 start
+2026-12-11T06:27:36Z x86_64 s1000 end: trials: 200  fail lines: 16
+2026-12-11T06:27:36Z x86_64 s1001 start
+2026-12-11T06:27:36Z aarch64le s2000 end: trials: 200  fail lines: 0
+2026-12-11T06:27:37Z aarch64le s2001 start
+2026-12-11T06:29:37Z x86_64 s1001 end: trials: 200  fail lines: 2
+2026-12-11T06:29:37Z x86_64 s1002 start
+2026-12-11T06:29:37Z aarch64le s2001 end: trials: 200  fail lines: 3
+2026-12-11T06:29:37Z aarch64le s2002 start
+2026-12-11T06:31:38Z x86_64 s1002 end: trials: 200  fail lines: 1
+2026-12-11T06:31:38Z x86_64 s1003 start
+2026-12-11T06:31:38Z aarch64le s2002 end: trials: 200  fail lines: 2
+2026-12-11T06:31:38Z aarch64le s2003 start
+2026-12-11T06:33:39Z x86_64 s1003 end: trials: 200  fail lines: 4
+2026-12-11T06:33:39Z x86_64 s1004 start
+2026-12-11T06:33:39Z aarch64le s2003 end: trials: 200  fail lines: 3
+2026-12-11T06:33:39Z aarch64le s2004 start
+2026-12-11T06:35:39Z x86_64 s1004 end: trials: 200  fail lines: 4
+2026-12-11T06:35:39Z x86_64 s1005 start
+2026-12-11T06:35:40Z aarch64le s2004 end: trials: 200  fail lines: 13
+2026-12-11T06:35:40Z aarch64le s2005 start
+2026-12-11T06:37:40Z x86_64 s1005 end: trials: 200  fail lines: 7
+2026-12-11T06:37:41Z aarch64le s2005 end: trials: 200  fail lines: 3
+2026-12-11T06:37:41Z DONE

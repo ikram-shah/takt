@@ -1,0 +1,93 @@
+[
+  {
+    "seed": 5000,
+    "segments": [
+      {
+        "segment": "grasp",
+        "start_step": 0,
+        "try1": {
+          "ok": true,
+          "steps": 158,
+          "mode": null
+        }
+      },
+      {
+        "segment": "lift",
+        "start_step": 158,
+        "try1": {
+          "ok": true,
+          "steps": 12,
+          "mode": null
+        }
+      },
+      {
+        "segment": "handover",
+        "start_step": 170,
+        "try1": {
+          "ok": true,
+          "steps": 116,
+          "mode": null
+        }
+      }
+    ],
+    "env_success_within_400": true,
+    "outcome": "task_success",
+    "total_steps": 311,
+    "env_success_any": true,
+    "wall_s": 3.0178050994873047
+  },
+  {
+    "seed": 5007,
+    "segments": [
+      {
+        "segment": "grasp",
+        "start_step": 0,
+        "try1": {
+          "ok": true,
+          "steps": 122,
+          "mode": null
+        }
+      },
+      {
+        "segment": "lift",
+        "start_step": 122,
+        "try1": {
+          "ok": false,
+          "steps": 66,
+          "mode": "lost_grasp"
+        },
+        "rollback_to": "lift",
+        "noise": false,
+        "noise_std": 0.0,
+        "try2": {
+          "ok": true,
+          "steps": 39,
+          "mode": null
+        },
+        "same_mode": false,
+        "control": {
+          "ok": false,
+          "steps": 25,
+          "mode": "lost_grasp"
+        },
+        "pose_err_before_rad": 0.5616355374576861,
+        "pose_err_after_rad": 0.00871362904111267,
+        "precondition_held_after_move": false
+      },
+      {
+        "segment": "handover",
+        "start_step": 287,
+        "try1": {
+          "ok": true,
+          "steps": 91,
+          "mode": null
+        }
+      }
+    ],
+    "env_success_within_400": true,
+    "outcome": "task_success",
+    "total_steps": 403,
+    "env_success_any": true,
+    "wall_s": 3.5115809440612793
+  }
+]

@@ -1,0 +1,3 @@
+host:  87f7b655bb25e7262379591125780e3b
+guest: 87f7b655bb25e7262379591125780e3b  /proc/boot/secpol.bin
+taktsec3

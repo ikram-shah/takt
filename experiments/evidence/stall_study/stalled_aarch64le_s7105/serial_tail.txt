@@ -1,0 +1,50 @@
+  245778   2 io-usb-otg          10r CONDVAR        (0x49c5d098a0)              
+  245778   3 io-usb-otg          10r CONDVAR        (0x49c5d0a3c0)              
+  245778   4 io-usb-otg          10r CONDVAR        (0x49c5d0aee0)              
+  245778   5 io-usb-otg          21r RECEIVE        1                           
+  245778   6 io-usb-otg          10r RECEIVE        2                           
+  245778   7 io-usb-otg          21r RECEIVE        1                           
+  245778   8 io-usb-otg          21r RECEIVE        1                           
+11390997   1 sh                  10r SIGSUSPEND                                 
+11575298   1 plc-sim             21r RECEIVE        1                           
+11591697   1 takt-mgr            21r RECEIVE        1                           
+11591697   2 takt-mgr            10r RECEIVE        2                           
+11608083   1 takt-bridge         10r REPLY          126988                      
+11608086   1 plc-sim             10r RECEIVE        1                           
+11632660   1 takt-mgr            21r RECEIVE        1                           
+11632660   2 takt-mgr            10r RECEIVE        2                           
+11649047   1 takt-bridge         10r REPLY          126988                      
+11649049   1 plc-sim             21r RECEIVE        1                           
+11673624   1 takt-mgr            21r RECEIVE        1                           
+11673624   2 takt-mgr            10r RECEIVE        2                           
+11690010   1 takt-bridge         10r REPLY          126988                      
+11690011   1 plc-sim             10r RECEIVE        1                           
+11714588   1 takt-mgr            21r RECEIVE        1                           
+11714588   2 takt-mgr            10r RECEIVE        2                           
+11730973   1 takt-bridge         10r REPLY          126988                      
+11763742   1 takt-faults         10r REPLY          1                           
+11763743   1 takt-faults         10r REPLY          28679                       
+11763745   1 takt-faults         10r REPLY          1                           
+11763746   1 takt-faults         10r REPLY          28679                       
+19882021   1 takt-faults         10r REPLY          28679                       
+19886116   1 takt-faults         10r REPLY          28679                       
+19894304   1 sshd-session        10r REPLY          28679                       
+19898403   1 sshd-session        10r REPLY          28679                       
+19902502   1 sshd-session        10r REPLY          28679                       
+19906599   1 sshd                10r REPLY          1                           
+19906600   1 (Loading)           10r SEND           28679                       
+19906601   1 sshd                10r REPLY          1                           
+19906602   1 (Loading)           10r SEND           28679                       
+19906603   1 sshd                10r REPLY          1                           
+19906604   1 (Loading)           10r SEND           28679                       
+19906605   1 sshd                10r REPLY          1                           
+19906606   1 (Loading)           10r SEND           28679                       
+19906607   1 sshd                10r REPLY          1                           
+19906608   1 (Loading)           10r SEND           28679                       
+19906609   1 sshd                10r REPLY          1                           
+19906610   1 (Loading)           10r SEND           28679                       
+19906611   1 sshd                10r REPLY          1                           
+19906612   1 (Loading)           10r SEND           28679                       
+19906613   1 pidin               10r REPLY          1                           
+SNAP-END
+# 

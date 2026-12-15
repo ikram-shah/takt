@@ -1,0 +1,220 @@
+{
+ "REASSEMBLE non-exam": {
+  "1%": {
+   "caught": 351,
+   "n_fail": 474,
+   "flagged": 43,
+   "n_good": 4112
+  },
+  "5%": {
+   "caught": 398,
+   "n_fail": 474,
+   "flagged": 247,
+   "n_good": 4112
+  },
+  "unseen": {
+   "1%": {
+    "pick": "51/94",
+    "insert": "9/239",
+    "remove": "70/121",
+    "place": "0/19"
+   },
+   "5%": {
+    "pick": "56/94",
+    "insert": "19/239",
+    "remove": "88/121",
+    "place": "0/19"
+   }
+  },
+  "unseen_caught": {
+   "1%": 130,
+   "5%": 163
+  },
+  "known_by_type": {
+   "1%": {
+    "insert": 148,
+    "other": 0,
+    "pick": 83,
+    "place": 5,
+    "remove": 115
+   },
+   "5%": {
+    "insert": 184,
+    "other": 0,
+    "pick": 91,
+    "place": 7,
+    "remove": 116
+   }
+  },
+  "type_n": {
+   "insert": 239,
+   "other": 1,
+   "pick": 94,
+   "place": 19,
+   "remove": 121
+  },
+  "not_retried_failures": {
+   "1%": "109/132",
+   "5%": "113/132"
+  }
+ },
+ "Handover Toyota HSR": {
+  "1%": {
+   "caught": 215,
+   "n_fail": 326,
+   "flagged": 1,
+   "n_good": 119
+  },
+  "5%": {
+   "caught": 244,
+   "n_fail": 326,
+   "flagged": 2,
+   "n_good": 119
+  },
+  "unseen": {
+   "1%": {
+    "no approach": "91/96",
+    "no grasp/release": "46/106",
+    "drop": "38/124"
+   },
+   "5%": {
+    "no approach": "96/96",
+    "no grasp/release": "47/106",
+    "drop": "42/124"
+   }
+  },
+  "unseen_caught": {
+   "1%": 175,
+   "5%": 185
+  },
+  "known_by_type": {
+   "1%": {
+    "drop": 45,
+    "no approach": 92,
+    "no grasp/release": 78
+   },
+   "5%": {
+    "drop": 59,
+    "no approach": 96,
+    "no grasp/release": 89
+   }
+  },
+  "type_n": {
+   "drop": 124,
+   "no approach": 96,
+   "no grasp/release": 106
+  }
+ },
+ "DROID CLVR": {
+  "1%": {
+   "caught": 137,
+   "n_fail": 433,
+   "flagged": 2,
+   "n_good": 433
+  },
+  "5%": {
+   "caught": 220,
+   "n_fail": 433,
+   "flagged": 9,
+   "n_good": 433
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID GuptaLab": {
+  "1%": {
+   "caught": 69,
+   "n_fail": 186,
+   "flagged": 9,
+   "n_good": 188
+  },
+  "5%": {
+   "caught": 85,
+   "n_fail": 186,
+   "flagged": 15,
+   "n_good": 188
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID IRIS": {
+  "1%": {
+   "caught": 51,
+   "n_fail": 217,
+   "flagged": 0,
+   "n_good": 216
+  },
+  "5%": {
+   "caught": 119,
+   "n_fail": 217,
+   "flagged": 9,
+   "n_good": 216
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID PennPAL": {
+  "1%": {
+   "caught": 22,
+   "n_fail": 103,
+   "flagged": 0,
+   "n_good": 103
+  },
+  "5%": {
+   "caught": 41,
+   "n_fail": 103,
+   "flagged": 1,
+   "n_good": 103
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID RAIL": {
+  "1%": {
+   "caught": 715,
+   "n_fail": 2959,
+   "flagged": 4,
+   "n_good": 1002
+  },
+  "5%": {
+   "caught": 1628,
+   "n_fail": 2959,
+   "flagged": 30,
+   "n_good": 1002
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID RPL": {
+  "1%": {
+   "caught": 166,
+   "n_fail": 581,
+   "flagged": 4,
+   "n_good": 595
+  },
+  "5%": {
+   "caught": 299,
+   "n_fail": 581,
+   "flagged": 27,
+   "n_good": 595
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID TRI": {
+  "1%": {
+   "caught": 307,
+   "n_fail": 1756,
+   "flagged": 5,
+   "n_good": 1000
+  },
+  "5%": {
+   "caught": 739,
+   "n_fail": 1756,
+   "flagged": 29,
+   "n_good": 1000
+  },
+  "known_by_type": null,
+  "type_n": null
+ }
+}

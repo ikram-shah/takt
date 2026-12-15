@@ -1,0 +1,47 @@
+{
+ "hypothesis": "REASSEMBLE misses are mostly inserts (55/166 missed) and all places (11/11). A failed insert or place should leave a different end state: end pose height, contact force, gripper width, and the 1 s after the action. The one-class outcome check (goal05) could only measure distance from good runs; given these features with labels, the learned model can weigh them.",
+ "change": "R: the learned checker (both fused sub-models) also gets the 11 end-state features (end gripper width and change, end |F| |T| Fz, pose z change and end speed, post-window |F| / gripper / z change). H unchanged.",
+ "R": {
+  "model": {
+   "fuse": [
+    {
+     "groups": [
+      "ft",
+      "grip"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ],
+     "extra_o": true
+    },
+    {
+     "groups": [
+      "jointvel",
+      "joint"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ],
+     "extra_o": true
+    }
+   ]
+  },
+  "layers": [
+   [
+    "L",
+    1.0
+   ]
+  ]
+ },
+ "H": {
+  "model": "indomain",
+  "groups": [
+   "ft",
+   "joint"
+  ]
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "name": "b01r",
+ "procs": 3,
+ "validate_top": 3,
+ "datasets": [
+  "reassemble",
+  "hsr",
+  "droid:CLVR",
+  "droid:IRIS",
+  "droid:PennPAL",
+  "droid:RAIL",
+  "droid:RPL",
+  "droid:TRI"
+ ],
+ "baseline": {
+  "reassemble": {
+   "features": [
+    "stat",
+    "post"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  },
+  "hsr": {
+   "features": [
+    "ftj"
+   ],
+   "model": "gbm",
+   "cut": "per_type"
+  },
+  "droid": {
+   "features": [
+    "x"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  }
+ },
+ "grid": {
+  "reassemble": {
+   "features": [
+    [
+     "stat"
+    ],
+    [
+     "stat",
+     "rich"
+    ],
+    [
+     "stat",
+     "post"
+    ],
+    [
+     "stat",
+     "rich",
+     "post"
+    ],
+    [
+     "stat",
+     "rich",
+     "post",
+     "chronos"
+    ],
+    [
+     "stat",
+     "rich",
+     "post",
+     "hand"
+    ],
+    [
+     "stat",
+     "rich",
+     "post",
+     "chronos",
+     "hand"
+    ],
+    [
+     "stat",
+     "post",
+     "next"
+    ]
+   ],
+   "models": [
+    "gbm",
+    "logreg",
+    "goodonly"
+   ],
+   "cuts": [
+    "global",
+    "per_type"
+   ]
+  },
+  "hsr": {
+   "features": [
+    [
+     "ftj"
+    ],
+    [
+     "quarters"
+    ],
+    [
+     "ftj",
+     "crop"
+    ],
+    [
+     "quarters",
+     "crop"
+    ]
+   ],
+   "models": [
+    "gbm",
+    "bag5",
+    "logreg",
+    "goodonly"
+   ],
+   "cuts": [
+    "global",
+    "per_type"
+   ]
+  },
+  "droid": {
+   "features": [
+    [
+     "x"
+    ]
+   ],
+   "models": [
+    "gbm",
+    "bag5",
+    "logreg",
+    "goodonly"
+   ],
+   "cuts": [
+    "global"
+   ]
+  }
+ },
+ "note": "REPRODUCTION of b01 on a clean commit with full provenance (same grid, same deterministic ranking -> same validated configs); triage union now excludes reads-after-step configs and reports its own false alarms. droid:GuptaLab excluded: 7 scenes total (4 in search) cannot support group 5-fold CV without leaking scenes"
+}

@@ -1,0 +1,61 @@
+{
+ "name": "b10_sim_cam",
+ "procs": 2,
+ "validate_top": 3,
+ "note": "SIMULATION sensor lab: the part camera reads lateral offset, but GBM cannot extrapolate to wrong_hole (0/147); logreg reached 68-81/147. Try extrapolating / bagged models per sensor setting. Baselines = current incumbents. | Revised 06:30 PT: bag5 dropped (null cost on 13.8k rows).",
+ "datasets": [
+  "sim:cam",
+  "sim:tapcam"
+ ],
+ "baseline": {
+  "sim": {
+   "features": [
+    "robot"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  }
+ },
+ "grid": {
+  "sim:cam": {
+   "features": [
+    [
+     "robot",
+     "cam"
+    ],
+    [
+     "cam"
+    ]
+   ],
+   "models": [
+    "logreg",
+    "gbm_deep"
+   ],
+   "cuts": [
+    "global",
+    "per_type"
+   ]
+  },
+  "sim:tapcam": {
+   "features": [
+    [
+     "robot",
+     "tap",
+     "cam"
+    ],
+    [
+     "tap",
+     "cam"
+    ]
+   ],
+   "models": [
+    "logreg",
+    "gbm_deep"
+   ],
+   "cuts": [
+    "global",
+    "per_type"
+   ]
+  }
+ }
+}

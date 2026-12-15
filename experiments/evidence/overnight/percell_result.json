@@ -1,0 +1,913 @@
+{
+ "Handover Toyota HSR": {
+  "cell": "Handover Toyota HSR",
+  "n_train": 311,
+  "n_train_fail": 224,
+  "n_train_good": 87,
+  "n_test_fail": 102,
+  "n_test_good": 32,
+  "auroc_test": 0.9160539215686274,
+  "byN": {
+   "20": {
+    "0.01": {
+     "caught_mean": 74.2,
+     "caught_range": [
+      68,
+      89
+     ],
+     "n_fail": 102,
+     "fa_mean": 1.55,
+     "fa_range": [
+      0,
+      10
+     ],
+     "n_good": 32,
+     "catch_ci": [
+      0.6274509803921569,
+      0.7943627450980378
+     ]
+    },
+    "0.03": {
+     "caught_mean": 74.2,
+     "caught_range": [
+      68,
+      89
+     ],
+     "n_fail": 102,
+     "fa_mean": 1.55,
+     "fa_range": [
+      0,
+      10
+     ],
+     "n_good": 32,
+     "catch_ci": [
+      0.6274509803921569,
+      0.7943627450980378
+     ]
+    },
+    "0.05": {
+     "caught_mean": 74.2,
+     "caught_range": [
+      68,
+      89
+     ],
+     "n_fail": 102,
+     "fa_mean": 1.55,
+     "fa_range": [
+      0,
+      10
+     ],
+     "n_good": 32,
+     "catch_ci": [
+      0.6274509803921569,
+      0.7943627450980378
+     ]
+    },
+    "0.1": {
+     "caught_mean": 78.9,
+     "caught_range": [
+      73,
+      89
+     ],
+     "n_fail": 102,
+     "fa_mean": 2.8,
+     "fa_range": [
+      1,
+      10
+     ],
+     "n_good": 32,
+     "catch_ci": [
+      0.6764705882352942,
+      0.8431372549019608
+     ]
+    }
+   },
+   "50": {
+    "0.01": {
+     "caught_mean": 71.2,
+     "caught_range": [
+      68,
+      77
+     ],
+     "n_fail": 102,
+     "fa_mean": 0.6,
+     "fa_range": [
+      0,
+      1
+     ],
+     "n_good": 32,
+     "catch_ci": [
+      0.6274509803921569,
+      0.7943627450980378
+     ]
+    },
+    "0.03": {
+     "caught_mean": 71.2,
+     "caught_range": [
+      68,
+      77
+     ],
+     "n_fail": 102,
+     "fa_mean": 0.6,
+     "fa_range": [
+      0,
+      1
+     ],
+     "n_good": 32,
+     "catch_ci": [
+      0.6274509803921569,
+      0.7943627450980378
+     ]
+    },
+    "0.05": {
+     "caught_mean": 73.7,
+     "caught_range": [
+      73,
+      78
+     ],
+     "n_fail": 102,
+     "fa_mean": 1.05,
+     "fa_range": [
+      1,
+      2
+     ],
+     "n_good": 32,
+     "catch_ci": [
+      0.6274509803921569,
+      0.7943627450980378
+     ]
+    },
+    "0.1": {
+     "caught_mean": 81.45,
+     "caught_range": [
+      77,
+      84
+     ],
+     "n_fail": 102,
+     "fa_mean": 3.15,
+     "fa_range": [
+      1,
+      7
+     ],
+     "n_good": 32,
+     "catch_ci": [
+      0.7254901960784313,
+      0.8823529411764706
+     ]
+    }
+   },
+   "100": "skipped: train pool has 87 good runs"
+  },
+  "vs_good_runs_only_N50_5pct": {
+   "checker_caught": 73.7,
+   "baseline_caught": 0.15,
+   "checker_fa": 1.05,
+   "baseline_fa": 1.55,
+   "delta_catch": 0.7209820797401105,
+   "delta_ci": [
+    0.6331473214285714,
+    0.8019500220653132
+   ],
+   "fa_rate": 0.0328125,
+   "proved": true
+  }
+ },
+ "DROID RAIL": {
+  "cell": "DROID RAIL",
+  "n_train": 486,
+  "n_train_fail": 197,
+  "n_train_good": 289,
+  "n_test_fail": 103,
+  "n_test_good": 111,
+  "auroc_test": 0.8757981282253129,
+  "byN": {
+   "20": {
+    "0.01": {
+     "caught_mean": 50.75,
+     "caught_range": [
+      19,
+      80
+     ],
+     "n_fail": 103,
+     "fa_mean": 5.8,
+     "fa_range": [
+      0,
+      20
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.42718446601941745,
+      0.6116504854368932
+     ]
+    },
+    "0.03": {
+     "caught_mean": 50.75,
+     "caught_range": [
+      19,
+      80
+     ],
+     "n_fail": 103,
+     "fa_mean": 5.8,
+     "fa_range": [
+      0,
+      20
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.42718446601941745,
+      0.6116504854368932
+     ]
+    },
+    "0.05": {
+     "caught_mean": 50.75,
+     "caught_range": [
+      19,
+      80
+     ],
+     "n_fail": 103,
+     "fa_mean": 5.8,
+     "fa_range": [
+      0,
+      20
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.42718446601941745,
+      0.6116504854368932
+     ]
+    },
+    "0.1": {
+     "caught_mean": 69.65,
+     "caught_range": [
+      34,
+      84
+     ],
+     "n_fail": 103,
+     "fa_mean": 12.8,
+     "fa_range": [
+      0,
+      24
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.6116504854368932,
+      0.7864077669902912
+     ]
+    }
+   },
+   "50": {
+    "0.01": {
+     "caught_mean": 38.25,
+     "caught_range": [
+      19,
+      65
+     ],
+     "n_fail": 103,
+     "fa_mean": 1.35,
+     "fa_range": [
+      0,
+      8
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.1941747572815534,
+      0.36893203883495146
+     ]
+    },
+    "0.03": {
+     "caught_mean": 38.25,
+     "caught_range": [
+      19,
+      65
+     ],
+     "n_fail": 103,
+     "fa_mean": 1.35,
+     "fa_range": [
+      0,
+      8
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.1941747572815534,
+      0.36893203883495146
+     ]
+    },
+    "0.05": {
+     "caught_mean": 53.0,
+     "caught_range": [
+      24,
+      74
+     ],
+     "n_fail": 103,
+     "fa_mean": 4.3,
+     "fa_range": [
+      0,
+      14
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.46601941747572817,
+      0.6601941747572816
+     ]
+    },
+    "0.1": {
+     "caught_mean": 70.85,
+     "caught_range": [
+      58,
+      77
+     ],
+     "n_fail": 103,
+     "fa_mean": 12.95,
+     "fa_range": [
+      3,
+      20
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.6310679611650486,
+      0.8058252427184466
+     ]
+    }
+   },
+   "100": {
+    "0.01": {
+     "caught_mean": 27.5,
+     "caught_range": [
+      19,
+      49
+     ],
+     "n_fail": 103,
+     "fa_mean": 0.0,
+     "fa_range": [
+      0,
+      0
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.1553398058252427,
+      0.32038834951456313
+     ]
+    },
+    "0.03": {
+     "caught_mean": 52.7,
+     "caught_range": [
+      29,
+      63
+     ],
+     "n_fail": 103,
+     "fa_mean": 2.4,
+     "fa_range": [
+      0,
+      6
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.46601941747572817,
+      0.6601941747572816
+     ]
+    },
+    "0.05": {
+     "caught_mean": 60.6,
+     "caught_range": [
+      49,
+      68
+     ],
+     "n_fail": 103,
+     "fa_mean": 5.35,
+     "fa_range": [
+      0,
+      11
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.46601941747572817,
+      0.6601941747572816
+     ]
+    },
+    "0.1": {
+     "caught_mean": 73.8,
+     "caught_range": [
+      72,
+      75
+     ],
+     "n_fail": 103,
+     "fa_mean": 15.2,
+     "fa_range": [
+      12,
+      18
+     ],
+     "n_good": 111,
+     "catch_ci": [
+      0.6310679611650486,
+      0.8058252427184466
+     ]
+    }
+   }
+  },
+  "vs_good_runs_only_N50_5pct": {
+   "checker_caught": 52.99999999999999,
+   "baseline_caught": 29.6,
+   "checker_fa": 4.300000000000001,
+   "baseline_fa": 3.2,
+   "delta_catch": 0.2274196883436124,
+   "delta_ci": [
+    0.14535775650466376,
+    0.3045597709377235
+   ],
+   "fa_rate": 0.038738738738738746,
+   "proved": true
+  }
+ },
+ "DROID RPL": {
+  "cell": "DROID RPL",
+  "n_train": 581,
+  "n_train_fail": 248,
+  "n_train_good": 333,
+  "n_test_fail": 46,
+  "n_test_good": 68,
+  "auroc_test": 0.8724424552429667,
+  "byN": {
+   "20": {
+    "0.01": {
+     "caught_mean": 24.4,
+     "caught_range": [
+      12,
+      35
+     ],
+     "n_fail": 46,
+     "fa_mean": 6.45,
+     "fa_range": [
+      1,
+      13
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.391304347826087,
+      0.6521739130434783
+     ]
+    },
+    "0.03": {
+     "caught_mean": 24.4,
+     "caught_range": [
+      12,
+      35
+     ],
+     "n_fail": 46,
+     "fa_mean": 6.45,
+     "fa_range": [
+      1,
+      13
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.391304347826087,
+      0.6521739130434783
+     ]
+    },
+    "0.05": {
+     "caught_mean": 24.4,
+     "caught_range": [
+      12,
+      35
+     ],
+     "n_fail": 46,
+     "fa_mean": 6.45,
+     "fa_range": [
+      1,
+      13
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.391304347826087,
+      0.6521739130434783
+     ]
+    },
+    "0.1": {
+     "caught_mean": 27.9,
+     "caught_range": [
+      13,
+      38
+     ],
+     "n_fail": 46,
+     "fa_mean": 8.5,
+     "fa_range": [
+      2,
+      17
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.41304347826086957,
+      0.6956521739130435
+     ]
+    }
+   },
+   "50": {
+    "0.01": {
+     "caught_mean": 18.45,
+     "caught_range": [
+      13,
+      23
+     ],
+     "n_fail": 46,
+     "fa_mean": 3.5,
+     "fa_range": [
+      1,
+      5
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.30434782608695654,
+      0.6086956521739131
+     ]
+    },
+    "0.03": {
+     "caught_mean": 18.45,
+     "caught_range": [
+      13,
+      23
+     ],
+     "n_fail": 46,
+     "fa_mean": 3.5,
+     "fa_range": [
+      1,
+      5
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.30434782608695654,
+      0.6086956521739131
+     ]
+    },
+    "0.05": {
+     "caught_mean": 21.45,
+     "caught_range": [
+      13,
+      26
+     ],
+     "n_fail": 46,
+     "fa_mean": 4.75,
+     "fa_range": [
+      2,
+      7
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.34782608695652173,
+      0.6304347826086957
+     ]
+    },
+    "0.1": {
+     "caught_mean": 30.7,
+     "caught_range": [
+      24,
+      37
+     ],
+     "n_fail": 46,
+     "fa_mean": 9.2,
+     "fa_range": [
+      5,
+      16
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.4782608695652174,
+      0.7608695652173914
+     ]
+    }
+   },
+   "100": {
+    "0.01": {
+     "caught_mean": 14.65,
+     "caught_range": [
+      12,
+      21
+     ],
+     "n_fail": 46,
+     "fa_mean": 2.2,
+     "fa_range": [
+      1,
+      5
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.15217391304347827,
+      0.41304347826086957
+     ]
+    },
+    "0.03": {
+     "caught_mean": 20.9,
+     "caught_range": [
+      13,
+      26
+     ],
+     "n_fail": 46,
+     "fa_mean": 4.8,
+     "fa_range": [
+      2,
+      7
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.34782608695652173,
+      0.6304347826086957
+     ]
+    },
+    "0.05": {
+     "caught_mean": 23.95,
+     "caught_range": [
+      22,
+      28
+     ],
+     "n_fail": 46,
+     "fa_mean": 5.7,
+     "fa_range": [
+      5,
+      7
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.3695652173913043,
+      0.6304347826086957
+     ]
+    },
+    "0.1": {
+     "caught_mean": 32.3,
+     "caught_range": [
+      26,
+      35
+     ],
+     "n_fail": 46,
+     "fa_mean": 9.95,
+     "fa_range": [
+      7,
+      13
+     ],
+     "n_good": 68,
+     "catch_ci": [
+      0.6086956521739131,
+      0.8478260869565217
+     ]
+    }
+   }
+  },
+  "vs_good_runs_only_N50_5pct": {
+   "checker_caught": 21.450000000000003,
+   "baseline_caught": 11.6,
+   "checker_fa": 4.75,
+   "baseline_fa": 7.049999999999999,
+   "delta_catch": 0.13817432081709047,
+   "delta_ci": [
+    -0.5313020833333333,
+    0.4131622807017544
+   ],
+   "fa_rate": 0.06985294117647059,
+   "proved": false
+  }
+ },
+ "DROID TRI": {
+  "cell": "DROID TRI",
+  "n_train": 501,
+  "n_train_fail": 227,
+  "n_train_good": 274,
+  "n_test_fail": 73,
+  "n_test_good": 126,
+  "auroc_test": 0.8669275929549902,
+  "byN": {
+   "20": {
+    "0.01": {
+     "caught_mean": 29.85,
+     "caught_range": [
+      16,
+      50
+     ],
+     "n_fail": 73,
+     "fa_mean": 4.5,
+     "fa_range": [
+      1,
+      16
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.3013698630136986,
+      0.5205479452054794
+     ]
+    },
+    "0.03": {
+     "caught_mean": 29.85,
+     "caught_range": [
+      16,
+      50
+     ],
+     "n_fail": 73,
+     "fa_mean": 4.5,
+     "fa_range": [
+      1,
+      16
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.3013698630136986,
+      0.5205479452054794
+     ]
+    },
+    "0.05": {
+     "caught_mean": 29.85,
+     "caught_range": [
+      16,
+      50
+     ],
+     "n_fail": 73,
+     "fa_mean": 4.5,
+     "fa_range": [
+      1,
+      16
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.3013698630136986,
+      0.5205479452054794
+     ]
+    },
+    "0.1": {
+     "caught_mean": 40.95,
+     "caught_range": [
+      23,
+      56
+     ],
+     "n_fail": 73,
+     "fa_mean": 10.7,
+     "fa_range": [
+      2,
+      22
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.4246575342465753,
+      0.6575342465753424
+     ]
+    }
+   },
+   "50": {
+    "0.01": {
+     "caught_mean": 24.6,
+     "caught_range": [
+      16,
+      34
+     ],
+     "n_fail": 73,
+     "fa_mean": 2.0,
+     "fa_range": [
+      1,
+      4
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.2054794520547945,
+      0.410958904109589
+     ]
+    },
+    "0.03": {
+     "caught_mean": 24.6,
+     "caught_range": [
+      16,
+      34
+     ],
+     "n_fail": 73,
+     "fa_mean": 2.0,
+     "fa_range": [
+      1,
+      4
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.2054794520547945,
+      0.410958904109589
+     ]
+    },
+    "0.05": {
+     "caught_mean": 30.1,
+     "caught_range": [
+      22,
+      41
+     ],
+     "n_fail": 73,
+     "fa_mean": 3.9,
+     "fa_range": [
+      1,
+      12
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.3013698630136986,
+      0.5205479452054794
+     ]
+    },
+    "0.1": {
+     "caught_mean": 41.05,
+     "caught_range": [
+      34,
+      49
+     ],
+     "n_fail": 73,
+     "fa_mean": 10.15,
+     "fa_range": [
+      5,
+      14
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.4246575342465753,
+      0.6575342465753424
+     ]
+    }
+   },
+   "100": {
+    "0.01": {
+     "caught_mean": 21.1,
+     "caught_range": [
+      16,
+      33
+     ],
+     "n_fail": 73,
+     "fa_mean": 1.5,
+     "fa_range": [
+      1,
+      4
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.1917808219178082,
+      0.3972602739726027
+     ]
+    },
+    "0.03": {
+     "caught_mean": 28.1,
+     "caught_range": [
+      22,
+      34
+     ],
+     "n_fail": 73,
+     "fa_mean": 2.85,
+     "fa_range": [
+      1,
+      4
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.3013698630136986,
+      0.5205479452054794
+     ]
+    },
+    "0.05": {
+     "caught_mean": 32.35,
+     "caught_range": [
+      23,
+      36
+     ],
+     "n_fail": 73,
+     "fa_mean": 4.15,
+     "fa_range": [
+      2,
+      7
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.3424657534246575,
+      0.5753424657534246
+     ]
+    },
+    "0.1": {
+     "caught_mean": 42.3,
+     "caught_range": [
+      36,
+      48
+     ],
+     "n_fail": 73,
+     "fa_mean": 11.6,
+     "fa_range": [
+      7,
+      14
+     ],
+     "n_good": 126,
+     "catch_ci": [
+      0.4383561643835616,
+      0.6712328767123288
+     ]
+    }
+   }
+  },
+  "vs_good_runs_only_N50_5pct": {
+   "checker_caught": 30.1,
+   "baseline_caught": 10.6,
+   "checker_fa": 3.9000000000000004,
+   "baseline_fa": 0.8999999999999999,
+   "delta_catch": 0.2743431020010856,
+   "delta_ci": [
+    0.13562147177419354,
+    0.4223246173469388
+   ],
+   "fa_rate": 0.030952380952380957,
+   "proved": true
+  }
+ }
+}

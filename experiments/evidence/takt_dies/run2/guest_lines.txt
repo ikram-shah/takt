@@ -1,0 +1,108 @@
+aarch64le_s4000: trace0: records=296 chain=ok head=matches takt-mgr
+aarch64le_s4000: trace1: records=316 chain=ok head=matches takt-mgr
+aarch64le_s4000: trace2: records=310 chain=ok head=matches takt-mgr
+aarch64le_s4000: trace3: records=314 chain=ok head=matches takt-mgr
+aarch64le_s4000: takt-faults /dev/takt0: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4000: takt-faults /dev/takt1: 50 trials, 49 pass, 1 fail, 0 fork failures (not counted)
+aarch64le_s4000: takt-faults /dev/takt2: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4000: takt-faults /dev/takt3: 50 trials, 48 pass, 2 fail, 0 fork failures (not counted)
+aarch64le_s4000: trials: 200  fail lines: 3
+aarch64le_s4001: trace0: records=310 chain=ok head=matches takt-mgr
+aarch64le_s4001: trace1: records=298 chain=ok head=matches takt-mgr
+aarch64le_s4001: trace2: records=324 chain=ok head=matches takt-mgr
+aarch64le_s4001: trace3: records=296 chain=ok head=matches takt-mgr
+aarch64le_s4001: takt-faults /dev/takt0: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4001: takt-faults /dev/takt1: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4001: takt-faults /dev/takt2: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4001: takt-faults /dev/takt3: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4001: trials: 200  fail lines: 0
+aarch64le_s4002: trace0: records=312 chain=ok head=matches takt-mgr
+aarch64le_s4002: trace1: records=292 chain=ok head=matches takt-mgr
+aarch64le_s4002: trace2: records=300 chain=ok head=matches takt-mgr
+aarch64le_s4002: trace3: records=280 chain=ok head=matches takt-mgr
+aarch64le_s4002: takt-faults /dev/takt0: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4002: takt-faults /dev/takt1: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4002: takt-faults /dev/takt2: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4002: takt-faults /dev/takt3: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4002: trials: 200  fail lines: 0
+aarch64le_s4003: trace0: records=308 chain=ok head=matches takt-mgr
+aarch64le_s4003: trace1: records=304 chain=ok head=matches takt-mgr
+aarch64le_s4003: trace2: records=274 chain=ok head=matches takt-mgr
+aarch64le_s4003: trace3: records=278 chain=ok head=matches takt-mgr
+aarch64le_s4003: takt-faults /dev/takt0: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4003: takt-faults /dev/takt1: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4003: takt-faults /dev/takt2: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4003: takt-faults /dev/takt3: 50 trials, 48 pass, 2 fail, 0 fork failures (not counted)
+aarch64le_s4003: trials: 200  fail lines: 2
+aarch64le_s4004: trace0: records=292 chain=ok head=matches takt-mgr
+aarch64le_s4004: trace1: records=290 chain=ok head=matches takt-mgr
+aarch64le_s4004: trace2: records=304 chain=ok head=matches takt-mgr
+aarch64le_s4004: trace3: records=290 chain=ok head=matches takt-mgr
+aarch64le_s4004: takt-faults /dev/takt0: 50 trials, 48 pass, 2 fail, 0 fork failures (not counted)
+aarch64le_s4004: takt-faults /dev/takt1: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4004: takt-faults /dev/takt2: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4004: takt-faults /dev/takt3: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4004: trials: 200  fail lines: 2
+aarch64le_s4005: trace0: records=316 chain=ok head=matches takt-mgr
+aarch64le_s4005: trace1: records=304 chain=ok head=matches takt-mgr
+aarch64le_s4005: trace2: records=322 chain=ok head=matches takt-mgr
+aarch64le_s4005: trace3: records=310 chain=ok head=matches takt-mgr
+aarch64le_s4005: takt-faults /dev/takt0: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4005: takt-faults /dev/takt1: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4005: takt-faults /dev/takt2: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+aarch64le_s4005: takt-faults /dev/takt3: 50 trials, 49 pass, 1 fail, 0 fork failures (not counted)
+aarch64le_s4005: trials: 200  fail lines: 1
+x86_64_s3000: trace0: records=308 chain=ok head=matches takt-mgr
+x86_64_s3000: trace1: records=284 chain=ok head=matches takt-mgr
+x86_64_s3000: trace2: records=292 chain=ok head=matches takt-mgr
+x86_64_s3000: trace3: records=298 chain=ok head=matches takt-mgr
+x86_64_s3000: takt-faults /dev/takt0: 50 trials, 49 pass, 1 fail, 0 fork failures (not counted)
+x86_64_s3000: takt-faults /dev/takt1: 50 trials, 48 pass, 2 fail, 0 fork failures (not counted)
+x86_64_s3000: takt-faults /dev/takt2: 50 trials, 49 pass, 1 fail, 0 fork failures (not counted)
+x86_64_s3000: takt-faults /dev/takt3: 50 trials, 49 pass, 1 fail, 0 fork failures (not counted)
+x86_64_s3000: trials: 200  fail lines: 5
+x86_64_s3001: trace0: records=278 chain=ok head=matches takt-mgr
+x86_64_s3001: trace1: records=274 chain=ok head=matches takt-mgr
+x86_64_s3001: trace2: records=292 chain=ok head=matches takt-mgr
+x86_64_s3001: trace3: records=284 chain=ok head=matches takt-mgr
+x86_64_s3001: takt-faults /dev/takt0: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3001: takt-faults /dev/takt1: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3001: takt-faults /dev/takt2: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3001: takt-faults /dev/takt3: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3001: trials: 200  fail lines: 0
+x86_64_s3002: trace0: records=308 chain=ok head=matches takt-mgr
+x86_64_s3002: trace1: records=292 chain=ok head=matches takt-mgr
+x86_64_s3002: trace2: records=296 chain=ok head=matches takt-mgr
+x86_64_s3002: trace3: records=310 chain=ok head=matches takt-mgr
+x86_64_s3002: takt-faults /dev/takt0: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3002: takt-faults /dev/takt1: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3002: takt-faults /dev/takt2: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3002: takt-faults /dev/takt3: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3002: trials: 200  fail lines: 0
+x86_64_s3003: trace0: records=292 chain=ok head=matches takt-mgr
+x86_64_s3003: trace1: records=278 chain=ok head=matches takt-mgr
+x86_64_s3003: trace2: records=334 chain=ok head=matches takt-mgr
+x86_64_s3003: trace3: records=304 chain=ok head=matches takt-mgr
+x86_64_s3003: takt-faults /dev/takt0: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3003: takt-faults /dev/takt1: 50 trials, 49 pass, 1 fail, 0 fork failures (not counted)
+x86_64_s3003: takt-faults /dev/takt2: 50 trials, 49 pass, 1 fail, 0 fork failures (not counted)
+x86_64_s3003: takt-faults /dev/takt3: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3003: trials: 200  fail lines: 2
+x86_64_s3004: trace0: records=274 chain=ok head=matches takt-mgr
+x86_64_s3004: trace1: records=286 chain=ok head=matches takt-mgr
+x86_64_s3004: trace2: records=294 chain=ok head=matches takt-mgr
+x86_64_s3004: trace3: records=312 chain=ok head=matches takt-mgr
+x86_64_s3004: takt-faults /dev/takt0: 50 trials, 49 pass, 1 fail, 0 fork failures (not counted)
+x86_64_s3004: takt-faults /dev/takt1: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3004: takt-faults /dev/takt2: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3004: takt-faults /dev/takt3: 50 trials, 49 pass, 1 fail, 0 fork failures (not counted)
+x86_64_s3004: trials: 200  fail lines: 2
+x86_64_s3005: trace0: records=318 chain=ok head=matches takt-mgr
+x86_64_s3005: trace1: records=298 chain=ok head=matches takt-mgr
+x86_64_s3005: trace2: records=294 chain=ok head=matches takt-mgr
+x86_64_s3005: trace3: records=316 chain=ok head=matches takt-mgr
+x86_64_s3005: takt-faults /dev/takt0: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3005: takt-faults /dev/takt1: 50 trials, 49 pass, 1 fail, 0 fork failures (not counted)
+x86_64_s3005: takt-faults /dev/takt2: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3005: takt-faults /dev/takt3: 50 trials, 50 pass, 0 fail, 0 fork failures (not counted)
+x86_64_s3005: trials: 200  fail lines: 1

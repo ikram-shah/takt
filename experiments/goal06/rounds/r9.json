@@ -1,0 +1,51 @@
+{
+ "hypothesis": "HSR drops are short events inside a ~10 s trial (robot->human 18/58 caught, human->robot 46/66). Whole-trial F/T stats dilute the release / missing-pull moment; per-quarter F/T stats let the in-domain model localise it.",
+ "change": "H: in-domain model adds per-quarter |F|, |T|, Fz stats (mean, max, std, max step). R unchanged (r7).",
+ "R": {
+  "model": {
+   "fuse": [
+    {
+     "groups": [
+      "ft",
+      "grip"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    },
+    {
+     "groups": [
+      "jointvel",
+      "joint"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    }
+   ]
+  },
+  "layers": [
+   [
+    "L",
+    1.0
+   ],
+   [
+    "P",
+    1.0
+   ]
+  ]
+ },
+ "H": {
+  "model": "indomain",
+  "groups": [
+   "ft",
+   "joint",
+   "quarters"
+  ]
+ },
+ "rule": "per_dataset"
+}

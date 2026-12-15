@@ -1,0 +1,3 @@
+{"name": "t_v3_smoke", "procs": 2, "validate_top": 1, "note": "SMOKE TEST of gates v3 code paths on ur5fail (already judged FAIL); not a decision batch.",
+ "datasets": ["ur5fail"], "baseline": {"ur5fail": {"features": ["before", "subtask"], "model": "logreg", "cut": "global"}},
+ "grid": {"ur5fail": {"configs": [{"features": ["after", "subtask"], "model": "logreg", "cut": "global"}]}}}

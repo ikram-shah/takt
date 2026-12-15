@@ -1,0 +1,41 @@
+{
+ "hypothesis": "baseline",
+ "change": "R: learned checker G3 alone (goal05 dev-selected), chain-level cut; H: REASSEMBLE F/T model, per-robot recalibrated cut",
+ "R": {
+  "model": {
+   "fuse": [
+    {
+     "groups": [
+      "ft",
+      "grip"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    },
+    {
+     "groups": [
+      "jointvel",
+      "joint"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    }
+   ]
+  },
+  "layers": [
+   [
+    "L",
+    1.0
+   ]
+  ]
+ },
+ "H": {
+  "model": "transfer"
+ }
+}

@@ -1,0 +1,11 @@
+PASS  clean
+PASS  missed-then-ok
+PASS  retry-storm
+FAIL  out-of-time
+   t=60500 result: expected HOLD/budget, got REFUSED/budget
+PASS  hung-policy
+PASS  stale-sensor
+PASS  duplicate-id
+PASS  unsure
+PASS  ai-release
+8/9 scenarios match

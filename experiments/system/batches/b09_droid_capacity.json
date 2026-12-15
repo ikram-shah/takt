@@ -1,0 +1,37 @@
+{
+ "name": "b09_droid_capacity",
+ "procs": 2,
+ "validate_top": 3,
+ "note": "Justified by miss_analysis: DROID labs have 23-113 learnable misses each; bagging lifted RAIL 105->260 in b01r. More capacity: bag10, deeper GBM. Baselines = current incumbents (incumbent.json). | Revised 06:30 PT: bag10 dropped (validation under v3 nulls would take hours per config); capacity via a deeper single GBM.",
+ "datasets": [
+  "droid:CLVR",
+  "droid:RAIL",
+  "droid:RPL",
+  "droid:TRI"
+ ],
+ "baseline": {
+  "droid": {
+   "features": [
+    "x"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  }
+ },
+ "grid": {
+  "droid": {
+   "features": [
+    [
+     "x"
+    ]
+   ],
+   "models": [
+    "gbm_deep",
+    "logreg"
+   ],
+   "cuts": [
+    "global"
+   ]
+  }
+ }
+}

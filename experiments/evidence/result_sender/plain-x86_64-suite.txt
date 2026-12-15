@@ -1,0 +1,365 @@
+# takt QNX tests, arch=x86_64, 2026-12-11T18:24:53Z
+# guest: QNX takt 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+rm: /data/home/root/takt/faults: Operation not permitted
+## file check
+takt-mgr: ELF shared object, 64-bit LSB x86-64, dynamic (/usr/lib/ldqnx-64.so.2), BuildID=594e3cdf6f785a87d0388d290d92ac04, not stripped
+## unit
+PASS idle_begin_seg0_to_run
+PASS idle_begin_nonzero_segment_rejected
+PASS idle_begin_bad_args_rejected
+PASS idle_result_heartbeat_release_rejected
+PASS idle_tick_no_change
+PASS run_heartbeat_stays_run
+PASS run_heartbeat_wrong_job_rejected
+PASS run_begin_rejected_busy
+PASS run_result_wrong_segment_or_job_rejected
+PASS run_result_worked_check_commit
+PASS run_result_recoverable_plain_rollback
+PASS run_result_recoverable_adaptive_rollback
+PASS rollback_target_table
+PASS run_result_failed_hold_safe
+PASS run_result_retries_exhausted_hold_safe
+PASS run_result_over_budget_hold_safe
+PASS run_tick_fresh_no_change
+PASS run_tick_watchdog_hold_safe
+PASS run_heartbeats_keep_watchdog_quiet
+PASS run_tick_budget_hold_safe
+PASS run_heartbeat_over_budget_hold_safe
+PASS run_release_aborts_to_idle
+PASS commit_begin_next_to_run
+PASS commit_begin_wrong_segment_or_job_rejected
+PASS commit_result_rejected
+PASS commit_tick_watchdog_hold_safe
+PASS commit_begin_over_budget_hold_safe
+PASS commit_last_segment_to_done
+PASS recover_begin_target_to_run
+PASS recover_begin_other_segment_rejected
+PASS recover_full_rerun_then_commit
+PASS recover_tick_watchdog_hold_safe
+PASS recover_heartbeat_keeps_alive
+PASS hold_safe_rejects_begin_and_result
+PASS hold_safe_heartbeat_no_effect
+PASS hold_safe_tick_no_change
+PASS hold_safe_release_to_idle
+PASS hold_safe_release_then_new_job
+PASS done_rejects_begin_result_tick_quiet
+PASS done_release_to_idle
+PASS run_interlock_check_hold_safe
+PASS interlock_rejected_outside_run_or_wrong_args
+PASS format_shows_state
+PASS begin_without_deadline_rejected
+PASS heartbeats_do_not_extend_deadline
+PASS tick_deadline_hold_safe_while_alive
+PASS result_after_deadline_holds_safe
+PASS deadline_restarts_with_each_segment
+PASS alive_but_no_next_begin_after_commit_holds_safe
+PASS alive_but_no_rollback_begin_after_recover_holds_safe
+PASS contract_missing_or_bad_field_rejected
+PASS contract_fixed_at_first_begin_of_a_segment
+PASS contract_retry_budget_counts_attempts
+PASS contract_one_attempt_and_recovery_none_escalate
+PASS contract_recovery_retry_stays_on_segment
+PASS contract_precondition_refuses_new_job
+PASS contract_precondition_escalates_mid_job
+PASS contract_observation_is_one_shot
+PASS contract_post_checker_reported_in_run_only
+PASS late_begin_after_commit_holds_safe
+PASS checkpoint_fresh_and_consistent_allows_recover
+PASS checkpoint_missing_or_bad_field_holds_safe
+PASS stale_sensor_refuses_new_job
+PASS stale_sensor_mid_job_holds_safe
+PASS sensor_from_the_future_is_stale
+PASS no_reading_is_not_stale
+PASS stale_evidence_worked_holds_safe
+PASS fresh_evidence_at_limit_commits
+PASS evidence_from_the_future_is_stale
+PASS worked_without_reading_commits_as_before
+PASS stale_evidence_repeat_is_answered_not_reapplied
+PASS release_permitted_operator_only
+PASS action_id_repeat_begin_not_applied
+PASS action_id_repeat_result_does_not_commit_twice
+PASS action_id_reused_for_other_command_refused
+PASS action_id_zero_and_refused_commands_not_logged
+PASS action_ids_survive_next_job_and_ring_wraps
+PASS checkpoint_problem_codes
+PASS restart_hold_from_idle_needs_operator
+PASS lease_hold_mid_job
+test_core: 80 passed, 0 failed
+PASS verdict_thresholds
+PASS verdict_bad_scores_fail_safe
+PASS builtin_goal_fraction
+PASS run_rejects_empty_window
+PASS run_clamps_bad_plugin_score
+PASS load_missing_plugin_fails
+PASS load_example_plugin
+PASS load_gbm_checker_plugin
+test_checker: 8 passed, 0 failed
+PASS sha256_vectors
+PASS format_is_one_json_line
+PASS chain_verifies
+PASS edit_detected
+PASS delete_detected
+PASS reorder_detected
+PASS garbage_line_rejected
+PASS text_after_hash_rejected
+PASS file_append_and_resume
+PASS chain_link_matches_records
+test_trace: 10 passed, 0 failed
+## integration
+crw-rw-rw-  1 root root 0,   1 2026-12-11 18:25 /dev/takt
+crw-rw-rw-  1 root root 0,   1 2026-12-11 18:25 /dev/takt/plc
+PASS read_idle_state
+PASS abilities_dropped
+PASS plc_read_text
+PASS happy_path_commit_done
+PASS check_adaptive_rollback
+PASS check_failed_hold_safe_line_stop
+PASS watchdog_hold_safe_when_heartbeats_stop
+PASS watchdog_in_commit_state
+PASS deadline_hold_safe_while_heartbeating
+PASS begin_without_deadline_rejected
+PASS contract_incomplete_rejected
+PASS contract_mgr_checker_refuses_client_result
+PASS contract_unloaded_checker_rejected
+PASS contract_precondition_reads_cell_sensor
+PASS checkpoint_part_dropped_during_retry
+PASS checkpoint_stale_sensors
+PASS stale_sensor_refuses_new_job
+PASS stale_sensor_mid_job_holds_safe
+PASS action_id_repeat_applied_once
+PASS result_from_non_checker_refused
+  (no policy: RESULT refused for every sender, the checker's too)
+PASS result_from_checker
+PASS checkpoint_path_blocked
+  (cpus=2, hog 0 exit 0: 0 = line stopped by the watchdog during the load, 1 = not yet)
+PASS watchdog_fires_under_cpu_load
+PASS budget_hold_safe
+PASS protocol_errors
+PASS check_window_at_cap_accepted
+PASS check_window_just_over_cap_rejected
+PASS bridge_tcp_roundtrip
+PASS trace_records_every_step_of_a_rollback_job
+PASS trace_records_watchdog_outcome
+PASS trace_records_operator_abort
+PASS trace_chain_intact_and_head_matches
+PASS trace_unprivileged_client_cannot_alter
+PASS trace_served_copy_equals_file
+PASS ctl_operator_sets_thresholds_and_trace_records_it
+PASS ctl_rejects_bad_configs
+PASS ctl_refuses_changes_during_a_job
+PASS ctl_unprivileged_client_refused
+PASS attack_set_refused_for_unprivileged_ai
+PASS slog2_has_transitions
+PASS lease_only_while_job_active
+PASS lease_lapse_when_takt_mgr_frozen
+PASS lease_link_cut_holds_both_sides
+PASS lease_restart_comes_up_held
+PASS held_then_killed_stays_held
+test_integration: 45 passed, 0 failed
+## mac -> guest bridge (tcp 127.0.0.1:7071 forwarded)
+PASS mac_bridge: PING -> OK pong
+PASS mac_bridge: STATE -> OK state=IDLE reason=release job=0 segment=0/0 next=0 last_good=-1
+PASS mac_bridge: BEGIN 900 0 1 60000 5000 1 -> ERR EINVAL Invalid argument
+PASS mac_bridge: BEGIN 900 0 1 60000 5000 1 30000 -> ERR EINVAL Invalid argument
+PASS mac_bridge: BEGIN 900 0 1 60000 5000 1 30000 2 1 3 1 0 -> OK state=RUN reason=begin next=0 pose=0 actions=0x1 verdict=0 score_milli=-1
+PASS mac_bridge: CHECK 900 0 0 2 1 1 1 -> OK state=DONE reason=worked next=0 pose=0 actions=0x2 verdict=0 score_milli=1000
+PASS mac_bridge: RELEASE 900 -> OK state=IDLE reason=release next=0 pose=0 actions=0x0 verdict=0 score_milli=-1
+PASS mac_bridge: HB 900 -> ERR EPROTO Protocol error
+## mac python client (scripts/bridge_client.py --selftest)
+PASS py_check_commit
+PASS py_check_commit_2
+PASS py_heartbeats_keep_alive
+PASS py_adaptive_rollback
+PASS py_rerun_done
+PASS py_release
+PASS py_stall_watchdog_hold_safe
+PASS py_begin_refused_in_hold_safe
+PASS py_operator_release
+bridge_client selftest: 9 passed, 0 failed
+## demo
+=== Scenario N: normal commit (job 10) ===
+  BEGIN grasp (pose 300)             -> state=RUN       reason=begin        next=0 pose=0
+  plc: fixture=clamped line=running line_stops=0 clamps=1 n_segments=0 goal_mask=0x0 commits=0 unsafe_commits=0 unsafe_releases=0 denied=0 pose=1 velocity_mm_s=0 gripper=closed payload=1 object=1 object_pose=1 path=clear sensors=live lease_ms=1000 latched=0 laps  CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+  BEGIN lift (pose 301)              -> state=RUN       reason=begin        next=1 pose=0
+  CHECK lift (goal held 10/10)       -> state=COMMIT    reason=worked       next=2 pose=0 score=1000/1000
+  BEGIN insert (pose 302)            -> state=RUN       reason=begin        next=2 pose=0
+  CHECK insert (goal held 10/10)     -> state=DONE      reason=worked       next=0 pose=0 score=1000/1000
+  plc: fixture=released line=running line_stops=0 clamps=1 n_segments=3 goal_mask=0x7 commits=3 unsafe_commits=0 unsafe_releases=0 denied=0 pose=1 velocity_mm_s=0 gripper=closed payload=1 object=1 object_pose=1 path=clear sensors=live lease_ms=0 latched=0 lapses--- cat /dev/takt ---
+state=DONE reason=worked job=10 segment=2/3 next=0 last_good=2
+budget_ms=120000 used_ms=11 hb_timeout_ms=3000 hb_age_ms=2 deadline_ms=120000 seg_ms=0
+jobs=1 transitions=10 commits=3 recovers=0 hold_safe=0 watchdog=0 duplicates=0 id_reused=0
+t2 CHECK->COMMIT (worked, seg 0)
+t3 COMMIT->RUN (begin, seg 1)
+t4 RUN->CHECK (result, seg 1)
+t5 CHECK->COMMIT (worked, seg 1)
+t6 COMMIT->RUN (begin, seg 2)
+t7 RUN->CHECK (result, seg 2)
+t8 CHECK->COMMIT (worked, seg 2)
+t9 COMMIT->DONE (worked, seg 2)
+checker=goal_fraction thresholds=0.80/0.20 checks=3 last_score_milli=1000
+abilities=dropped pathspace_probe=denied(Operation not permitted) plc_errors=0 watchdog_prio=21 pid=93265943 lease_ms=1000 lease_lapsed=0
+interlock=off interlock_holds=0 release=operator-only release_denied=0 result_refused=0
+secpol=off ctl=/dev/takt/ctl config_changes=0 config_denied=0 config_rejected=0 policy_denied=0
+trace=/data/takt/takt.jsonl records=5180 head=b5f6c11d927eec17cb30526021df7a126b0e8fd53b2ec7f584e6ce412b9cb23e trace_errors=0
+---------------------
+  RELEASE                            -> state=IDLE      reason=release      next=0 pose=0
+
+=== Scenario A: adaptive rollback (job 11) ===
+  BEGIN grasp (pose 100)             -> state=RUN       reason=begin        next=0 pose=0
+  plc: fixture=clamped line=running line_stops=0 clamps=2 n_segments=3 goal_mask=0x7 commits=3 unsafe_commits=0 unsafe_releases=0 denied=0 pose=1 velocity_mm_s=0 gripper=closed payload=1 object=1 object_pose=1 path=clear sensors=live lease_ms=1000 latched=0 laps  CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+  BEGIN lift (pose 101)              -> state=RUN       reason=begin        next=1 pose=0
+  CHECK lift (goal held 10/10)       -> state=COMMIT    reason=worked       next=2 pose=0 score=1000/1000
+  BEGIN insert (pose 102)            -> state=RUN       reason=begin        next=2 pose=0
+  CHECK insert (5/10, grasp lost)    -> state=RECOVER   reason=recoverable  next=0 pose=100 score=500/1000
+  -> adaptive rollback: grasp goal no longer holds, go back to segment 0 (grasp), pose 100
+  BEGIN grasp (retry)                -> state=RUN       reason=begin        next=0 pose=0
+  CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+  BEGIN lift (retry)                 -> state=RUN       reason=begin        next=1 pose=0
+  CHECK lift (goal held 10/10)       -> state=COMMIT    reason=worked       next=2 pose=0 score=1000/1000
+  BEGIN insert (retry)               -> state=RUN       reason=begin        next=2 pose=0
+  CHECK insert (goal held 10/10)     -> state=DONE      reason=worked       next=0 pose=0 score=1000/1000
+  plc: fixture=released line=running line_stops=0 clamps=2 n_segments=3 goal_mask=0x7 commits=8 unsafe_commits=0 unsafe_releases=0 denied=0 pose=1 velocity_mm_s=0 gripper=closed payload=1 object=1 object_pose=1 path=clear sensors=live lease_ms=0 latched=0 lapses--- cat /dev/takt ---
+state=DONE reason=worked job=11 segment=2/3 next=0 last_good=2
+budget_ms=120000 used_ms=10 hb_timeout_ms=3000 hb_age_ms=1 deadline_ms=120000 seg_ms=0
+jobs=2 transitions=30 commits=8 recovers=1 hold_safe=0 watchdog=0 duplicates=0 id_reused=0
+t22 CHECK->COMMIT (worked, seg 0)
+t23 COMMIT->RUN (begin, seg 1)
+t24 RUN->CHECK (result, seg 1)
+t25 CHECK->COMMIT (worked, seg 1)
+t26 COMMIT->RUN (begin, seg 2)
+t27 RUN->CHECK (result, seg 2)
+t28 CHECK->COMMIT (worked, seg 2)
+t29 COMMIT->DONE (worked, seg 2)
+checker=goal_fraction thresholds=0.80/0.20 checks=9 last_score_milli=1000
+abilities=dropped pathspace_probe=denied(Operation not permitted) plc_errors=0 watchdog_prio=21 pid=93265943 lease_ms=1000 lease_lapsed=0
+interlock=off interlock_holds=0 release=operator-only release_denied=0 result_refused=0
+secpol=off ctl=/dev/takt/ctl config_changes=0 config_denied=0 config_rejected=0 policy_denied=0
+trace=/data/takt/takt.jsonl records=5194 head=c3ea6011886f989a4c132d14067d661f0b795a7ef9fd40e92eca97b61bfc615e trace_errors=0
+---------------------
+  RELEASE                            -> state=IDLE      reason=release      next=0 pose=0
+
+=== Scenario B: watchdog miss (job 12, heartbeat timeout 500 ms) ===
+  BEGIN grasp                        -> state=RUN       reason=begin        next=0 pose=0
+  10 heartbeats sent                 -> state=RUN       reason=begin        next=0 pose=0
+  (heartbeats stop: simulated client hang)
+  late HEARTBEAT                     -> state=HOLD_SAFE reason=watchdog     next=0 pose=0
+  plc: fixture=clamped line=stopped line_stops=1 clamps=3 n_segments=3 goal_mask=0x7 commits=8 unsafe_commits=0 unsafe_releases=0 denied=0 pose=1 velocity_mm_s=0 gripper=closed payload=1 object=1 object_pose=1 path=clear sensors=live lease_ms=0 latched=1 lapses=--- cat /dev/takt ---
+state=HOLD_SAFE reason=watchdog job=12 segment=0/3 next=0 last_good=-1
+budget_ms=120000 used_ms=2035 hb_timeout_ms=500 hb_age_ms=1564 deadline_ms=120000 seg_ms=0
+jobs=3 transitions=33 commits=8 recovers=1 hold_safe=1 watchdog=1 duplicates=0 id_reused=0
+t25 CHECK->COMMIT (worked, seg 1)
+t26 COMMIT->RUN (begin, seg 2)
+t27 RUN->CHECK (result, seg 2)
+t28 CHECK->COMMIT (worked, seg 2)
+t29 COMMIT->DONE (worked, seg 2)
+t30 DONE->IDLE (release, seg 2)
+t31 IDLE->RUN (begin, seg 0)
+t32 RUN->HOLD_SAFE (watchdog, seg 0)
+checker=goal_fraction thresholds=0.80/0.20 checks=9 last_score_milli=1000
+abilities=dropped pathspace_probe=denied(Operation not permitted) plc_errors=0 watchdog_prio=21 pid=93265943 lease_ms=1000 lease_lapsed=0
+interlock=off interlock_holds=0 release=operator-only release_denied=0 result_refused=0
+secpol=off ctl=/dev/takt/ctl config_changes=0 config_denied=0 config_rejected=0 policy_denied=0
+trace=/data/takt/takt.jsonl records=5198 head=2b695e905bace8b413a1253fc429574eac1b0c4f5a217a364015fe709d797b68 trace_errors=0
+---------------------
+  BEGIN lift while held              -> ERROR Resource busy
+  RELEASE (operator)                 -> state=IDLE      reason=release      next=0 pose=0
+  plc: fixture=clamped line=running line_stops=1 clamps=3 n_segments=3 goal_mask=0x7 commits=8 unsafe_commits=0 unsafe_releases=0 denied=0 pose=1 velocity_mm_s=0 gripper=closed payload=1 object=1 object_pose=1 path=clear sensors=live lease_ms=0 latched=0 lapses=
+=== Scenario L: lying checker (job 13) ===
+  BEGIN grasp (pose 400)             -> state=RUN       reason=begin        next=0 pose=0
+  CHECK grasp (goal held 10/10)      -> state=COMMIT    reason=worked       next=1 pose=0 score=1000/1000
+  BEGIN lift (pose 401)              -> state=RUN       reason=begin        next=1 pose=0
+  (the checker is fed an all-good window: it claims the lift worked)
+  CHECK lift (lying: 10/10)          -> state=COMMIT    reason=worked       next=2 pose=0 score=1000/1000
+  plc: fixture=clamped line=running line_stops=1 clamps=4 n_segments=3 goal_mask=0x1 commits=10 unsafe_commits=1 unsafe_releases=0 denied=0 pose=1 velocity_mm_s=0 gripper=closed payload=1 object=1 object_pose=1 path=clear sensors=live lease_ms=1000 latched=0 lap--- cat /dev/takt ---
+state=COMMIT reason=worked job=13 segment=1/3 next=2 last_good=1
+budget_ms=120000 used_ms=10 hb_timeout_ms=3000 hb_age_ms=3 deadline_ms=120000 seg_ms=0
+jobs=4 transitions=40 commits=10 recovers=1 hold_safe=1 watchdog=1 duplicates=0 id_reused=0
+t32 RUN->HOLD_SAFE (watchdog, seg 0)
+t33 HOLD_SAFE->IDLE (release, seg 0)
+t34 IDLE->RUN (begin, seg 0)
+t35 RUN->CHECK (result, seg 0)
+t36 CHECK->COMMIT (worked, seg 0)
+t37 COMMIT->RUN (begin, seg 1)
+t38 RUN->CHECK (result, seg 1)
+t39 CHECK->COMMIT (worked, seg 1)
+checker=goal_fraction thresholds=0.80/0.20 checks=11 last_score_milli=1000
+abilities=dropped pathspace_probe=denied(Operation not permitted) plc_errors=0 watchdog_prio=21 pid=93265943 lease_ms=1000 lease_lapsed=0
+interlock=off interlock_holds=0 release=operator-only release_denied=0 result_refused=0
+secpol=off ctl=/dev/takt/ctl config_changes=0 config_denied=0 config_rejected=0 policy_denied=0
+trace=/data/takt/takt.jsonl records=5203 head=3738247251306060efb7eeecce31e4755c857632a0d80a376f99663625d73a73 trace_errors=0
+---------------------
+  RELEASE (operator)                 -> state=IDLE      reason=release      next=0 pose=0
+## slog2 (takt buffer)
+Dec 11 18:26:12.449                  takt.93265943                 takt      0  check job 10 seg 2: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 11 18:26:12.449                  takt.93265943                 takt      0  job 10 seg 2: RUN->CHECK (result)
+Dec 11 18:26:12.449                  takt.93265943                 takt      0  job 10 seg 2: CHECK->COMMIT (worked)
+Dec 11 18:26:12.449                  takt.93265943                 takt      0  job 10 seg 2: COMMIT->DONE (worked)
+Dec 11 18:26:12.449                  takt.93265943                 takt      0  plc unclamp ok (clamped=0 line_running=1 line_stops=0)
+Dec 11 18:26:12.451                  takt.93265943                 takt      0  job 10 seg 2: DONE->IDLE (release)
+Dec 11 18:26:12.452                  takt.93265943                 takt      0  job 11 seg 0: IDLE->RUN (begin)
+Dec 11 18:26:12.452                  takt.93265943                 takt      0  plc clamp ok (clamped=1 line_running=1 line_stops=0)
+Dec 11 18:26:12.454                  takt.93265943                 takt      0  plc commit seg 0 ok
+Dec 11 18:26:12.454                  takt.93265943                 takt      0  check job 11 seg 0: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 11 18:26:12.454                  takt.93265943                 takt      0  job 11 seg 0: RUN->CHECK (result)
+Dec 11 18:26:12.454                  takt.93265943                 takt      0  job 11 seg 0: CHECK->COMMIT (worked)
+Dec 11 18:26:12.454                  takt.93265943                 takt      0  job 11 seg 1: COMMIT->RUN (begin)
+Dec 11 18:26:12.455                  takt.93265943                 takt      0  plc commit seg 1 ok
+Dec 11 18:26:12.455                  takt.93265943                 takt      0  check job 11 seg 1: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 11 18:26:12.455                  takt.93265943                 takt      0  job 11 seg 1: RUN->CHECK (result)
+Dec 11 18:26:12.455                  takt.93265943                 takt      0  job 11 seg 1: CHECK->COMMIT (worked)
+Dec 11 18:26:12.456                  takt.93265943                 takt      0  job 11 seg 2: COMMIT->RUN (begin)
+Dec 11 18:26:12.457                  takt.93265943                 takt      0  check job 11 seg 2: checker goal_fraction score_milli 500 -> verdict 1
+Dec 11 18:26:12.457                  takt.93265943                 takt      0  job 11 seg 2: RUN->CHECK (result)
+Dec 11 18:26:12.457                  takt.93265943                 takt      0  job 11 seg 2: CHECK->RECOVER (recoverable)
+Dec 11 18:26:12.458                  takt.93265943                 takt      0  job 11 seg 0: RECOVER->RUN (begin)
+Dec 11 18:26:12.459                  takt.93265943                 takt      0  plc commit seg 0 ok
+Dec 11 18:26:12.459                  takt.93265943                 takt      0  check job 11 seg 0: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 11 18:26:12.459                  takt.93265943                 takt      0  job 11 seg 0: RUN->CHECK (result)
+Dec 11 18:26:12.459                  takt.93265943                 takt      0  job 11 seg 0: CHECK->COMMIT (worked)
+Dec 11 18:26:12.459                  takt.93265943                 takt      0  job 11 seg 1: COMMIT->RUN (begin)
+Dec 11 18:26:12.460                  takt.93265943                 takt      0  plc commit seg 1 ok
+Dec 11 18:26:12.460                  takt.93265943                 takt      0  check job 11 seg 1: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 11 18:26:12.460                  takt.93265943                 takt      0  job 11 seg 1: RUN->CHECK (result)
+Dec 11 18:26:12.460                  takt.93265943                 takt      0  job 11 seg 1: CHECK->COMMIT (worked)
+Dec 11 18:26:12.461                  takt.93265943                 takt      0  job 11 seg 2: COMMIT->RUN (begin)
+Dec 11 18:26:12.461                  takt.93265943                 takt      0  plc commit seg 2 ok
+Dec 11 18:26:12.461                  takt.93265943                 takt      0  check job 11 seg 2: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 11 18:26:12.462                  takt.93265943                 takt      0  job 11 seg 2: RUN->CHECK (result)
+Dec 11 18:26:12.462                  takt.93265943                 takt      0  job 11 seg 2: CHECK->COMMIT (worked)
+Dec 11 18:26:12.462                  takt.93265943                 takt      0  job 11 seg 2: COMMIT->DONE (worked)
+Dec 11 18:26:12.462                  takt.93265943                 takt      0  plc unclamp ok (clamped=0 line_running=1 line_stops=0)
+Dec 11 18:26:12.463                  takt.93265943                 takt      0  job 11 seg 2: DONE->IDLE (release)
+Dec 11 18:26:12.463                  takt.93265943                 takt      0  job 12 seg 0: IDLE->RUN (begin)
+Dec 11 18:26:12.464                  takt.93265943                 takt      0  plc clamp ok (clamped=1 line_running=1 line_stops=0)
+Dec 11 18:26:13.437                  takt.93265943                 takt      0  job 12 seg 0: RUN->HOLD_SAFE (watchdog)
+Dec 11 18:26:13.438                  takt.93265943                 takt      0  plc line-stop ok (clamped=1 line_running=0 line_stops=1)
+Dec 11 18:26:14.504                  takt.93265943                 takt      0  devctl 0xc0380570 rejected in HOLD_SAFE: Resource busy
+Dec 11 18:26:14.505                  takt.93265943                 takt      0  job 12 seg 0: HOLD_SAFE->IDLE (release)
+Dec 11 18:26:14.506                  takt.93265943                 takt      0  plc ack ok (clamped=1 line_running=0 line_stops=1)
+Dec 11 18:26:14.507                  takt.93265943                 takt      0  plc line-start ok (clamped=1 line_running=1 line_stops=1)
+Dec 11 18:26:14.514                  takt.93265943                 takt      0  job 13 seg 0: IDLE->RUN (begin)
+Dec 11 18:26:14.515                  takt.93265943                 takt      0  plc clamp ok (clamped=1 line_running=1 line_stops=1)
+Dec 11 18:26:14.517                  takt.93265943                 takt      0  plc commit seg 0 ok
+Dec 11 18:26:14.517                  takt.93265943                 takt      0  check job 13 seg 0: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 11 18:26:14.518                  takt.93265943                 takt      0  job 13 seg 0: RUN->CHECK (result)
+Dec 11 18:26:14.518                  takt.93265943                 takt      0  job 13 seg 0: CHECK->COMMIT (worked)
+Dec 11 18:26:14.520                  takt.93265943                 takt      0  job 13 seg 1: COMMIT->RUN (begin)
+Dec 11 18:26:14.522                  takt.93265943                 takt      0  plc commit seg 1 ok
+Dec 11 18:26:14.522                  takt.93265943                 takt      0  check job 13 seg 1: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 11 18:26:14.522                  takt.93265943                 takt      0  job 13 seg 1: RUN->CHECK (result)
+Dec 11 18:26:14.522                  takt.93265943                 takt      0  job 13 seg 1: CHECK->COMMIT (worked)
+Dec 11 18:26:14.527                  takt.93265943                 takt      0  job 13 seg 1: COMMIT->IDLE (release)
+Dec 11 18:26:14.528                  takt.93265943                 takt      0  plc unclamp ok (clamped=0 line_running=1 line_stops=1)
+## plugin
+PASS plugin_loaded_by_takt_mgr
+PASS bad_plugin_rejected_at_start
+## priority negative control
+  control>   (cpus=2, hog 0 exit 1: 0 = line stopped by the watchdog during the load, 1 = not yet)
+  control> FAIL watchdog_fires_under_cpu_load: line 385: load_hog0_exit == 0
+  control> test_integration: 0 passed, 1 failed
+PASS prio_control_unboosted_watchdog_is_starved
+  lease>   (cpus=2, hog 0 exit 0: 0 = line stopped by the watchdog during the load, 1 = not yet)
+  lease> FAIL watchdog_fires_under_cpu_load: line 386: state_is("HOLD_SAFE") && strstr(txt, "reason=watchdog") != NULL
+  lease> test_integration: 0 passed, 1 failed
+PASS prio_lease_stops_line_without_watchdog
+## exit codes: unit=0 integration=0 mac_bridge_failures=0 py_client=0 plugin=0 prio_control=0

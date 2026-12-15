@@ -1,0 +1,1888 @@
+{
+ "batch": "b04_ur5fail",
+ "datasets": {
+  "ur5fail": {
+   "n_configs": 15,
+   "data_sha": "fa528bb896a52284ddd29ad276a84a33f8809e6713f74b1830f9b394af0a2ab6",
+   "split_sha": "6f1f6bcccea70b1d0958ee6be0cf3cd6320fb8a3d17fe0cb4186409bde1a9708",
+   "looks_used": 3,
+   "looks_allowed": 3,
+   "incumbent": {
+    "config": {
+     "features": [
+      "before",
+      "subtask"
+     ],
+     "model": "logreg",
+     "cut": "global"
+    },
+    "config_sha": "d154942fe5ca09e5",
+    "is_batch_baseline": true,
+    "val": {
+     "1%": {
+      "caught": 0,
+      "n_fail": 10,
+      "flagged": 0,
+      "n_good": 12,
+      "catch_ci": [
+       0.0,
+       0.2775
+      ],
+      "fa_ci": [
+       0.0,
+       0.2425
+      ],
+      "by_type": {
+       "no_close": [
+        0,
+        3
+       ],
+       "translation_object": [
+        0,
+        4
+       ],
+       "wrong object state or placement": [
+        0,
+        3
+       ]
+      }
+     },
+     "5%": {
+      "caught": 0,
+      "n_fail": 10,
+      "flagged": 0,
+      "n_good": 12,
+      "catch_ci": [
+       0.0,
+       0.2775
+      ],
+      "fa_ci": [
+       0.0,
+       0.2425
+      ],
+      "by_type": {
+       "no_close": [
+        0,
+        3
+       ],
+       "translation_object": [
+        0,
+        4
+       ],
+       "wrong object state or placement": [
+        0,
+        3
+       ]
+      }
+     }
+    },
+    "escapes": {
+     "1%": {
+      "cycles": 22,
+      "escapes_lo": 10,
+      "escapes_hi": 10,
+      "per_1000_lo": 454.5,
+      "per_1000_hi": 454.5,
+      "no_checker_per_1000": 454.5,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     },
+     "5%": {
+      "cycles": 22,
+      "escapes_lo": 10,
+      "escapes_hi": 10,
+      "per_1000_lo": 454.5,
+      "per_1000_hi": 454.5,
+      "no_checker_per_1000": 454.5,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     }
+    },
+    "shuffled": {
+     "auc": 0.456,
+     "caught": 8,
+     "n_fail": 44,
+     "catch_ci": [
+      0.0951,
+      0.3196
+     ]
+    },
+    "search": {
+     "1%": {
+      "caught": 1,
+      "n_fail": 44,
+      "flagged": 3,
+      "n_good": 40,
+      "catch_ci": [
+       0.004,
+       0.1181
+      ],
+      "fa_ci": [
+       0.0258,
+       0.1986
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1,
+      "n_fail": 44,
+      "flagged": 3,
+      "n_good": 40,
+      "catch_ci": [
+       0.004,
+       0.1181
+      ],
+      "fa_ci": [
+       0.0258,
+       0.1986
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     }
+    },
+    "gates": {
+     "gates": {
+      "1_false_alarms_under_1pct": {
+       "pass_": true,
+       "detail": "0/12 flagged, Wilson [0.0, 0.2425]"
+      },
+      "2_no_type_with_50plus_failures_drops": {
+       "pass_": true,
+       "detail": "none (types with >= 50 failures, validation and search)"
+      },
+      "3_small_types_not_decided": {
+       "pass_": true,
+       "detail": "reported only: ['no progress', 'no_close', 'slip', 'translation_object', 'translation_target', 'wrong object manipulated', 'wrong object state or placement', 'wrong_object']"
+      },
+      "4_wilson_cis_present": {
+       "pass_": true,
+       "detail": "catch [0.0, 0.2775], fa [0.0, 0.2425]"
+      },
+      "5_shuffled_label_leak_test": {
+       "pass_": false,
+       "detail": "shuffled AUC 0.456, catch 8/44 Wilson [0.0951, 0.3196]"
+      },
+      "6_split_hygiene": {
+       "pass_": true,
+       "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+      },
+      "7_operator_retry_leak_control": {
+       "pass_": true,
+       "detail": "n/a (no operator retries in this dataset)"
+      },
+      "8_beats_incumbent": {
+       "pass_": true,
+       "detail": "0 vs incumbent none"
+      }
+     },
+     "all_pass": false,
+     "too_good": []
+    }
+   },
+   "top_search": [
+    {
+     "config": {
+      "features": [
+       "after",
+       "subtask"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "31322d6f1924c5d2",
+     "tags": {
+      "after_step_image": true
+     },
+     "auc": 0.5631,
+     "1%": {
+      "caught": 6,
+      "n_fail": 44,
+      "flagged": 3,
+      "n_good": 40,
+      "catch_ci": [
+       0.064,
+       0.2671
+      ],
+      "fa_ci": [
+       0.0258,
+       0.1986
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        4,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        1,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     },
+     "5%": {
+      "caught": 6,
+      "n_fail": 44,
+      "flagged": 3,
+      "n_good": 40,
+      "catch_ci": [
+       0.064,
+       0.2671
+      ],
+      "fa_ci": [
+       0.0258,
+       0.1986
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        4,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        1,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "before",
+       "after",
+       "change",
+       "subtask"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "aae1d91329936756",
+     "tags": {
+      "after_step_image": true
+     },
+     "auc": 0.5477,
+     "1%": {
+      "caught": 6,
+      "n_fail": 44,
+      "flagged": 4,
+      "n_good": 40,
+      "catch_ci": [
+       0.064,
+       0.2671
+      ],
+      "fa_ci": [
+       0.0396,
+       0.2305
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        3,
+        10
+       ],
+       "slip": [
+        1,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        1,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     },
+     "5%": {
+      "caught": 6,
+      "n_fail": 44,
+      "flagged": 4,
+      "n_good": 40,
+      "catch_ci": [
+       0.064,
+       0.2671
+      ],
+      "fa_ci": [
+       0.0396,
+       0.2305
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        3,
+        10
+       ],
+       "slip": [
+        1,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        1,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "after",
+       "change"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "6b166bfcd9d0c74b",
+     "tags": {
+      "after_step_image": true
+     },
+     "auc": 0.5741,
+     "1%": {
+      "caught": 4,
+      "n_fail": 44,
+      "flagged": 1,
+      "n_good": 40,
+      "catch_ci": [
+       0.0359,
+       0.2116
+      ],
+      "fa_ci": [
+       0.0044,
+       0.1288
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        1,
+        10
+       ],
+       "slip": [
+        1,
+        1
+       ],
+       "translation_object": [
+        0,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        2,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     },
+     "5%": {
+      "caught": 4,
+      "n_fail": 44,
+      "flagged": 1,
+      "n_good": 40,
+      "catch_ci": [
+       0.0359,
+       0.2116
+      ],
+      "fa_ci": [
+       0.0044,
+       0.1288
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        1,
+        10
+       ],
+       "slip": [
+        1,
+        1
+       ],
+       "translation_object": [
+        0,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        2,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "change",
+       "subtask"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "ae164e757af03922",
+     "tags": {
+      "after_step_image": true
+     },
+     "auc": 0.4688,
+     "1%": {
+      "caught": 2,
+      "n_fail": 44,
+      "flagged": 1,
+      "n_good": 40,
+      "catch_ci": [
+       0.0126,
+       0.1514
+      ],
+      "fa_ci": [
+       0.0044,
+       0.1288
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        0,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        2,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     },
+     "5%": {
+      "caught": 2,
+      "n_fail": 44,
+      "flagged": 1,
+      "n_good": 40,
+      "catch_ci": [
+       0.0126,
+       0.1514
+      ],
+      "fa_ci": [
+       0.0044,
+       0.1288
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        0,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        2,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "before",
+       "after",
+       "change",
+       "subtask"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "0a84b1ed4c08a3dc",
+     "tags": {
+      "after_step_image": true
+     },
+     "auc": 0.4517,
+     "1%": {
+      "caught": 2,
+      "n_fail": 44,
+      "flagged": 2,
+      "n_good": 40,
+      "catch_ci": [
+       0.0126,
+       0.1514
+      ],
+      "fa_ci": [
+       0.0138,
+       0.165
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        2,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     },
+     "5%": {
+      "caught": 2,
+      "n_fail": 44,
+      "flagged": 2,
+      "n_good": 40,
+      "catch_ci": [
+       0.0126,
+       0.1514
+      ],
+      "fa_ci": [
+       0.0138,
+       0.165
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        2,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "before",
+       "subtask"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "d154942fe5ca09e5",
+     "tags": {},
+     "auc": 0.4244,
+     "1%": {
+      "caught": 1,
+      "n_fail": 44,
+      "flagged": 3,
+      "n_good": 40,
+      "catch_ci": [
+       0.004,
+       0.1181
+      ],
+      "fa_ci": [
+       0.0258,
+       0.1986
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1,
+      "n_fail": 44,
+      "flagged": 3,
+      "n_good": 40,
+      "catch_ci": [
+       0.004,
+       0.1181
+      ],
+      "fa_ci": [
+       0.0258,
+       0.1986
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "before",
+       "subtask"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "856ab7e337afdc5b",
+     "tags": {},
+     "auc": 0.452,
+     "1%": {
+      "caught": 1,
+      "n_fail": 44,
+      "flagged": 1,
+      "n_good": 40,
+      "catch_ci": [
+       0.004,
+       0.1181
+      ],
+      "fa_ci": [
+       0.0044,
+       0.1288
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1,
+      "n_fail": 44,
+      "flagged": 1,
+      "n_good": 40,
+      "catch_ci": [
+       0.004,
+       0.1181
+      ],
+      "fa_ci": [
+       0.0044,
+       0.1288
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "after",
+       "subtask"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "6823bafd5c96388b",
+     "tags": {
+      "after_step_image": true
+     },
+     "auc": 0.5134,
+     "1%": {
+      "caught": 1,
+      "n_fail": 44,
+      "flagged": 1,
+      "n_good": 40,
+      "catch_ci": [
+       0.004,
+       0.1181
+      ],
+      "fa_ci": [
+       0.0044,
+       0.1288
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1,
+      "n_fail": 44,
+      "flagged": 1,
+      "n_good": 40,
+      "catch_ci": [
+       0.004,
+       0.1181
+      ],
+      "fa_ci": [
+       0.0044,
+       0.1288
+      ],
+      "by_type": {
+       "no progress": [
+        0,
+        1
+       ],
+       "no_close": [
+        0,
+        10
+       ],
+       "slip": [
+        0,
+        1
+       ],
+       "translation_object": [
+        1,
+        10
+       ],
+       "translation_target": [
+        0,
+        1
+       ],
+       "wrong object manipulated": [
+        0,
+        5
+       ],
+       "wrong object state or placement": [
+        0,
+        9
+       ],
+       "wrong_object": [
+        0,
+        7
+       ]
+      }
+     }
+    }
+   ],
+   "validated": [
+    {
+     "config": {
+      "features": [
+       "after",
+       "subtask"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "31322d6f1924c5d2",
+     "tags": {
+      "after_step_image": true
+     },
+     "search": {
+      "1%": {
+       "caught": 6,
+       "n_fail": 44,
+       "flagged": 3,
+       "n_good": 40,
+       "catch_ci": [
+        0.064,
+        0.2671
+       ],
+       "fa_ci": [
+        0.0258,
+        0.1986
+       ],
+       "by_type": {
+        "no progress": [
+         0,
+         1
+        ],
+        "no_close": [
+         4,
+         10
+        ],
+        "slip": [
+         0,
+         1
+        ],
+        "translation_object": [
+         1,
+         10
+        ],
+        "translation_target": [
+         0,
+         1
+        ],
+        "wrong object manipulated": [
+         1,
+         5
+        ],
+        "wrong object state or placement": [
+         0,
+         9
+        ],
+        "wrong_object": [
+         0,
+         7
+        ]
+       }
+      },
+      "5%": {
+       "caught": 6,
+       "n_fail": 44,
+       "flagged": 3,
+       "n_good": 40,
+       "catch_ci": [
+        0.064,
+        0.2671
+       ],
+       "fa_ci": [
+        0.0258,
+        0.1986
+       ],
+       "by_type": {
+        "no progress": [
+         0,
+         1
+        ],
+        "no_close": [
+         4,
+         10
+        ],
+        "slip": [
+         0,
+         1
+        ],
+        "translation_object": [
+         1,
+         10
+        ],
+        "translation_target": [
+         0,
+         1
+        ],
+        "wrong object manipulated": [
+         1,
+         5
+        ],
+        "wrong object state or placement": [
+         0,
+         9
+        ],
+        "wrong_object": [
+         0,
+         7
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 0,
+       "n_fail": 10,
+       "flagged": 0,
+       "n_good": 12,
+       "catch_ci": [
+        0.0,
+        0.2775
+       ],
+       "fa_ci": [
+        0.0,
+        0.2425
+       ],
+       "by_type": {
+        "no_close": [
+         0,
+         3
+        ],
+        "translation_object": [
+         0,
+         4
+        ],
+        "wrong object state or placement": [
+         0,
+         3
+        ]
+       }
+      },
+      "5%": {
+       "caught": 0,
+       "n_fail": 10,
+       "flagged": 0,
+       "n_good": 12,
+       "catch_ci": [
+        0.0,
+        0.2775
+       ],
+       "fa_ci": [
+        0.0,
+        0.2425
+       ],
+       "by_type": {
+        "no_close": [
+         0,
+         3
+        ],
+        "translation_object": [
+         0,
+         4
+        ],
+        "wrong object state or placement": [
+         0,
+         3
+        ]
+       }
+      }
+     },
+     "auc_val": 0.6417,
+     "escapes": {
+      "1%": {
+       "cycles": 22,
+       "escapes_lo": 10,
+       "escapes_hi": 10,
+       "per_1000_lo": 454.5,
+       "per_1000_hi": 454.5,
+       "no_checker_per_1000": 454.5,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 22,
+       "escapes_lo": 10,
+       "escapes_hi": 10,
+       "per_1000_lo": 454.5,
+       "per_1000_hi": 454.5,
+       "no_checker_per_1000": 454.5,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.546,
+      "caught": 4,
+      "n_fail": 44,
+      "catch_ci": [
+       0.0359,
+       0.2116
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "0/12 flagged, Wilson [0.0, 0.2425]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": true,
+        "detail": "none (types with >= 50 failures, validation and search)"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "reported only: ['no progress', 'no_close', 'slip', 'translation_object', 'translation_target', 'wrong object manipulated', 'wrong object state or placement', 'wrong_object']"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.0, 0.2775], fa [0.0, 0.2425]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": false,
+        "detail": "shuffled AUC 0.546, catch 4/44 Wilson [0.0359, 0.2116]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "0 vs incumbent 0"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "before",
+       "after",
+       "change",
+       "subtask"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "aae1d91329936756",
+     "tags": {
+      "after_step_image": true
+     },
+     "search": {
+      "1%": {
+       "caught": 6,
+       "n_fail": 44,
+       "flagged": 4,
+       "n_good": 40,
+       "catch_ci": [
+        0.064,
+        0.2671
+       ],
+       "fa_ci": [
+        0.0396,
+        0.2305
+       ],
+       "by_type": {
+        "no progress": [
+         0,
+         1
+        ],
+        "no_close": [
+         3,
+         10
+        ],
+        "slip": [
+         1,
+         1
+        ],
+        "translation_object": [
+         1,
+         10
+        ],
+        "translation_target": [
+         0,
+         1
+        ],
+        "wrong object manipulated": [
+         1,
+         5
+        ],
+        "wrong object state or placement": [
+         0,
+         9
+        ],
+        "wrong_object": [
+         0,
+         7
+        ]
+       }
+      },
+      "5%": {
+       "caught": 6,
+       "n_fail": 44,
+       "flagged": 4,
+       "n_good": 40,
+       "catch_ci": [
+        0.064,
+        0.2671
+       ],
+       "fa_ci": [
+        0.0396,
+        0.2305
+       ],
+       "by_type": {
+        "no progress": [
+         0,
+         1
+        ],
+        "no_close": [
+         3,
+         10
+        ],
+        "slip": [
+         1,
+         1
+        ],
+        "translation_object": [
+         1,
+         10
+        ],
+        "translation_target": [
+         0,
+         1
+        ],
+        "wrong object manipulated": [
+         1,
+         5
+        ],
+        "wrong object state or placement": [
+         0,
+         9
+        ],
+        "wrong_object": [
+         0,
+         7
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 0,
+       "n_fail": 10,
+       "flagged": 0,
+       "n_good": 12,
+       "catch_ci": [
+        0.0,
+        0.2775
+       ],
+       "fa_ci": [
+        0.0,
+        0.2425
+       ],
+       "by_type": {
+        "no_close": [
+         0,
+         3
+        ],
+        "translation_object": [
+         0,
+         4
+        ],
+        "wrong object state or placement": [
+         0,
+         3
+        ]
+       }
+      },
+      "5%": {
+       "caught": 0,
+       "n_fail": 10,
+       "flagged": 0,
+       "n_good": 12,
+       "catch_ci": [
+        0.0,
+        0.2775
+       ],
+       "fa_ci": [
+        0.0,
+        0.2425
+       ],
+       "by_type": {
+        "no_close": [
+         0,
+         3
+        ],
+        "translation_object": [
+         0,
+         4
+        ],
+        "wrong object state or placement": [
+         0,
+         3
+        ]
+       }
+      }
+     },
+     "auc_val": 0.6208,
+     "escapes": {
+      "1%": {
+       "cycles": 22,
+       "escapes_lo": 10,
+       "escapes_hi": 10,
+       "per_1000_lo": 454.5,
+       "per_1000_hi": 454.5,
+       "no_checker_per_1000": 454.5,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 22,
+       "escapes_lo": 10,
+       "escapes_hi": 10,
+       "per_1000_lo": 454.5,
+       "per_1000_hi": 454.5,
+       "no_checker_per_1000": 454.5,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.5256,
+      "caught": 3,
+      "n_fail": 44,
+      "catch_ci": [
+       0.0235,
+       0.1823
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "0/12 flagged, Wilson [0.0, 0.2425]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": true,
+        "detail": "none (types with >= 50 failures, validation and search)"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "reported only: ['no progress', 'no_close', 'slip', 'translation_object', 'translation_target', 'wrong object manipulated', 'wrong object state or placement', 'wrong_object']"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.0, 0.2775], fa [0.0, 0.2425]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": false,
+        "detail": "shuffled AUC 0.5256, catch 3/44 Wilson [0.0235, 0.1823]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "0 vs incumbent 0"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "after",
+       "change"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "6b166bfcd9d0c74b",
+     "tags": {
+      "after_step_image": true
+     },
+     "search": {
+      "1%": {
+       "caught": 4,
+       "n_fail": 44,
+       "flagged": 1,
+       "n_good": 40,
+       "catch_ci": [
+        0.0359,
+        0.2116
+       ],
+       "fa_ci": [
+        0.0044,
+        0.1288
+       ],
+       "by_type": {
+        "no progress": [
+         0,
+         1
+        ],
+        "no_close": [
+         1,
+         10
+        ],
+        "slip": [
+         1,
+         1
+        ],
+        "translation_object": [
+         0,
+         10
+        ],
+        "translation_target": [
+         0,
+         1
+        ],
+        "wrong object manipulated": [
+         2,
+         5
+        ],
+        "wrong object state or placement": [
+         0,
+         9
+        ],
+        "wrong_object": [
+         0,
+         7
+        ]
+       }
+      },
+      "5%": {
+       "caught": 4,
+       "n_fail": 44,
+       "flagged": 1,
+       "n_good": 40,
+       "catch_ci": [
+        0.0359,
+        0.2116
+       ],
+       "fa_ci": [
+        0.0044,
+        0.1288
+       ],
+       "by_type": {
+        "no progress": [
+         0,
+         1
+        ],
+        "no_close": [
+         1,
+         10
+        ],
+        "slip": [
+         1,
+         1
+        ],
+        "translation_object": [
+         0,
+         10
+        ],
+        "translation_target": [
+         0,
+         1
+        ],
+        "wrong object manipulated": [
+         2,
+         5
+        ],
+        "wrong object state or placement": [
+         0,
+         9
+        ],
+        "wrong_object": [
+         0,
+         7
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 0,
+       "n_fail": 10,
+       "flagged": 0,
+       "n_good": 12,
+       "catch_ci": [
+        0.0,
+        0.2775
+       ],
+       "fa_ci": [
+        0.0,
+        0.2425
+       ],
+       "by_type": {
+        "no_close": [
+         0,
+         3
+        ],
+        "translation_object": [
+         0,
+         4
+        ],
+        "wrong object state or placement": [
+         0,
+         3
+        ]
+       }
+      },
+      "5%": {
+       "caught": 0,
+       "n_fail": 10,
+       "flagged": 0,
+       "n_good": 12,
+       "catch_ci": [
+        0.0,
+        0.2775
+       ],
+       "fa_ci": [
+        0.0,
+        0.2425
+       ],
+       "by_type": {
+        "no_close": [
+         0,
+         3
+        ],
+        "translation_object": [
+         0,
+         4
+        ],
+        "wrong object state or placement": [
+         0,
+         3
+        ]
+       }
+      }
+     },
+     "auc_val": 0.6375,
+     "escapes": {
+      "1%": {
+       "cycles": 22,
+       "escapes_lo": 10,
+       "escapes_hi": 10,
+       "per_1000_lo": 454.5,
+       "per_1000_hi": 454.5,
+       "no_checker_per_1000": 454.5,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 22,
+       "escapes_lo": 10,
+       "escapes_hi": 10,
+       "per_1000_lo": 454.5,
+       "per_1000_hi": 454.5,
+       "no_checker_per_1000": 454.5,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4818,
+      "caught": 3,
+      "n_fail": 44,
+      "catch_ci": [
+       0.0235,
+       0.1823
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "0/12 flagged, Wilson [0.0, 0.2425]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": true,
+        "detail": "none (types with >= 50 failures, validation and search)"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "reported only: ['no progress', 'no_close', 'slip', 'translation_object', 'translation_target', 'wrong object manipulated', 'wrong object state or placement', 'wrong_object']"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.0, 0.2775], fa [0.0, 0.2425]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": false,
+        "detail": "shuffled AUC 0.4818, catch 3/44 Wilson [0.0235, 0.1823]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "0 vs incumbent 0"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    }
+   ],
+   "triage_search": {
+    "failures": 44,
+    "caught_best": 6,
+    "misses": 38,
+    "learnable_from_recorded": 7,
+    "needs_missing_signal": 31,
+    "by_missing_signal": {
+     "instruction-aware after-image check (which object / where it should be), not just image change": 31
+    },
+    "ceiling": [
+     13,
+     44
+    ],
+    "ceiling_rate": 0.2955,
+    "union_flagged_good": [
+     12,
+     40
+    ],
+    "note": "learnable = caught out-of-fold at the 1% point by some robot-valid config in this batch (union of configs: an optimistic upper bound; the union's own false alarms are shown)"
+   },
+   "hygiene": {
+    "search_validation_disjoint": true,
+    "sealed_not_in_working_cache": true,
+    "cv_folds_disjoint": true
+   }
+  }
+ },
+ "gates_sha": "4cfb0b417b809dad24d86ec6a1239931aee605027a632e34616bda79c52c7706",
+ "git": [
+  "c41ad896f69b1f187eb7a03359b32bf2d41fd5c7",
+  false
+ ],
+ "code_sha": "23c35143eea6533f",
+ "minutes": 0.2,
+ "t": "Mon Dec  7 20:08:49 2026"
+}

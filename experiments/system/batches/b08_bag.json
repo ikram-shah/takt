@@ -1,0 +1,6 @@
+{"name": "b08_bag", "procs": 2, "validate_top": 3,
+ "note": "Justified by miss_analysis: REASSEMBLE has 31 learnable misses and a 2-config ensemble under 1% FA reaches 197 vs 192 on search; bagging is what lifted the DROID labs in b01r. Small batch, gates v3.",
+ "datasets": ["reassemble", "hsr"],
+ "baseline": {"reassemble": {"features": ["stat", "post"], "model": "gbm", "cut": "global"}, "hsr": {"features": ["ftj"], "model": "logreg", "cut": "global"}},
+ "grid": {"reassemble": {"features": [["stat", "rich", "post"], ["stat", "rich", "post", "chronos"], ["stat", "rich", "post", "chronos", "hand"]], "models": ["bag5", "gbm_deep"], "cuts": ["global", "per_type"]},
+          "hsr": {"features": [["ftj"], ["quarters"], ["ftj", "crop"], ["quarters", "crop"]], "models": ["bag5", "gbm_deep"], "cuts": ["global", "per_type"]}}}

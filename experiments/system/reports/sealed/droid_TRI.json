@@ -1,0 +1,61 @@
+{
+ "dataset": "droid:TRI",
+ "label": "REAL (held out from this system; earlier project rounds saw these recordings)",
+ "config": {
+  "features": [
+   "x"
+  ],
+  "model": "bag5",
+  "cut": "global"
+ },
+ "config_sha": "2d637e13c274a004",
+ "sealed_key": "droid:TRI",
+ "sealed_sha": "5f303b471f3b6b56b36a88d5ae33600c83ebcc32553be9bf01c62027b12c83e4",
+ "trained_rows": 2185,
+ "heldout_rows_excluded": 0,
+ "git": [
+  "4d2a6db36f144662be5e317d853a6a81feeabfd5",
+  true
+ ],
+ "approval": "runs/system/approvals/b06_real_v3__droid_TRI__2d637e13c274a004.json",
+ "1%": {
+  "caught": 60,
+  "n_fail": 331,
+  "flagged": 1,
+  "n_good": 240,
+  "catch_ci": [
+   0.1435,
+   0.2264
+  ],
+  "fa_ci": [
+   0.0007,
+   0.0232
+  ],
+  "by_type": {
+   "none": [
+    60,
+    331
+   ]
+  }
+ },
+ "5%": {
+  "caught": 166,
+  "n_fail": 331,
+  "flagged": 6,
+  "n_good": 240,
+  "catch_ci": [
+   0.4479,
+   0.555
+  ],
+  "fa_ci": [
+   0.0115,
+   0.0535
+  ],
+  "by_type": {
+   "none": [
+    166,
+    331
+   ]
+  }
+ }
+}

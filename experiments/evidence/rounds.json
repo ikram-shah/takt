@@ -1,0 +1,561 @@
+[
+ {
+  "round": "R0",
+  "change": "baseline: logistic regression on F/T window stats + verb",
+  "why": "simplest checker, F/T is the contact signal",
+  "cfg": {
+   "model": "logit",
+   "groups": [
+    "ft"
+   ]
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.14715719063545152,
+   "lo": 0.10702341137123746,
+   "hi": 0.18729096989966554,
+   "fa": 0.03368176538908246,
+   "auroc": 0.7263610667640359
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.08695652173913043,
+   "lo": 0.056856187290969896,
+   "hi": 0.12040133779264214,
+   "fa": 0.034068912117692605,
+   "auroc": 0.6764761101982735
+  },
+  "latency_ms": 0.6933880003998638,
+  "kept": true,
+  "vs": "-",
+  "base": null,
+  "note": null
+ },
+ {
+  "round": "R1",
+  "change": "+ gripper width stats",
+  "why": "failed grasps/drops should show in gripper closure",
+  "cfg": {
+   "model": "logit",
+   "groups": [
+    "ft",
+    "grip"
+   ]
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.41471571906354515,
+   "lo": 0.35785953177257523,
+   "hi": 0.47165551839464837,
+   "fa": 0.05032907471931862,
+   "auroc": 0.7922731210111911
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.09698996655518395,
+   "lo": 0.06354515050167224,
+   "hi": 0.13043478260869565,
+   "fa": 0.03484320557491289,
+   "auroc": 0.6886925964338477
+  },
+  "latency_ms": 0.7762375007587252,
+  "kept": true,
+  "vs": "R0",
+  "base": null,
+  "note": "re-judged after rule fix"
+ },
+ {
+  "round": "R2",
+  "change": "+ joint stats (|joint velocity|, 7 joint efforts)",
+  "why": "stalls and blocked insertions load the joints",
+  "cfg": {
+   "model": "logit",
+   "groups": [
+    "ft",
+    "joint"
+   ]
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.18729096989966554,
+   "lo": 0.14381270903010032,
+   "hi": 0.23411371237458195,
+   "fa": 0.03677893921796361,
+   "auroc": 0.7310417872453927
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.10367892976588629,
+   "lo": 0.07023411371237458,
+   "hi": 0.14046822742474915,
+   "fa": 0.03677893921796361,
+   "auroc": 0.6611520916929188
+  },
+  "latency_ms": 0.7095989994923002,
+  "kept": false,
+  "vs": "R0",
+  "base": null,
+  "note": "superseded: was judged vs R0 under the buggy rule; re-run as R2b on top of R1"
+ },
+ {
+  "round": "R2b",
+  "change": "+ joint stats on top of R1",
+  "why": "stalls and blocked insertions load the joints",
+  "cfg": {
+   "model": "logit",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ]
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.431438127090301,
+   "lo": 0.3744983277591973,
+   "hi": 0.4882943143812709,
+   "fa": 0.04878048780487805,
+   "auroc": 0.7923145547747881
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.11036789297658862,
+   "lo": 0.07692307692307693,
+   "hi": 0.14715719063545152,
+   "fa": 0.03484320557491289,
+   "auroc": 0.6738916791939061
+  },
+  "latency_ms": 0.7084710005074157,
+  "kept": true,
+  "vs": "R1",
+  "base": null,
+  "note": null
+ },
+ {
+  "round": "R3",
+  "change": "+ wrist-camera ResNet18 embedding (PCA16)",
+  "why": "a visual check of the end state (e.g. part not seated)",
+  "cfg": {
+   "model": "logit",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ],
+   "img": true
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.411371237458194,
+   "lo": 0.35785953177257523,
+   "hi": 0.46488294314381273,
+   "fa": 0.04413472706155633,
+   "auroc": 0.7835085852052979
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.09364548494983277,
+   "lo": 0.06020066889632107,
+   "hi": 0.12709030100334448,
+   "fa": 0.037553232675183894,
+   "auroc": 0.6553060466103944
+  },
+  "latency_ms": 0.7216360008897027,
+  "kept": false,
+  "vs": "R2b",
+  "base": null,
+  "note": null
+ },
+ {
+  "round": "R4",
+  "change": "logistic -> gradient-boosted trees (HistGBM)",
+  "why": "nonlinear interactions between verb and force profile",
+  "cfg": {
+   "model": "gbm",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ]
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.6421404682274248,
+   "lo": 0.5886287625418061,
+   "hi": 0.6956521739130435,
+   "fa": 0.07975222609368951,
+   "auroc": 0.9269380319221252
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.15719063545150502,
+   "lo": 0.11705685618729098,
+   "hi": 0.20066889632107024,
+   "fa": 0.06349206349206349,
+   "auroc": 0.6580704555253866
+  },
+  "latency_ms": 4.195293499833497,
+  "kept": false,
+  "vs": "R2b",
+  "base": null,
+  "note": null
+ },
+ {
+  "round": "R5",
+  "change": "threshold calibration: one threshold per verb",
+  "why": "score scales differ by action; one global cut over-flags some verbs",
+  "cfg": {
+   "model": "logit",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ],
+   "per_verb": true
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.38127090301003347,
+   "lo": 0.3277591973244147,
+   "hi": 0.43486622073578546,
+   "fa": 0.05071622144792876,
+   "auroc": 0.7923145547747881
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.05016722408026756,
+   "lo": 0.026755852842809364,
+   "hi": 0.07692307692307693,
+   "fa": 0.036004645760743324,
+   "auroc": 0.6738916791939061
+  },
+  "latency_ms": 0.8247135001511197,
+  "kept": false,
+  "vs": "R2b",
+  "base": null,
+  "note": null
+ },
+ {
+  "round": "R6",
+  "change": "threshold calibration: set the cut at 3% inner false alarms (margin for unseen parts)",
+  "why": "realised FA on unseen parts runs above the inner estimate",
+  "cfg": {
+   "model": "logit",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ],
+   "inner_fa": 0.03
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.3511705685618729,
+   "lo": 0.2976588628762542,
+   "hi": 0.40468227424749165,
+   "fa": 0.027874564459930314,
+   "auroc": 0.7923145547747881
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.06020066889632107,
+   "lo": 0.033444816053511704,
+   "hi": 0.0903010033444816,
+   "fa": 0.024003097173828883,
+   "auroc": 0.6738916791939061
+  },
+  "latency_ms": 0.7262670005729888,
+  "kept": false,
+  "vs": "R2b",
+  "base": null,
+  "note": null
+ },
+ {
+  "round": "R7",
+  "change": "logistic -> HistGBM (retry on calibrated threshold)",
+  "why": "GBM ranked best (AUROC .93) but its cut drifted",
+  "cfg": {
+   "model": "gbm",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ]
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.6421404682274248,
+   "lo": 0.5886287625418061,
+   "hi": 0.6956521739130435,
+   "fa": 0.07975222609368951,
+   "auroc": 0.9269380319221252
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.15719063545150502,
+   "lo": 0.11705685618729098,
+   "hi": 0.20066889632107024,
+   "fa": 0.06349206349206349,
+   "auroc": 0.6580704555253866
+  },
+  "latency_ms": 6.7225024995423155,
+  "kept": false,
+  "vs": "R2b",
+  "base": null,
+  "note": "duplicate of R4 (R5/R6 reverted, so the base was unchanged)"
+ },
+ {
+  "round": "R8",
+  "change": "GBM branch: cut at 3% inner false alarms",
+  "why": "GBM ranks well; give its cut a margin for unseen parts",
+  "cfg": {
+   "model": "gbm",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ],
+   "inner_fa": 0.03
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.5250836120401338,
+   "lo": 0.4682274247491639,
+   "hi": 0.5786789297658858,
+   "fa": 0.05265195509097948,
+   "auroc": 0.9269380319221252
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.09364548494983277,
+   "lo": 0.06354515050167224,
+   "hi": 0.13043478260869565,
+   "fa": 0.03716608594657375,
+   "auroc": 0.6580704555253866
+  },
+  "latency_ms": 4.143613500673382,
+  "kept": true,
+  "vs": "R2b",
+  "base": "R4",
+  "note": null
+ },
+ {
+  "round": "R9",
+  "change": "+ action duration (whole-action check only)",
+  "why": "slow/aborted actions take longer; known at segment end",
+  "cfg": {
+   "model": "gbm",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ],
+   "inner_fa": 0.03,
+   "dur": true
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.5418060200668896,
+   "lo": 0.48494983277591974,
+   "hi": 0.5954013377926417,
+   "fa": 0.0545876887340302,
+   "auroc": 0.9325561913048658
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.09364548494983277,
+   "lo": 0.06354515050167224,
+   "hi": 0.13043478260869565,
+   "fa": 0.03716608594657375,
+   "auroc": 0.6580704555253866
+  },
+  "latency_ms": 4.210912498820107,
+  "kept": true,
+  "vs": "R8",
+  "base": null,
+  "note": null
+ },
+ {
+  "round": "R10",
+  "change": "+ window-end stats (last 25%: mean, std, change)",
+  "why": "the end of an action holds the evidence (seated or not)",
+  "cfg": {
+   "model": "gbm",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ],
+   "inner_fa": 0.03,
+   "dur": true,
+   "tail": true
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.5652173913043478,
+   "lo": 0.5083612040133779,
+   "hi": 0.6188127090300999,
+   "fa": 0.07394502516453735,
+   "auroc": 0.9330637549089299
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.10033444816053512,
+   "lo": 0.06688963210702341,
+   "hi": 0.13712374581939799,
+   "fa": 0.032520325203252036,
+   "auroc": 0.6718368234805138
+  },
+  "latency_ms": 4.2980159996659495,
+  "kept": false,
+  "vs": "R9",
+  "base": null,
+  "note": null
+ },
+ {
+  "round": "R11",
+  "change": "subtract F/T at window start (bias-free F/T)",
+  "why": "sensor offsets drift between sessions; also needed to transfer to another robot",
+  "cfg": {
+   "model": "gbm",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ],
+   "inner_fa": 0.03,
+   "dur": true,
+   "base": true
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.49498327759197325,
+   "lo": 0.43812709030100333,
+   "hi": 0.5484949832775919,
+   "fa": 0.05962059620596206,
+   "auroc": 0.9273122305996113
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.07023411371237458,
+   "lo": 0.043478260869565216,
+   "hi": 0.10033444816053512,
+   "fa": 0.024777390631049168,
+   "auroc": 0.6602276008426591
+  },
+  "latency_ms": 4.635079999388836,
+  "kept": false,
+  "vs": "R9",
+  "base": null,
+  "note": null
+ },
+ {
+  "round": "R12",
+  "change": "GBM -> small 1D-CNN on the raw 64x15 window",
+  "why": "learn the force/gripper shape directly instead of hand stats",
+  "cfg": {
+   "model": "cnn",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ],
+   "inner_fa": 0.03,
+   "dur": true
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.04013377926421405,
+   "lo": 0.020066889632107024,
+   "hi": 0.06354515050167224,
+   "fa": 0.024003097173828883,
+   "auroc": 0.5847339887636812
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.07692307692307693,
+   "lo": 0.05016722408026756,
+   "hi": 0.11036789297658862,
+   "fa": 0.024777390631049168,
+   "auroc": 0.6100448391010428
+  },
+  "latency_ms": 0.2793984995150822,
+  "kept": false,
+  "vs": "R9",
+  "base": "R9",
+  "note": null
+ },
+ {
+  "round": "R13",
+  "change": "GBM -> small GRU on the raw 64x15 window",
+  "why": "a recurrent model can track the action as it unfolds (early catch)",
+  "cfg": {
+   "model": "gru",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ],
+   "inner_fa": 0.03,
+   "dur": true
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.15384615384615385,
+   "lo": 0.11036789297658862,
+   "hi": 0.19732441471571907,
+   "fa": 0.032520325203252036,
+   "auroc": 0.676230097226916
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.12709030100334448,
+   "lo": 0.0903010033444816,
+   "hi": 0.16722408026755853,
+   "fa": 0.047231900890437474,
+   "auroc": 0.6622863409713886
+  },
+  "latency_ms": 4.491646999667864,
+  "kept": false,
+  "vs": "R9",
+  "base": "R9",
+  "note": null
+ },
+ {
+  "round": "R14",
+  "change": "window length: stats from a 64-step window instead of 128",
+  "why": "64 frames x 16 values = 1024 floats, the CHECK window limit",
+  "cfg": {
+   "model": "gbm",
+   "groups": [
+    "ft",
+    "grip",
+    "joint"
+   ],
+   "inner_fa": 0.03,
+   "dur": true,
+   "grid": 64
+  },
+  "full": {
+   "frac": 1.0,
+   "catch": 0.5250836120401338,
+   "lo": 0.47157190635451507,
+   "hi": 0.5785953177257525,
+   "fa": 0.057297715834301204,
+   "auroc": 0.9239392632817871
+  },
+  "early": {
+   "frac": 0.5,
+   "catch": 0.10367892976588629,
+   "lo": 0.07023411371237458,
+   "hi": 0.14046822742474915,
+   "fa": 0.03948896631823461,
+   "auroc": 0.6712917105281898
+  },
+  "latency_ms": 4.3836859995280975,
+  "kept": false,
+  "vs": "R9",
+  "base": null,
+  "note": null
+ }
+]

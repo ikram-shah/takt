@@ -1,0 +1,8 @@
+2026-12-08T19:31:51Z start
+2026-12-08T19:32:55Z x86_64 suite: 104 PASS, 0 FAIL; ## exit codes: unit=0 integration=0 mac_bridge_failures=0 py_client=0 plugin=0 prio_control=0
+2026-12-08T19:33:06Z x86_64 frozen disk, new takt-mgr (writer thread): 3 PASS, 0 FAIL
+2026-12-08T20:32:27Z x86_64 frozen disk, OLD synchronous takt-mgr (negative control): 0 PASS, 3 HUNG
+2026-12-08T20:33:31Z aarch64le suite: 104 PASS, 0 FAIL; ## exit codes: unit=0 integration=0 mac_bridge_failures=0 py_client=0 plugin=0 prio_control=0
+2026-12-08T20:33:46Z aarch64le frozen disk, new takt-mgr (writer thread): 3 PASS, 0 FAIL
+2026-12-08T20:35:25Z aarch64le frozen disk, OLD synchronous takt-mgr (negative control): 0 PASS, 3 HUNG
+2026-12-08T20:35:25Z ALL DONE

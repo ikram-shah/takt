@@ -1,0 +1,200 @@
+{
+ "name": "b06_real_v3",
+ "procs": 2,
+ "validate_top": 3,
+ "datasets": [
+  "reassemble",
+  "hsr",
+  "droid:CLVR",
+  "droid:RAIL",
+  "droid:RPL",
+  "droid:TRI"
+ ],
+ "baseline": {
+  "reassemble": {
+   "features": [
+    "stat",
+    "post"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  },
+  "hsr": {
+   "features": [
+    "ftj"
+   ],
+   "model": "gbm",
+   "cut": "per_type"
+  },
+  "droid": {
+   "features": [
+    "x"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  }
+ },
+ "grid": {
+  "reassemble": {
+   "configs": [
+    {
+     "features": [
+      "stat",
+      "rich",
+      "post",
+      "chronos"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "stat",
+      "rich",
+      "post",
+      "chronos",
+      "hand"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "stat",
+      "rich",
+      "post",
+      "chronos"
+     ],
+     "model": "gbm",
+     "cut": "per_type"
+    }
+   ]
+  },
+  "hsr": {
+   "configs": [
+    {
+     "features": [
+      "quarters"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "quarters"
+     ],
+     "model": "gbm",
+     "cut": "per_type"
+    },
+    {
+     "features": [
+      "ftj"
+     ],
+     "model": "logreg",
+     "cut": "global"
+    }
+   ]
+  },
+  "droid:CLVR": {
+   "configs": [
+    {
+     "features": [
+      "x"
+     ],
+     "model": "bag5",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "x"
+     ],
+     "model": "logreg",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "x"
+     ],
+     "model": "goodonly",
+     "cut": "global"
+    }
+   ]
+  },
+  "droid:RAIL": {
+   "configs": [
+    {
+     "features": [
+      "x"
+     ],
+     "model": "bag5",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "x"
+     ],
+     "model": "logreg",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "x"
+     ],
+     "model": "goodonly",
+     "cut": "global"
+    }
+   ]
+  },
+  "droid:RPL": {
+   "configs": [
+    {
+     "features": [
+      "x"
+     ],
+     "model": "logreg",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "x"
+     ],
+     "model": "bag5",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "x"
+     ],
+     "model": "goodonly",
+     "cut": "global"
+    }
+   ]
+  },
+  "droid:TRI": {
+   "configs": [
+    {
+     "features": [
+      "x"
+     ],
+     "model": "bag5",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "x"
+     ],
+     "model": "goodonly",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "x"
+     ],
+     "model": "logreg",
+     "cut": "global"
+    }
+   ]
+  }
+ },
+ "note": "REAL: re-check under gates v3 of exactly the configs b01r validated plus its baseline (fixed configs, no new selection)."
+}

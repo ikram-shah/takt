@@ -1,0 +1,62 @@
+{
+ "round": "v0",
+ "cfg": {
+  "feats": "rich",
+  "hypothesis": "v0 baseline = s1 (rich step features), on v2 data"
+ },
+ "known": {
+  "1%": {
+   "caught": 5738,
+   "n_fail": 8000,
+   "flagged": 268,
+   "n_good": 32000,
+   "by_type": {
+    "dropped": 1999,
+    "half_seated": 1722,
+    "misaligned": 2000,
+    "popped": 17
+   }
+  },
+  "5%": {
+   "caught": 6010,
+   "n_fail": 8000,
+   "flagged": 1654,
+   "n_good": 32000,
+   "by_type": {
+    "dropped": 1999,
+    "half_seated": 1913,
+    "misaligned": 2000,
+    "popped": 98
+   }
+  }
+ },
+ "unseen": {
+  "1%": {
+   "caught": 2247,
+   "n_fail": 8000,
+   "by_type": {
+    "dropped": 239,
+    "half_seated": 22,
+    "misaligned": 1968,
+    "popped": 18
+   },
+   "flagged_mean": 239.0,
+   "n_good": 32000
+  },
+  "5%": {
+   "caught": 2748,
+   "n_fail": 8000,
+   "by_type": {
+    "dropped": 569,
+    "half_seated": 129,
+    "misaligned": 1997,
+    "popped": 53
+   },
+   "flagged_mean": 1404.5,
+   "n_good": 32000
+  }
+ },
+ "score_1pct": 7985,
+ "secs": 372,
+ "kept": true
+}

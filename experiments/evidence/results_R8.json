@@ -1,0 +1,35 @@
+{
+ "round": "R8",
+ "change": "GBM branch: cut at 3% inner false alarms",
+ "why": "GBM ranks well; give its cut a margin for unseen parts",
+ "cfg": {
+  "model": "gbm",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ],
+  "inner_fa": 0.03
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.5250836120401338,
+  "lo": 0.4682274247491639,
+  "hi": 0.5786789297658858,
+  "fa": 0.05265195509097948,
+  "auroc": 0.9269380319221252
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.09364548494983277,
+  "lo": 0.06354515050167224,
+  "hi": 0.13043478260869565,
+  "fa": 0.03716608594657375,
+  "auroc": 0.6580704555253866
+ },
+ "latency_ms": 4.143613500673382,
+ "kept": true,
+ "vs": "R2b",
+ "base": "R4",
+ "note": null
+}

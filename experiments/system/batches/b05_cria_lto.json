@@ -1,0 +1,74 @@
+{
+ "name": "b05_cria_lto",
+ "procs": 3,
+ "validate_top": 3,
+ "note": "CRIA re-run after the b03 judge FAIL: leave-task-out (search insert_ni+insert_plug_2, validation insert_plug_3, sealed insert_typec), groups = same-outcome same-source runs; gates v2 (group-permuted labels, adjacent-group label test). 'pose' and 'end' tagged reads_outcome_state (the plug's final height reads the outcome directly: inside the step, reported). Caveat: insert_typec (sealed) was seen by the failed b03 batch.",
+ "datasets": [
+  "cria_lto"
+ ],
+ "baseline": {
+  "cria_lto": {
+   "features": [
+    "ft"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  }
+ },
+ "grid": {
+  "cria_lto": {
+   "features": [
+    [
+     "ft"
+    ],
+    [
+     "ft",
+     "pose"
+    ],
+    [
+     "ft",
+     "contact"
+    ],
+    [
+     "ft",
+     "end"
+    ],
+    [
+     "ft",
+     "pose",
+     "q"
+    ],
+    [
+     "ft",
+     "contact",
+     "end",
+     "pose"
+    ],
+    [
+     "ft",
+     "contact",
+     "end",
+     "pose",
+     "q"
+    ],
+    [
+     "end"
+    ],
+    [
+     "pose",
+     "q"
+    ]
+   ],
+   "models": [
+    "gbm",
+    "logreg",
+    "goodonly",
+    "bag5"
+   ],
+   "cuts": [
+    "global",
+    "per_type"
+   ]
+  }
+ }
+}

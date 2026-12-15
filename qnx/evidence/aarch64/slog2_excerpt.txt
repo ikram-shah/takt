@@ -1,0 +1,60 @@
+Dec 06 18:50:25.423                   takt.5484566                 takt      0  job 951 seg 0: IDLE->RUN (begin)
+Dec 06 18:50:25.423                   takt.5484566                 takt      0  plc clamp ok (clamped=1 line_running=1 line_stops=5)
+Dec 06 18:50:25.935                   takt.5484566                 takt      0  job 951 seg 0: RUN->HOLD_SAFE (watchdog)
+Dec 06 18:50:25.935                   takt.5484566                 takt      0  plc line-stop ok (clamped=1 line_running=0 line_stops=6)
+Dec 06 18:50:26.934                   takt.5484566                 takt      0  devctl 0xc01c0570 rejected in HOLD_SAFE: Resource busy
+Dec 06 18:50:26.937                   takt.5484566                 takt      0  job 951 seg 0: HOLD_SAFE->IDLE (release)
+Dec 06 18:50:26.938                   takt.5484566                 takt      0  plc line-start ok (clamped=1 line_running=1 line_stops=6)
+Dec 06 18:50:30.853                   takt.5783574                 takt*     0  abilities=dropped pathspace_probe=denied(Operation not permitted)
+Dec 06 18:50:30.853                   takt.5783574                 takt      0  started: /dev/takt, watchdog tick 20 ms, watchdog prio 21, checker goal_fraction, abilities=dropped pathspace_probe=denied(Operation not permitted)
+Dec 06 18:50:33.049                   takt.5783574                 takt      0  job 10 seg 0: IDLE->RUN (begin)
+Dec 06 18:50:33.049                   takt.5783574                 takt      0  plc clamp ok (clamped=1 line_running=1 line_stops=0)
+Dec 06 18:50:33.051                   takt.5783574                 takt      0  check job 10 seg 0: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 06 18:50:33.051                   takt.5783574                 takt      0  job 10 seg 0: RUN->CHECK (result)
+Dec 06 18:50:33.051                   takt.5783574                 takt      0  job 10 seg 0: CHECK->COMMIT (worked)
+Dec 06 18:50:33.052                   takt.5783574                 takt      0  job 10 seg 1: COMMIT->RUN (begin)
+Dec 06 18:50:33.052                   takt.5783574                 takt      0  check job 10 seg 1: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 06 18:50:33.052                   takt.5783574                 takt      0  job 10 seg 1: RUN->CHECK (result)
+Dec 06 18:50:33.052                   takt.5783574                 takt      0  job 10 seg 1: CHECK->COMMIT (worked)
+Dec 06 18:50:33.053                   takt.5783574                 takt      0  job 10 seg 2: COMMIT->RUN (begin)
+Dec 06 18:50:33.053                   takt.5783574                 takt      0  check job 10 seg 2: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 06 18:50:33.053                   takt.5783574                 takt      0  job 10 seg 2: RUN->CHECK (result)
+Dec 06 18:50:33.053                   takt.5783574                 takt      0  job 10 seg 2: CHECK->COMMIT (worked)
+Dec 06 18:50:33.053                   takt.5783574                 takt      0  job 10 seg 2: COMMIT->DONE (worked)
+Dec 06 18:50:33.053                   takt.5783574                 takt      0  plc unclamp ok (clamped=0 line_running=1 line_stops=0)
+Dec 06 18:50:33.056                   takt.5783574                 takt      0  job 10 seg 2: DONE->IDLE (release)
+Dec 06 18:50:33.057                   takt.5783574                 takt      0  job 11 seg 0: IDLE->RUN (begin)
+Dec 06 18:50:33.057                   takt.5783574                 takt      0  plc clamp ok (clamped=1 line_running=1 line_stops=0)
+Dec 06 18:50:33.058                   takt.5783574                 takt      0  check job 11 seg 0: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 06 18:50:33.058                   takt.5783574                 takt      0  job 11 seg 0: RUN->CHECK (result)
+Dec 06 18:50:33.058                   takt.5783574                 takt      0  job 11 seg 0: CHECK->COMMIT (worked)
+Dec 06 18:50:33.060                   takt.5783574                 takt      0  job 11 seg 1: COMMIT->RUN (begin)
+Dec 06 18:50:33.061                   takt.5783574                 takt      0  check job 11 seg 1: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 06 18:50:33.061                   takt.5783574                 takt      0  job 11 seg 1: RUN->CHECK (result)
+Dec 06 18:50:33.061                   takt.5783574                 takt      0  job 11 seg 1: CHECK->COMMIT (worked)
+Dec 06 18:50:33.061                   takt.5783574                 takt      0  job 11 seg 2: COMMIT->RUN (begin)
+Dec 06 18:50:33.062                   takt.5783574                 takt      0  check job 11 seg 2: checker goal_fraction score_milli 500 -> verdict 1
+Dec 06 18:50:33.062                   takt.5783574                 takt      0  job 11 seg 2: RUN->CHECK (result)
+Dec 06 18:50:33.062                   takt.5783574                 takt      0  job 11 seg 2: CHECK->RECOVER (recoverable)
+Dec 06 18:50:33.062                   takt.5783574                 takt      0  job 11 seg 0: RECOVER->RUN (begin)
+Dec 06 18:50:33.062                   takt.5783574                 takt      0  check job 11 seg 0: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 06 18:50:33.062                   takt.5783574                 takt      0  job 11 seg 0: RUN->CHECK (result)
+Dec 06 18:50:33.062                   takt.5783574                 takt      0  job 11 seg 0: CHECK->COMMIT (worked)
+Dec 06 18:50:33.063                   takt.5783574                 takt      0  job 11 seg 1: COMMIT->RUN (begin)
+Dec 06 18:50:33.063                   takt.5783574                 takt      0  check job 11 seg 1: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 06 18:50:33.063                   takt.5783574                 takt      0  job 11 seg 1: RUN->CHECK (result)
+Dec 06 18:50:33.063                   takt.5783574                 takt      0  job 11 seg 1: CHECK->COMMIT (worked)
+Dec 06 18:50:33.063                   takt.5783574                 takt      0  job 11 seg 2: COMMIT->RUN (begin)
+Dec 06 18:50:33.063                   takt.5783574                 takt      0  check job 11 seg 2: checker goal_fraction score_milli 1000 -> verdict 0
+Dec 06 18:50:33.063                   takt.5783574                 takt      0  job 11 seg 2: RUN->CHECK (result)
+Dec 06 18:50:33.063                   takt.5783574                 takt      0  job 11 seg 2: CHECK->COMMIT (worked)
+Dec 06 18:50:33.063                   takt.5783574                 takt      0  job 11 seg 2: COMMIT->DONE (worked)
+Dec 06 18:50:33.063                   takt.5783574                 takt      0  plc unclamp ok (clamped=0 line_running=1 line_stops=0)
+Dec 06 18:50:33.066                   takt.5783574                 takt      0  job 11 seg 2: DONE->IDLE (release)
+Dec 06 18:50:33.066                   takt.5783574                 takt      0  job 12 seg 0: IDLE->RUN (begin)
+Dec 06 18:50:33.066                   takt.5783574                 takt      0  plc clamp ok (clamped=1 line_running=1 line_stops=0)
+Dec 06 18:50:34.095                   takt.5783574                 takt      0  job 12 seg 0: RUN->HOLD_SAFE (watchdog)
+Dec 06 18:50:34.096                   takt.5783574                 takt      0  plc line-stop ok (clamped=1 line_running=0 line_stops=1)
+Dec 06 18:50:35.158                   takt.5783574                 takt      0  devctl 0xc01c0570 rejected in HOLD_SAFE: Resource busy
+Dec 06 18:50:35.158                   takt.5783574                 takt      0  job 12 seg 0: HOLD_SAFE->IDLE (release)
+Dec 06 18:50:35.158                   takt.5783574                 takt      0  plc line-start ok (clamped=1 line_running=1 line_stops=1)

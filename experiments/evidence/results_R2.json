@@ -1,0 +1,33 @@
+{
+ "round": "R2",
+ "change": "+ joint stats (|joint velocity|, 7 joint efforts)",
+ "why": "stalls and blocked insertions load the joints",
+ "cfg": {
+  "model": "logit",
+  "groups": [
+   "ft",
+   "joint"
+  ]
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.18729096989966554,
+  "lo": 0.14381270903010032,
+  "hi": 0.23411371237458195,
+  "fa": 0.03677893921796361,
+  "auroc": 0.7310417872453927
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.10367892976588629,
+  "lo": 0.07023411371237458,
+  "hi": 0.14046822742474915,
+  "fa": 0.03677893921796361,
+  "auroc": 0.6611520916929188
+ },
+ "latency_ms": 0.7095989994923002,
+ "kept": false,
+ "vs": "R0",
+ "base": null,
+ "note": "superseded: was judged vs R0 under the buggy rule; re-run as R2b on top of R1"
+}

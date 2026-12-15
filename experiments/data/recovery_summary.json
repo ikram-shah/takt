@@ -1,0 +1,387 @@
+{
+  "insertion": {
+    "episodes": 130,
+    "segments": {
+      "grasp": {
+        "first_try_failure_rate": "5/130 = 3.8% [2-9]",
+        "modes_try1": {
+          "both_touched_not_held": 4,
+          "both_touched_not_together": 1
+        },
+        "modes_try2_failures": {
+          "right_only": 1,
+          "both_touched_not_together": 1
+        },
+        "label": "insertion/grasp",
+        "n_failed_segments": 5,
+        "rollback_to": {
+          "grasp": 5
+        },
+        "recovery": "3/5 = 60.0% [23-88]",
+        "control_no_moveback": "0/5 = 0.0% [0-43]",
+        "paired": {
+          "both": 0,
+          "recovery_only": 3,
+          "control_only": 0,
+          "neither": 2
+        },
+        "second_try_same_failure_of_all": "1/5 = 20.0% [4-62]",
+        "second_try_same_failure_of_retry_failures": "1/2 = 50.0% [9-91]",
+        "precondition_held_after_move": "5/5 = 100.0% [57-100]",
+        "recovery_given_precondition_held": "3/5 = 60.0% [23-88]"
+      },
+      "lift": {
+        "first_try_failure_rate": "43/128 = 33.6% [26-42]",
+        "modes_try1": {
+          "lost_grasp": 43
+        },
+        "modes_try2_failures": {
+          "lost_grasp": 38
+        },
+        "label": "insertion/lift",
+        "n_failed_segments": 43,
+        "rollback_to": {
+          "lift": 43
+        },
+        "recovery": "5/43 = 11.6% [5-24]",
+        "control_no_moveback": "0/43 = 0.0% [0-8]",
+        "paired": {
+          "both": 0,
+          "recovery_only": 5,
+          "control_only": 0,
+          "neither": 38
+        },
+        "second_try_same_failure_of_all": "38/43 = 88.4% [76-95]",
+        "second_try_same_failure_of_retry_failures": "38/38 = 100.0% [91-100]",
+        "precondition_held_after_move": "5/43 = 11.6% [5-24]",
+        "recovery_given_precondition_held": "0/5 = 0.0% [0-43]"
+      },
+      "insert": {
+        "first_try_failure_rate": "63/90 = 70.0% [60-78]",
+        "modes_try1": {
+          "contact_not_inserted": 54,
+          "lost_grasp": 9
+        },
+        "modes_try2_failures": {
+          "contact_not_inserted": 28,
+          "lost_grasp": 31,
+          "no_peg_socket_contact": 3
+        },
+        "label": "insertion/insert",
+        "n_failed_segments": 63,
+        "rollback_to": {
+          "insert": 63
+        },
+        "recovery": "1/63 = 1.6% [0-8]",
+        "control_no_moveback": "4/63 = 6.3% [2-15]",
+        "paired": {
+          "both": 0,
+          "recovery_only": 1,
+          "control_only": 4,
+          "neither": 58
+        },
+        "second_try_same_failure_of_all": "37/63 = 58.7% [46-70]",
+        "second_try_same_failure_of_retry_failures": "37/62 = 59.7% [47-71]",
+        "precondition_held_after_move": "47/63 = 74.6% [63-84]",
+        "recovery_given_precondition_held": "1/47 = 2.1% [0-11]"
+      }
+    },
+    "outcomes": {
+      "hold_safe_after_insert": 62,
+      "task_success": 28,
+      "hold_safe_after_lift": 38,
+      "hold_safe_after_grasp": 2
+    },
+    "task_success_first_try_only": "25/130 = 19.2% [13-27]",
+    "task_success_with_one_retry_per_segment": "28/130 = 21.5% [15-29]",
+    "env_success_within_400_steps": "24/130 = 18.5% [13-26]",
+    "mean_total_steps": 490.4,
+    "mean_wall_s_per_episode": 4.099153689237741,
+    "all": {
+      "label": "insertion/all",
+      "n_failed_segments": 111,
+      "rollback_to": {
+        "lift": 43,
+        "insert": 63,
+        "grasp": 5
+      },
+      "recovery": "9/111 = 8.1% [4-15]",
+      "control_no_moveback": "4/111 = 3.6% [1-9]",
+      "paired": {
+        "both": 0,
+        "recovery_only": 9,
+        "control_only": 4,
+        "neither": 98
+      },
+      "second_try_same_failure_of_all": "76/111 = 68.5% [59-76]",
+      "second_try_same_failure_of_retry_failures": "76/102 = 74.5% [65-82]",
+      "precondition_held_after_move": "57/111 = 51.4% [42-60]",
+      "recovery_given_precondition_held": "4/57 = 7.0% [3-17]"
+    },
+    "noise": {
+      "label": "insertion/noise",
+      "n_failed_segments": 55,
+      "rollback_to": {
+        "insert": 33,
+        "lift": 18,
+        "grasp": 4
+      },
+      "recovery": "5/55 = 9.1% [4-20]",
+      "control_no_moveback": "1/55 = 1.8% [0-10]",
+      "paired": {
+        "both": 0,
+        "recovery_only": 5,
+        "control_only": 1,
+        "neither": 49
+      },
+      "second_try_same_failure_of_all": "37/55 = 67.3% [54-78]",
+      "second_try_same_failure_of_retry_failures": "37/50 = 74.0% [60-84]",
+      "precondition_held_after_move": "29/55 = 52.7% [40-65]",
+      "recovery_given_precondition_held": "4/29 = 13.8% [5-31]"
+    },
+    "no_noise": {
+      "label": "insertion/no_noise",
+      "n_failed_segments": 56,
+      "rollback_to": {
+        "lift": 25,
+        "insert": 30,
+        "grasp": 1
+      },
+      "recovery": "4/56 = 7.1% [3-17]",
+      "control_no_moveback": "3/56 = 5.4% [2-15]",
+      "paired": {
+        "both": 0,
+        "recovery_only": 4,
+        "control_only": 3,
+        "neither": 49
+      },
+      "second_try_same_failure_of_all": "39/56 = 69.6% [57-80]",
+      "second_try_same_failure_of_retry_failures": "39/52 = 75.0% [62-85]",
+      "precondition_held_after_move": "28/56 = 50.0% [37-63]",
+      "recovery_given_precondition_held": "0/28 = 0.0% [0-12]"
+    }
+  },
+  "transfer_cube": {
+    "episodes": 150,
+    "segments": {
+      "grasp": {
+        "first_try_failure_rate": "2/150 = 1.3% [0-5]",
+        "modes_try1": {
+          "touched_not_held": 1,
+          "no_contact": 1
+        },
+        "modes_try2_failures": {
+          "no_contact": 1
+        },
+        "label": "transfer_cube/grasp",
+        "n_failed_segments": 2,
+        "rollback_to": {
+          "grasp": 2
+        },
+        "recovery": "1/2 = 50.0% [9-91]",
+        "control_no_moveback": "1/2 = 50.0% [9-91]",
+        "paired": {
+          "both": 0,
+          "recovery_only": 1,
+          "control_only": 1,
+          "neither": 0
+        },
+        "second_try_same_failure_of_all": "1/2 = 50.0% [9-91]",
+        "second_try_same_failure_of_retry_failures": "1/1 = 100.0% [21-100]",
+        "precondition_held_after_move": "2/2 = 100.0% [34-100]",
+        "recovery_given_precondition_held": "1/2 = 50.0% [9-91]"
+      },
+      "lift": {
+        "first_try_failure_rate": "29/149 = 19.5% [14-27]",
+        "modes_try1": {
+          "lost_grasp": 28,
+          "not_lifted": 1
+        },
+        "modes_try2_failures": {
+          "lost_grasp": 27
+        },
+        "label": "transfer_cube/lift",
+        "n_failed_segments": 29,
+        "rollback_to": {
+          "lift": 29
+        },
+        "recovery": "2/29 = 6.9% [2-22]",
+        "control_no_moveback": "7/29 = 24.1% [12-42]",
+        "paired": {
+          "both": 0,
+          "recovery_only": 2,
+          "control_only": 7,
+          "neither": 20
+        },
+        "second_try_same_failure_of_all": "26/29 = 89.7% [74-96]",
+        "second_try_same_failure_of_retry_failures": "26/27 = 96.3% [82-99]",
+        "precondition_held_after_move": "8/29 = 27.6% [15-46]",
+        "recovery_given_precondition_held": "0/8 = 0.0% [0-32]"
+      },
+      "handover": {
+        "first_try_failure_rate": "2/122 = 1.6% [0-6]",
+        "modes_try1": {
+          "dropped": 2
+        },
+        "modes_try2_failures": {
+          "dropped": 2
+        },
+        "label": "transfer_cube/handover",
+        "n_failed_segments": 2,
+        "rollback_to": {
+          "handover": 2
+        },
+        "recovery": "0/2 = 0.0% [0-66]",
+        "control_no_moveback": "0/2 = 0.0% [0-66]",
+        "paired": {
+          "both": 0,
+          "recovery_only": 0,
+          "control_only": 0,
+          "neither": 2
+        },
+        "second_try_same_failure_of_all": "2/2 = 100.0% [34-100]",
+        "second_try_same_failure_of_retry_failures": "2/2 = 100.0% [34-100]",
+        "precondition_held_after_move": "0/2 = 0.0% [0-66]",
+        "recovery_given_precondition_held": "n/a (0)"
+      }
+    },
+    "outcomes": {
+      "task_success": 120,
+      "hold_safe_after_lift": 27,
+      "hold_safe_after_handover": 2,
+      "hold_safe_after_grasp": 1
+    },
+    "task_success_first_try_only": "117/150 = 78.0% [71-84]",
+    "task_success_with_one_retry_per_segment": "120/150 = 80.0% [73-86]",
+    "env_success_within_400_steps": "47/150 = 31.3% [24-39]",
+    "mean_total_steps": 286.42,
+    "mean_wall_s_per_episode": 2.0237094370524087,
+    "all": {
+      "label": "transfer_cube/all",
+      "n_failed_segments": 33,
+      "rollback_to": {
+        "lift": 29,
+        "handover": 2,
+        "grasp": 2
+      },
+      "recovery": "3/33 = 9.1% [3-24]",
+      "control_no_moveback": "8/33 = 24.2% [13-41]",
+      "paired": {
+        "both": 0,
+        "recovery_only": 3,
+        "control_only": 8,
+        "neither": 22
+      },
+      "second_try_same_failure_of_all": "29/33 = 87.9% [73-95]",
+      "second_try_same_failure_of_retry_failures": "29/30 = 96.7% [83-99]",
+      "precondition_held_after_move": "10/33 = 30.3% [17-47]",
+      "recovery_given_precondition_held": "1/10 = 10.0% [2-40]"
+    },
+    "noise": {
+      "label": "transfer_cube/noise",
+      "n_failed_segments": 16,
+      "rollback_to": {
+        "lift": 15,
+        "grasp": 1
+      },
+      "recovery": "2/16 = 12.5% [3-36]",
+      "control_no_moveback": "4/16 = 25.0% [10-49]",
+      "paired": {
+        "both": 0,
+        "recovery_only": 2,
+        "control_only": 4,
+        "neither": 10
+      },
+      "second_try_same_failure_of_all": "14/16 = 87.5% [64-97]",
+      "second_try_same_failure_of_retry_failures": "14/14 = 100.0% [78-100]",
+      "precondition_held_after_move": "4/16 = 25.0% [10-49]",
+      "recovery_given_precondition_held": "1/4 = 25.0% [5-70]"
+    },
+    "no_noise": {
+      "label": "transfer_cube/no_noise",
+      "n_failed_segments": 17,
+      "rollback_to": {
+        "lift": 14,
+        "handover": 2,
+        "grasp": 1
+      },
+      "recovery": "1/17 = 5.9% [1-27]",
+      "control_no_moveback": "4/17 = 23.5% [10-47]",
+      "paired": {
+        "both": 0,
+        "recovery_only": 1,
+        "control_only": 4,
+        "neither": 12
+      },
+      "second_try_same_failure_of_all": "15/17 = 88.2% [66-97]",
+      "second_try_same_failure_of_retry_failures": "15/16 = 93.8% [72-99]",
+      "precondition_held_after_move": "6/17 = 35.3% [17-59]",
+      "recovery_given_precondition_held": "0/6 = 0.0% [0-39]"
+    }
+  },
+  "combined": {
+    "label": "combined",
+    "n_failed_segments": 144,
+    "rollback_to": {
+      "lift": 72,
+      "insert": 63,
+      "grasp": 7,
+      "handover": 2
+    },
+    "recovery": "12/144 = 8.3% [5-14]",
+    "control_no_moveback": "12/144 = 8.3% [5-14]",
+    "paired": {
+      "both": 0,
+      "recovery_only": 12,
+      "control_only": 12,
+      "neither": 120
+    },
+    "second_try_same_failure_of_all": "105/144 = 72.9% [65-80]",
+    "second_try_same_failure_of_retry_failures": "105/132 = 79.5% [72-86]",
+    "precondition_held_after_move": "67/144 = 46.5% [39-55]",
+    "recovery_given_precondition_held": "5/67 = 7.5% [3-16]"
+  },
+  "combined_noise": {
+    "label": "combined/noise",
+    "n_failed_segments": 71,
+    "rollback_to": {
+      "insert": 33,
+      "lift": 33,
+      "grasp": 5
+    },
+    "recovery": "7/71 = 9.9% [5-19]",
+    "control_no_moveback": "5/71 = 7.0% [3-15]",
+    "paired": {
+      "both": 0,
+      "recovery_only": 7,
+      "control_only": 5,
+      "neither": 59
+    },
+    "second_try_same_failure_of_all": "51/71 = 71.8% [60-81]",
+    "second_try_same_failure_of_retry_failures": "51/64 = 79.7% [68-88]",
+    "precondition_held_after_move": "33/71 = 46.5% [35-58]",
+    "recovery_given_precondition_held": "5/33 = 15.2% [7-31]"
+  },
+  "combined_no_noise": {
+    "label": "combined/no_noise",
+    "n_failed_segments": 73,
+    "rollback_to": {
+      "lift": 39,
+      "insert": 30,
+      "grasp": 2,
+      "handover": 2
+    },
+    "recovery": "5/73 = 6.8% [3-15]",
+    "control_no_moveback": "7/73 = 9.6% [5-18]",
+    "paired": {
+      "both": 0,
+      "recovery_only": 5,
+      "control_only": 7,
+      "neither": 61
+    },
+    "second_try_same_failure_of_all": "54/73 = 74.0% [63-83]",
+    "second_try_same_failure_of_retry_failures": "54/68 = 79.4% [68-87]",
+    "precondition_held_after_move": "34/73 = 46.6% [36-58]",
+    "recovery_given_precondition_held": "0/34 = 0.0% [0-10]"
+  }
+}

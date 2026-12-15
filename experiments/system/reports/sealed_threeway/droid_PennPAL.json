@@ -1,0 +1,53 @@
+{
+ "dataset": "droid:PennPAL",
+ "config_sha": "9b1800cac3d1303d",
+ "config": {
+  "features": [
+   "x"
+  ],
+  "model": "gbm",
+  "cut": "global"
+ },
+ "t_pass": 0.00045571007160985055,
+ "t_fail": 0.9996502883555459,
+ "q": 0.01,
+ "sealed_sha256": "e2950e40bfb3add4d639e1412df34bd1a31d37d522837d5632e4b004a4d0c0e3",
+ "sealed_rows": 40,
+ "sealed_failures": 15,
+ "sealed_good": 25,
+ "failures_let_through_as_good": [
+  0,
+  15,
+  [
+   0.0,
+   0.2039
+  ]
+ ],
+ "decided": [
+  7,
+  40,
+  [
+   0.0875,
+   0.3195
+  ]
+ ],
+ "correct_among_decided": [
+  7,
+  7,
+  [
+   0.6457,
+   1.0
+  ]
+ ],
+ "goods_rejected": [
+  0,
+  25
+ ],
+ "sent_to_person": 33,
+ "validation_scores_reproduced": true,
+ "git": [
+  "9e71c3e1d0e15a554426e72fa18b0bbceda3d128",
+  true
+ ],
+ "t": "Thu Dec 10 21:56:13 2026"
+}

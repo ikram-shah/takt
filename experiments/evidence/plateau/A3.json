@@ -1,0 +1,30 @@
+{
+ "REASSEMBLE non-exam": {
+  "0.01": {
+   "caught": 360,
+   "n_fail": 474,
+   "flagged": 49,
+   "n_good": 4112
+  },
+  "0.05": {
+   "caught": 410,
+   "n_fail": 474,
+   "flagged": 247,
+   "n_good": 4112
+  }
+ },
+ "Handover Toyota HSR": {
+  "0.01": {
+   "caught": 192,
+   "n_fail": 326,
+   "flagged": 0,
+   "n_good": 119
+  },
+  "0.05": {
+   "caught": 236,
+   "n_fail": 326,
+   "flagged": 3,
+   "n_good": 119
+  }
+ }
+}

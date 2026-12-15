@@ -1,0 +1,9 @@
+trace0: records=187 chain=ok head=matches takt-mgr
+trace1: records=192 chain=ok head=matches takt-mgr
+trace2: records=205 chain=ok head=matches takt-mgr
+trace3: records=211 chain=ok head=matches takt-mgr
+takt-faults /dev/takt0: 25 trials, 25 pass, 0 fail, 0 fork failures (not counted)
+takt-faults /dev/takt1: 25 trials, 25 pass, 0 fail, 0 fork failures (not counted)
+takt-faults /dev/takt2: 25 trials, 25 pass, 0 fail, 0 fork failures (not counted)
+takt-faults /dev/takt3: 25 trials, 25 pass, 0 fail, 0 fork failures (not counted)
+trials: 100  fail lines: 0

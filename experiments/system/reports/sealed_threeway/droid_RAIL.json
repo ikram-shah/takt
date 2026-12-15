@@ -1,0 +1,53 @@
+{
+ "dataset": "droid:RAIL",
+ "config_sha": "2d637e13c274a004",
+ "config": {
+  "features": [
+   "x"
+  ],
+  "model": "bag5",
+  "cut": "global"
+ },
+ "t_pass": 0.046878678719006334,
+ "t_fail": 0.9995139671247483,
+ "q": 0.01,
+ "sealed_sha256": "3659e7bdcbdee1ecbccb8e7b014dea63bf4314d9ac70cd2e38e244128bf0643e",
+ "sealed_rows": 708,
+ "sealed_failures": 457,
+ "sealed_good": 251,
+ "failures_let_through_as_good": [
+  2,
+  457,
+  [
+   0.0012,
+   0.0158
+  ]
+ ],
+ "decided": [
+  144,
+  708,
+  [
+   0.1754,
+   0.2346
+  ]
+ ],
+ "correct_among_decided": [
+  142,
+  144,
+  [
+   0.9508,
+   0.9962
+  ]
+ ],
+ "goods_rejected": [
+  0,
+  251
+ ],
+ "sent_to_person": 564,
+ "validation_scores_reproduced": true,
+ "git": [
+  "9e71c3e1d0e15a554426e72fa18b0bbceda3d128",
+  true
+ ],
+ "t": "Thu Dec 10 21:56:05 2026"
+}

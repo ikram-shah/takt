@@ -1,0 +1,61 @@
+{
+ "dataset": "droid:RPL",
+ "label": "REAL (held out from this system; earlier project rounds saw these recordings)",
+ "config": {
+  "features": [
+   "x"
+  ],
+  "model": "logreg",
+  "cut": "global"
+ },
+ "config_sha": "d437c7b616d2534c",
+ "sealed_key": "droid:RPL",
+ "sealed_sha": "21d3c2166d8a62d4fd7718db590892e6fc82f9c89b99f427d737a4e0263a97db",
+ "trained_rows": 1132,
+ "heldout_rows_excluded": 0,
+ "git": [
+  "4d2a6db36f144662be5e317d853a6a81feeabfd5",
+  true
+ ],
+ "approval": "runs/system/approvals/b01r__droid_RPL__d437c7b616d2534c.json",
+ "1%": {
+  "caught": 6,
+  "n_fail": 17,
+  "flagged": 0,
+  "n_good": 27,
+  "catch_ci": [
+   0.1731,
+   0.587
+  ],
+  "fa_ci": [
+   0.0,
+   0.1246
+  ],
+  "by_type": {
+   "none": [
+    6,
+    17
+   ]
+  }
+ },
+ "5%": {
+  "caught": 8,
+  "n_fail": 17,
+  "flagged": 0,
+  "n_good": 27,
+  "catch_ci": [
+   0.2616,
+   0.6904
+  ],
+  "fa_ci": [
+   0.0,
+   0.1246
+  ],
+  "by_type": {
+   "none": [
+    8,
+    17
+   ]
+  }
+ }
+}

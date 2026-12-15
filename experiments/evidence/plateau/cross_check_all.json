@@ -1,0 +1,206 @@
+{
+ "REASSEMBLE non-exam": {
+  "cell": "REASSEMBLE non-exam (r7)",
+  "failures": 474,
+  "caught": 398,
+  "through": 70,
+  "successes": 4112,
+  "false_alarms": 247,
+  "catch": 0.8396624472573839,
+  "catch_ci": [
+   0.8029038187906311,
+   0.8752631220177233
+  ],
+  "fa": 0.06006809338521401,
+  "fa_ci": [
+   0.05207186858906085,
+   0.06829291756121025
+  ],
+  "step_level_through": 76
+ },
+ "Handover Toyota HSR": {
+  "cell": "Handover Toyota HSR (r2 HSR model)",
+  "failures": 326,
+  "caught": 244,
+  "through": 82,
+  "successes": 119,
+  "false_alarms": 2,
+  "catch": 0.7484662576687117,
+  "catch_ci": [
+   0.702523213364549,
+   0.7968773674242424
+  ],
+  "fa": 0.01680672268907563,
+  "fa_ci": [
+   0.0,
+   0.042863300492610834
+  ]
+ },
+ "DROID CLVR": {
+  "cell": "DROID CLVR",
+  "failures": 433,
+  "caught": 220,
+  "through": 213,
+  "successes": 433,
+  "false_alarms": 9,
+  "catch": 0.5080831408775982,
+  "catch_ci": [
+   0.43218510711520264,
+   0.5714285714285714
+  ],
+  "fa": 0.020785219399538105,
+  "fa_ci": [
+   0.0076518487623186155,
+   0.03644439488551887
+  ],
+  "scenes": 40
+ },
+ "DROID GuptaLab": {
+  "cell": "DROID GuptaLab",
+  "failures": 186,
+  "caught": 85,
+  "through": 101,
+  "successes": 188,
+  "false_alarms": 15,
+  "catch": 0.45698924731182794,
+  "catch_ci": [
+   0.2857142857142857,
+   0.5555555555555556
+  ],
+  "fa": 0.0797872340425532,
+  "fa_ci": [
+   0.0,
+   0.12219959266802444
+  ],
+  "scenes": 7
+ },
+ "DROID IRIS": {
+  "cell": "DROID IRIS",
+  "failures": 217,
+  "caught": 119,
+  "through": 98,
+  "successes": 216,
+  "false_alarms": 9,
+  "catch": 0.5483870967741935,
+  "catch_ci": [
+   0.4638129899216126,
+   0.6321320543341269
+  ],
+  "fa": 0.041666666666666664,
+  "fa_ci": [
+   0.016757448789571694,
+   0.07529681899641574
+  ],
+  "scenes": 120
+ },
+ "DROID PennPAL": {
+  "cell": "DROID PennPAL",
+  "failures": 103,
+  "caught": 41,
+  "through": 62,
+  "successes": 103,
+  "false_alarms": 1,
+  "catch": 0.39805825242718446,
+  "catch_ci": [
+   0.24705519244734933,
+   0.5733939393939393
+  ],
+  "fa": 0.009708737864077669,
+  "fa_ci": [
+   0.0,
+   0.03296703296703297
+  ],
+  "scenes": 48
+ },
+ "DROID RAIL": {
+  "cell": "DROID RAIL",
+  "failures": 2959,
+  "caught": 1628,
+  "through": 1331,
+  "successes": 1002,
+  "false_alarms": 30,
+  "catch": 0.550185873605948,
+  "catch_ci": [
+   0.5122734409230321,
+   0.5908916901876011
+  ],
+  "fa": 0.029940119760479042,
+  "fa_ci": [
+   0.018939888256024006,
+   0.043576546060447294
+  ],
+  "scenes": 206
+ },
+ "DROID RPL": {
+  "cell": "DROID RPL",
+  "failures": 581,
+  "caught": 299,
+  "through": 282,
+  "successes": 595,
+  "false_alarms": 27,
+  "catch": 0.5146299483648882,
+  "catch_ci": [
+   0.45780858076182696,
+   0.5758235521916264
+  ],
+  "fa": 0.0453781512605042,
+  "fa_ci": [
+   0.0,
+   0.09694249058846839
+  ],
+  "scenes": 77
+ },
+ "DROID TRI": {
+  "cell": "DROID TRI",
+  "failures": 1756,
+  "caught": 739,
+  "through": 1017,
+  "successes": 1000,
+  "false_alarms": 29,
+  "catch": 0.42084282460136674,
+  "catch_ci": [
+   0.3880607134998314,
+   0.4593779128932673
+  ],
+  "fa": 0.029,
+  "fa_ci": [
+   0.01773151176338328,
+   0.041624369891137596
+  ],
+  "scenes": 468
+ },
+ "POOLED": {
+  "failures": 7035,
+  "caught": 3773,
+  "through": 3256,
+  "successes": 7768,
+  "false_alarms": 369,
+  "catch": 0.536318407960199,
+  "catch_ci": [
+   0.5164713843713918,
+   0.5577232203422267
+  ],
+  "fa": 0.047502574665293514,
+  "fa_ci": [
+   0.041275552937656966,
+   0.054187686579630606
+  ]
+ },
+ "DROID_POOLED": {
+  "failures": 6235,
+  "caught": 3131,
+  "through": 3104,
+  "successes": 3537,
+  "false_alarms": 120,
+  "catch": 0.5021651964715317,
+  "catch_ci": [
+   0.47766238707949166,
+   0.5244155362705093
+  ],
+  "fa": 0.033927056827820185,
+  "fa_ci": [
+   0.022784963916315012,
+   0.046641021823026686
+  ]
+ }
+}

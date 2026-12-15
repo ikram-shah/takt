@@ -1,0 +1,141 @@
+{
+ "dataset": "sim:none",
+ "label": "SIMULATION",
+ "config": {
+  "features": [
+   "robot"
+  ],
+  "model": "gbm",
+  "cut": "global"
+ },
+ "config_sha": "6fc294b05b6183ad",
+ "sealed_key": "sim_fresh",
+ "sealed_sha": "55e10151665251ed5c51697a33fe7076078e5a91693f46ab892d4150d6e9398a",
+ "trained_rows": 12890,
+ "heldout_rows_excluded": 910,
+ "git": [
+  "37b68abd6caeeae19a629d42e71cf1f6901bf4d7",
+  true
+ ],
+ "approval": "runs/system/approvals/b02r_sim__sim_none__6fc294b05b6183ad.json",
+ "1%": {
+  "caught": 1522,
+  "n_fail": 2400,
+  "flagged": 52,
+  "n_good": 6000,
+  "catch_ci": [
+   0.6147,
+   0.6532
+  ],
+  "fa_ci": [
+   0.0066,
+   0.0113
+  ],
+  "by_type": {
+   "dropped": [
+    240,
+    240
+   ],
+   "half_seated": [
+    123,
+    240
+   ],
+   "heldout:foreign_object": [
+    86,
+    200
+   ],
+   "heldout:key_rotated": [
+    200,
+    200
+   ],
+   "heldout:premature_release": [
+    89,
+    200
+   ],
+   "heldout:retract_snag": [
+    6,
+    200
+   ],
+   "heldout:wedged": [
+    195,
+    200
+   ],
+   "heldout:wrong_hole": [
+    2,
+    200
+   ],
+   "jammed": [
+    240,
+    240
+   ],
+   "misaligned": [
+    240,
+    240
+   ],
+   "slip": [
+    101,
+    240
+   ]
+  }
+ },
+ "5%": {
+  "caught": 1696,
+  "n_fail": 2400,
+  "flagged": 297,
+  "n_good": 6000,
+  "catch_ci": [
+   0.6881,
+   0.7245
+  ],
+  "fa_ci": [
+   0.0443,
+   0.0553
+  ],
+  "by_type": {
+   "dropped": [
+    240,
+    240
+   ],
+   "half_seated": [
+    163,
+    240
+   ],
+   "heldout:foreign_object": [
+    121,
+    200
+   ],
+   "heldout:key_rotated": [
+    200,
+    200
+   ],
+   "heldout:premature_release": [
+    115,
+    200
+   ],
+   "heldout:retract_snag": [
+    16,
+    200
+   ],
+   "heldout:wedged": [
+    198,
+    200
+   ],
+   "heldout:wrong_hole": [
+    15,
+    200
+   ],
+   "jammed": [
+    240,
+    240
+   ],
+   "misaligned": [
+    240,
+    240
+   ],
+   "slip": [
+    148,
+    240
+   ]
+  }
+ }
+}

@@ -1,0 +1,281 @@
+# Batch b07_sim_v3 — includes SIMULATION
+
+gates.py sha256 `53d16347f73f67961c830abf9c3f422dc36678a6789a4c4dba356cd400cb90d6` · git `e5ab7c9c49` · 204.0 min · Tue Dec  8 01:50:52 2026
+
+Counts are caught/failures and flagged/good at the **1% point** (cut at 0.9%, conformal on search out-of-fold good scores), with Wilson 95% intervals. Validation is the gate; search is 5-fold GroupKFold out-of-fold. The real-data sealed 20% is held out from this system but earlier project rounds saw those recordings.
+
+## SIMULATION — sim:none
+
+data sha `99cdc2fdc09454f7` · split sha `bffa498ab53ef4ef` · 4 configs · validation looks 3/3 (+ incumbent)
+
+**Incumbent** (judge-approved) `6fc294b05b6183ad` robot · gbm · global
+
+- search: 1374/1798 caught [0.744, 0.7832] · 67/7202 flagged [0.0073, 0.0118]
+- validation: 932/1514 caught [0.5908, 0.6398] · 32/3286 flagged [0.0069, 0.0137]
+- validation types: dropped 122/122, half_seated 73/120, heldout:foreign_object 66/133, heldout:key_rotated 165/165, heldout:premature_release 80/152, heldout:retract_snag 0/157, heldout:wedged 130/156, heldout:wrong_hole 1/147, jammed 108/108, misaligned 138/138, slip 49/116
+- escapes (validation, 1% point): 121.2–315.4 per 1,000 (582–1514 of 4800); no checker 315.4
+
+| rank | config | sha | search 1% point | AUC | tags |
+|---|---|---|---|---|---|
+| 1 | robot · gbm · per_type | `7a89cb1bed8a175b` | 1375/1798 caught [0.7446, 0.7838] · 64/7202 flagged [0.007, 0.0113] | 0.9592 | - |
+| 2 | robot · gbm · global | `6fc294b05b6183ad` | 1374/1798 caught [0.744, 0.7832] · 67/7202 flagged [0.0073, 0.0118] | 0.9592 | - |
+| 3 | robot · logreg · per_type | `751bf2c1e08fa575` | 1304/1798 caught [0.7042, 0.7454] · 65/7202 flagged [0.0071, 0.0115] | 0.9593 | - |
+| 4 | robot · logreg · global | `a0a018309b2f92f8` | 1300/1798 caught [0.7019, 0.7432] · 62/7202 flagged [0.0067, 0.011] | 0.9593 | - |
+
+### Validated `7a89cb1bed8a175b` robot · gbm · per_type — FAILS GATES
+
+- validation 1%: 926/1514 caught [0.5868, 0.6359] · 34/3286 flagged [0.0074, 0.0144]; 5%: 1069/1514 caught [0.6826, 0.7285] · 233/3286 flagged [0.0626, 0.0802]; AUC 0.854
+- validation types: dropped 122/122, half_seated 71/120, heldout:foreign_object 65/133, heldout:key_rotated 165/165, heldout:premature_release 79/152, heldout:retract_snag 1/157, heldout:wedged 130/156, heldout:wrong_hole 1/147, jammed 108/108, misaligned 138/138, slip 46/116
+- escapes after retry + second check (validation, 1% point): 122.5–315.4 per 1,000 (588–1514 of 4800); no checker 315.4
+- shuffled labels: AUC 0.5016, caught 21/1798 [0.0077, 0.0178]
+- too-good flags: none
+
+| gate | pass | detail |
+|---|---|---|
+| 1_false_alarms_under_1pct | **FAIL** | 34/3286 flagged, Wilson [0.0074, 0.0144] |
+| 2_no_type_with_50plus_failures_drops | **FAIL** | val:half_seated 73->71/120; val:heldout:foreign_object 66->65/133; val:heldout:premature_release 80->79/152; val:slip 49->46/116; search:slip 128->125/365 |
+| 3_small_types_not_decided | PASS | no small types |
+| 4_wilson_cis_present | PASS | catch [0.5868, 0.6359], fa [0.0074, 0.0144] |
+| 5_shuffled_label_leak_test | PASS | row null (n=50): AUC 0.5001±0.0084 (within-fold 0.5004), catch-FA -0.0002, real AUC p=0.0196 | group null (n=50): AUC 0.4981±0.0088 (within-fold 0.4984), catch-FA 0.0007, real AUC p=0.0196 |
+| 6_split_hygiene | PASS | {'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.6023} |
+| 7_operator_retry_leak_control | PASS | n/a (no operator retries in this dataset) |
+| 8_beats_incumbent | **FAIL** | 926 vs incumbent 932 |
+
+### Validated `751bf2c1e08fa575` robot · logreg · per_type — FAILS GATES
+
+- validation 1%: 705/1514 caught [0.4406, 0.4908] · 25/3286 flagged [0.0052, 0.0112]; 5%: 890/1514 caught [0.5629, 0.6124] · 172/3286 flagged [0.0452, 0.0605]; AUC 0.8025
+- validation types: dropped 119/122, half_seated 49/120, heldout:foreign_object 54/133, heldout:key_rotated 63/165, heldout:premature_release 1/152, heldout:retract_snag 1/157, heldout:wedged 91/156, heldout:wrong_hole 42/147, jammed 101/108, misaligned 137/138, slip 47/116
+- escapes after retry + second check (validation, 1% point): 168.5–315.4 per 1,000 (809–1514 of 4800); no checker 315.4
+- shuffled labels: AUC 0.5116, caught 18/1798 [0.0063, 0.0158]
+- too-good flags: none
+
+| gate | pass | detail |
+|---|---|---|
+| 1_false_alarms_under_1pct | PASS | 25/3286 flagged, Wilson [0.0052, 0.0112] |
+| 2_no_type_with_50plus_failures_drops | **FAIL** | val:dropped 122->119/122; val:half_seated 73->49/120; val:heldout:foreign_object 66->54/133; val:heldout:key_rotated 165->63/165; val:heldout:premature_release 80->1/152; val:heldout:wedged 130->91/156; val:jammed 108->101/108; val:misaligned 138->137/138; val:slip 49->47/116; search:dropped 359->357/359; search:half_seated 171->145/358; search:jammed 366->357/366; search:slip 128->95/365 |
+| 3_small_types_not_decided | PASS | no small types |
+| 4_wilson_cis_present | PASS | catch [0.4406, 0.4908], fa [0.0052, 0.0112] |
+| 5_shuffled_label_leak_test | PASS | row null (n=50): AUC 0.4995±0.0094 (within-fold 0.4998), catch-FA 0.0007, real AUC p=0.0196 | group null (n=50): AUC 0.499±0.0096 (within-fold 0.4993), catch-FA -0.0004, real AUC p=0.0196 |
+| 6_split_hygiene | PASS | {'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.6023} |
+| 7_operator_retry_leak_control | PASS | n/a (no operator retries in this dataset) |
+| 8_beats_incumbent | **FAIL** | 705 vs incumbent 932 |
+
+### Validated `a0a018309b2f92f8` robot · logreg · global — FAILS GATES
+
+- validation 1%: 706/1514 caught [0.4413, 0.4915] · 26/3286 flagged [0.0054, 0.0116]; 5%: 895/1514 caught [0.5662, 0.6157] · 165/3286 flagged [0.0433, 0.0582]; AUC 0.8025
+- validation types: dropped 119/122, half_seated 51/120, heldout:foreign_object 52/133, heldout:key_rotated 64/165, heldout:premature_release 1/152, heldout:retract_snag 1/157, heldout:wedged 91/156, heldout:wrong_hole 42/147, jammed 100/108, misaligned 137/138, slip 48/116
+- escapes after retry + second check (validation, 1% point): 168.3–315.4 per 1,000 (808–1514 of 4800); no checker 315.4
+- shuffled labels: AUC 0.5116, caught 21/1798 [0.0077, 0.0178]
+- too-good flags: none
+
+| gate | pass | detail |
+|---|---|---|
+| 1_false_alarms_under_1pct | PASS | 26/3286 flagged, Wilson [0.0054, 0.0116] |
+| 2_no_type_with_50plus_failures_drops | **FAIL** | val:dropped 122->119/122; val:half_seated 73->51/120; val:heldout:foreign_object 66->52/133; val:heldout:key_rotated 165->64/165; val:heldout:premature_release 80->1/152; val:heldout:wedged 130->91/156; val:jammed 108->100/108; val:misaligned 138->137/138; val:slip 49->48/116; search:dropped 359->357/359; search:half_seated 171->143/358; search:jammed 366->355/366; search:slip 128->95/365 |
+| 3_small_types_not_decided | PASS | no small types |
+| 4_wilson_cis_present | PASS | catch [0.4413, 0.4915], fa [0.0054, 0.0116] |
+| 5_shuffled_label_leak_test | PASS | row null (n=50): AUC 0.4995±0.0094 (within-fold 0.4998), catch-FA 0.0007, real AUC p=0.0196 | group null (n=50): AUC 0.499±0.0096 (within-fold 0.4993), catch-FA -0.0005, real AUC p=0.0196 |
+| 6_split_hygiene | PASS | {'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.6023} |
+| 7_operator_retry_leak_control | PASS | n/a (no operator retries in this dataset) |
+| 8_beats_incumbent | **FAIL** | 706 vs incumbent 932 |
+
+**Miss triage (search split, best config, 1% point):** 423 misses of 1798 failures; learnable from recorded signals 97; needs a missing signal 326. **Ceiling 1472/1798 (81.9%)**, at the union's cost of 138/7202 good flagged — learnable = caught out-of-fold at the 1% point by some robot-valid config in this batch (union of configs: an optimistic upper bound; the union's own false alarms are shown).
+
+- SIMULATION slip: no sensor in this batch separates it: 184
+- SIMULATION half_seated: no sensor in this batch separates it: 142
+
+## SIMULATION — sim:tap
+
+data sha `99cdc2fdc09454f7` · split sha `bffa498ab53ef4ef` · 3 configs · validation looks 2/3 (+ incumbent)
+
+**Incumbent** (judge-approved) `2555c35fd8647420` robot+tap · logreg · global
+
+- search: 1798/1798 caught [0.9979, 1.0] · 67/7202 flagged [0.0073, 0.0118]
+- validation: 1424/1514 caught [0.9275, 0.9514] · 23/3286 flagged [0.0047, 0.0105]
+- validation types: dropped 122/122, half_seated 120/120, heldout:foreign_object 133/133, heldout:key_rotated 165/165, heldout:premature_release 152/152, heldout:retract_snag 146/157, heldout:wedged 156/156, heldout:wrong_hole 68/147, jammed 108/108, misaligned 138/138, slip 116/116
+- escapes (validation, 1% point): 18.8–315.4 per 1,000 (90–1514 of 4800); no checker 315.4
+
+| rank | config | sha | search 1% point | AUC | tags |
+|---|---|---|---|---|---|
+| 1 | robot+tap · gbm · global | `de0067ede24eb1eb` | 1798/1798 caught [0.9979, 1.0] · 68/7202 flagged [0.0075, 0.012] | 1.0 | sensor |
+| 2 | robot+tap · gbm · per_type | `fe5d7bf9f47d2d7d` | 1798/1798 caught [0.9979, 1.0] · 105/7202 flagged [0.0121, 0.0176] | 1.0 | sensor |
+| 3 | robot+tap · logreg · global | `2555c35fd8647420` | 1798/1798 caught [0.9979, 1.0] · 67/7202 flagged [0.0073, 0.0118] | 1.0 | sensor |
+
+### Validated `de0067ede24eb1eb` robot+tap · gbm · global — FAILS GATES
+
+- validation 1%: 1367/1514 caught [0.887, 0.9168] · 12/3286 flagged [0.0021, 0.0064]; 5%: 1373/1514 caught [0.8912, 0.9205] · 221/3286 flagged [0.0592, 0.0763]; AUC 0.9547
+- validation types: dropped 122/122, half_seated 120/120, heldout:foreign_object 133/133, heldout:key_rotated 165/165, heldout:premature_release 152/152, heldout:retract_snag 157/157, heldout:wedged 156/156, heldout:wrong_hole 0/147, jammed 108/108, misaligned 138/138, slip 116/116
+- escapes after retry + second check (validation, 1% point): 30.6–315.4 per 1,000 (147–1514 of 4800); no checker 315.4
+- shuffled labels: AUC 0.4992, caught 13/1798 [0.0042, 0.0123]
+- too-good flags: none
+
+| gate | pass | detail |
+|---|---|---|
+| 1_false_alarms_under_1pct | PASS | 12/3286 flagged, Wilson [0.0021, 0.0064] |
+| 2_no_type_with_50plus_failures_drops | **FAIL** | val:heldout:wrong_hole 68->0/147 |
+| 3_small_types_not_decided | PASS | no small types |
+| 4_wilson_cis_present | PASS | catch [0.887, 0.9168], fa [0.0021, 0.0064] |
+| 5_shuffled_label_leak_test | PASS | row null (n=50): AUC 0.5002±0.0095 (within-fold 0.5005), catch-FA -0.0001, real AUC p=0.0196 | group null (n=50): AUC 0.4987±0.0085 (within-fold 0.4991), catch-FA -0.0001, real AUC p=0.0196 |
+| 6_split_hygiene | PASS | {'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.6023} |
+| 7_operator_retry_leak_control | PASS | n/a (no operator retries in this dataset) |
+| 8_beats_incumbent | **FAIL** | 1367 vs incumbent 1424 |
+
+### Validated `fe5d7bf9f47d2d7d` robot+tap · gbm · per_type — FAILS GATES
+
+- validation 1%: 1368/1514 caught [0.8877, 0.9174] · 23/3286 flagged [0.0047, 0.0105]; 5%: 1380/1514 caught [0.8961, 0.9248] · 236/3286 flagged [0.0635, 0.0812]; AUC 0.9547
+- validation types: dropped 122/122, half_seated 120/120, heldout:foreign_object 133/133, heldout:key_rotated 165/165, heldout:premature_release 152/152, heldout:retract_snag 157/157, heldout:wedged 156/156, heldout:wrong_hole 1/147, jammed 108/108, misaligned 138/138, slip 116/116
+- escapes after retry + second check (validation, 1% point): 30.4–315.4 per 1,000 (146–1514 of 4800); no checker 315.4
+- shuffled labels: AUC 0.4992, caught 10/1798 [0.003, 0.0102]
+- too-good flags: none
+
+| gate | pass | detail |
+|---|---|---|
+| 1_false_alarms_under_1pct | PASS | 23/3286 flagged, Wilson [0.0047, 0.0105] |
+| 2_no_type_with_50plus_failures_drops | **FAIL** | val:heldout:wrong_hole 68->1/147 |
+| 3_small_types_not_decided | PASS | no small types |
+| 4_wilson_cis_present | PASS | catch [0.8877, 0.9174], fa [0.0047, 0.0105] |
+| 5_shuffled_label_leak_test | PASS | row null (n=50): AUC 0.5002±0.0095 (within-fold 0.5005), catch-FA -0.0003, real AUC p=0.0196 | group null (n=50): AUC 0.4987±0.0085 (within-fold 0.4991), catch-FA -0.0002, real AUC p=0.0196 |
+| 6_split_hygiene | PASS | {'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.6023} |
+| 7_operator_retry_leak_control | PASS | n/a (no operator retries in this dataset) |
+| 8_beats_incumbent | **FAIL** | 1368 vs incumbent 1424 |
+
+**Miss triage (search split, best config, 1% point):** 0 misses of 1798 failures; learnable from recorded signals 0; needs a missing signal 0. **Ceiling 1798/1798 (100.0%)**, at the union's cost of 199/7202 good flagged — learnable = caught out-of-fold at the 1% point by some robot-valid config in this batch (union of configs: an optimistic upper bound; the union's own false alarms are shown).
+
+
+## SIMULATION — sim:cam
+
+data sha `99cdc2fdc09454f7` · split sha `bffa498ab53ef4ef` · 4 configs · validation looks 3/3 (+ incumbent)
+
+**Incumbent** (judge-approved) `6fc294b05b6183ad` robot · gbm · global
+
+- search: 1374/1798 caught [0.744, 0.7832] · 67/7202 flagged [0.0073, 0.0118]
+- validation: 932/1514 caught [0.5908, 0.6398] · 32/3286 flagged [0.0069, 0.0137]
+- validation types: dropped 122/122, half_seated 73/120, heldout:foreign_object 66/133, heldout:key_rotated 165/165, heldout:premature_release 80/152, heldout:retract_snag 0/157, heldout:wedged 130/156, heldout:wrong_hole 1/147, jammed 108/108, misaligned 138/138, slip 49/116
+- escapes (validation, 1% point): 121.2–315.4 per 1,000 (582–1514 of 4800); no checker 315.4
+
+| rank | config | sha | search 1% point | AUC | tags |
+|---|---|---|---|---|---|
+| 1 | robot+cam · gbm · per_type | `7e5cfd498ebe78fd` | 1716/1798 caught [0.9437, 0.9631] · 65/7202 flagged [0.0071, 0.0115] | 0.9955 | sensor |
+| 2 | robot+cam · gbm · global | `05147c66a084b766` | 1712/1798 caught [0.9413, 0.9611] · 64/7202 flagged [0.007, 0.0113] | 0.9955 | sensor |
+| 3 | robot+cam · logreg · per_type | `45a43198e0e0d796` | 1706/1798 caught [0.9377, 0.9581] · 67/7202 flagged [0.0073, 0.0118] | 0.9953 | sensor |
+| 4 | robot · gbm · global | `6fc294b05b6183ad` | 1374/1798 caught [0.744, 0.7832] · 67/7202 flagged [0.0073, 0.0118] | 0.9592 | - |
+
+### Validated `7e5cfd498ebe78fd` robot+cam · gbm · per_type — FAILS GATES
+
+- validation 1%: 1270/1514 caught [0.8195, 0.8565] · 32/3286 flagged [0.0069, 0.0137]; 5%: 1323/1514 caught [0.8562, 0.8896] · 227/3286 flagged [0.0609, 0.0783]; AUC 0.9407
+- validation types: dropped 122/122, half_seated 107/120, heldout:foreign_object 98/133, heldout:key_rotated 165/165, heldout:premature_release 142/152, heldout:retract_snag 134/157, heldout:wedged 148/156, heldout:wrong_hole 0/147, jammed 108/108, misaligned 138/138, slip 108/116
+- escapes after retry + second check (validation, 1% point): 50.8–315.4 per 1,000 (244–1514 of 4800); no checker 315.4
+- shuffled labels: AUC 0.4989, caught 13/1798 [0.0042, 0.0123]
+- too-good flags: none
+
+| gate | pass | detail |
+|---|---|---|
+| 1_false_alarms_under_1pct | PASS | 32/3286 flagged, Wilson [0.0069, 0.0137] |
+| 2_no_type_with_50plus_failures_drops | **FAIL** | val:heldout:wrong_hole 1->0/147; search:misaligned 350->349/350 |
+| 3_small_types_not_decided | PASS | no small types |
+| 4_wilson_cis_present | PASS | catch [0.8195, 0.8565], fa [0.0069, 0.0137] |
+| 5_shuffled_label_leak_test | PASS | row null (n=50): AUC 0.5002±0.0079 (within-fold 0.5005), catch-FA -0.0004, real AUC p=0.0196 | group null (n=50): AUC 0.4996±0.0077 (within-fold 0.4999), catch-FA 0.0001, real AUC p=0.0196 |
+| 6_split_hygiene | PASS | {'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.6023} |
+| 7_operator_retry_leak_control | PASS | n/a (no operator retries in this dataset) |
+| 8_beats_incumbent | PASS | 1270 vs incumbent 932 |
+
+### Validated `05147c66a084b766` robot+cam · gbm · global — FAILS GATES
+
+- validation 1%: 1272/1514 caught [0.8208, 0.8578] · 32/3286 flagged [0.0069, 0.0137]; 5%: 1329/1514 caught [0.8603, 0.8934] · 225/3286 flagged [0.0603, 0.0776]; AUC 0.9407
+- validation types: dropped 122/122, half_seated 108/120, heldout:foreign_object 100/133, heldout:key_rotated 165/165, heldout:premature_release 138/152, heldout:retract_snag 136/157, heldout:wedged 149/156, heldout:wrong_hole 0/147, jammed 108/108, misaligned 138/138, slip 108/116
+- escapes after retry + second check (validation, 1% point): 50.4–315.4 per 1,000 (242–1514 of 4800); no checker 315.4
+- shuffled labels: AUC 0.4989, caught 13/1798 [0.0042, 0.0123]
+- too-good flags: none
+
+| gate | pass | detail |
+|---|---|---|
+| 1_false_alarms_under_1pct | PASS | 32/3286 flagged, Wilson [0.0069, 0.0137] |
+| 2_no_type_with_50plus_failures_drops | **FAIL** | val:heldout:wrong_hole 1->0/147 |
+| 3_small_types_not_decided | PASS | no small types |
+| 4_wilson_cis_present | PASS | catch [0.8208, 0.8578], fa [0.0069, 0.0137] |
+| 5_shuffled_label_leak_test | PASS | row null (n=50): AUC 0.5002±0.0079 (within-fold 0.5005), catch-FA -0.0002, real AUC p=0.0196 | group null (n=50): AUC 0.4996±0.0077 (within-fold 0.4999), catch-FA 0.0003, real AUC p=0.0196 |
+| 6_split_hygiene | PASS | {'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.6023} |
+| 7_operator_retry_leak_control | PASS | n/a (no operator retries in this dataset) |
+| 8_beats_incumbent | PASS | 1272 vs incumbent 932 |
+
+### Validated `45a43198e0e0d796` robot+cam · logreg · per_type — FAILS GATES
+
+- validation 1%: 1319/1514 caught [0.8534, 0.8871] · 37/3286 flagged [0.0082, 0.0155]; 5%: 1387/1514 caught [0.9011, 0.929] · 167/3286 flagged [0.0438, 0.0589]; AUC 0.9559
+- validation types: dropped 122/122, half_seated 105/120, heldout:foreign_object 98/133, heldout:key_rotated 153/165, heldout:premature_release 130/152, heldout:retract_snag 131/157, heldout:wedged 147/156, heldout:wrong_hole 81/147, jammed 108/108, misaligned 137/138, slip 107/116
+- escapes after retry + second check (validation, 1% point): 40.6–315.4 per 1,000 (195–1514 of 4800); no checker 315.4
+- shuffled labels: AUC 0.5127, caught 16/1798 [0.0055, 0.0144]
+- too-good flags: none
+
+| gate | pass | detail |
+|---|---|---|
+| 1_false_alarms_under_1pct | **FAIL** | 37/3286 flagged, Wilson [0.0082, 0.0155] |
+| 2_no_type_with_50plus_failures_drops | **FAIL** | val:heldout:key_rotated 165->153/165; val:misaligned 138->137/138; search:jammed 366->362/366 |
+| 3_small_types_not_decided | PASS | no small types |
+| 4_wilson_cis_present | PASS | catch [0.8534, 0.8871], fa [0.0082, 0.0155] |
+| 5_shuffled_label_leak_test | PASS | row null (n=50): AUC 0.4998±0.0092 (within-fold 0.5), catch-FA 0.0008, real AUC p=0.0196 | group null (n=50): AUC 0.4996±0.0098 (within-fold 0.4998), catch-FA -0.0002, real AUC p=0.0196 |
+| 6_split_hygiene | PASS | {'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.6023} |
+| 7_operator_retry_leak_control | PASS | n/a (no operator retries in this dataset) |
+| 8_beats_incumbent | PASS | 1319 vs incumbent 932 |
+
+**Miss triage (search split, best config, 1% point):** 82 misses of 1798 failures; learnable from recorded signals 29; needs a missing signal 53. **Ceiling 1745/1798 (97.0%)**, at the union's cost of 178/7202 good flagged — learnable = caught out-of-fold at the 1% point by some robot-valid config in this batch (union of configs: an optimistic upper bound; the union's own false alarms are shown).
+
+- SIMULATION half_seated: no sensor in this batch separates it: 28
+- SIMULATION slip: no sensor in this batch separates it: 25
+
+## SIMULATION — sim:tapcam
+
+data sha `99cdc2fdc09454f7` · split sha `bffa498ab53ef4ef` · 3 configs · validation looks 2/3 (+ incumbent)
+
+**Incumbent** (judge-approved) `8cc842684ff83d63` tap+cam · gbm · global
+
+- search: 1798/1798 caught [0.9979, 1.0] · 69/7202 flagged [0.0076, 0.0121]
+- validation: 1368/1514 caught [0.8877, 0.9174] · 18/3286 flagged [0.0035, 0.0086]
+- validation types: dropped 122/122, half_seated 120/120, heldout:foreign_object 133/133, heldout:key_rotated 165/165, heldout:premature_release 152/152, heldout:retract_snag 157/157, heldout:wedged 156/156, heldout:wrong_hole 1/147, jammed 108/108, misaligned 138/138, slip 116/116
+- escapes (validation, 1% point): 30.4–315.4 per 1,000 (146–1514 of 4800); no checker 315.4
+
+| rank | config | sha | search 1% point | AUC | tags |
+|---|---|---|---|---|---|
+| 1 | robot+tap+cam · gbm · global | `c92a4eef629dfb46` | 1798/1798 caught [0.9979, 1.0] · 64/7202 flagged [0.007, 0.0113] | 1.0 | sensor |
+| 2 | robot+tap+cam · gbm · per_type | `08dacbd5b682c3a7` | 1798/1798 caught [0.9979, 1.0] · 71/7202 flagged [0.0078, 0.0124] | 1.0 | sensor |
+| 3 | tap+cam · gbm · global | `8cc842684ff83d63` | 1798/1798 caught [0.9979, 1.0] · 69/7202 flagged [0.0076, 0.0121] | 1.0 | sensor |
+
+### Validated `c92a4eef629dfb46` robot+tap+cam · gbm · global — FAILS GATES
+
+- validation 1%: 1367/1514 caught [0.887, 0.9168] · 19/3286 flagged [0.0037, 0.009]; 5%: 1368/1514 caught [0.8877, 0.9174] · 79/3286 flagged [0.0193, 0.0299]; AUC 0.9474
+- validation types: dropped 122/122, half_seated 120/120, heldout:foreign_object 133/133, heldout:key_rotated 165/165, heldout:premature_release 152/152, heldout:retract_snag 157/157, heldout:wedged 156/156, heldout:wrong_hole 0/147, jammed 108/108, misaligned 138/138, slip 116/116
+- escapes after retry + second check (validation, 1% point): 30.6–315.4 per 1,000 (147–1514 of 4800); no checker 315.4
+- shuffled labels: AUC 0.4965, caught 11/1798 [0.0034, 0.0109]
+- too-good flags: none
+
+| gate | pass | detail |
+|---|---|---|
+| 1_false_alarms_under_1pct | PASS | 19/3286 flagged, Wilson [0.0037, 0.009] |
+| 2_no_type_with_50plus_failures_drops | **FAIL** | val:heldout:wrong_hole 1->0/147 |
+| 3_small_types_not_decided | PASS | no small types |
+| 4_wilson_cis_present | PASS | catch [0.887, 0.9168], fa [0.0037, 0.009] |
+| 5_shuffled_label_leak_test | PASS | row null (n=50): AUC 0.5004±0.01 (within-fold 0.5007), catch-FA 0.0007, real AUC p=0.0196 | group null (n=50): AUC 0.4986±0.0088 (within-fold 0.4989), catch-FA -0.0002, real AUC p=0.0196 |
+| 6_split_hygiene | PASS | {'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.6023} |
+| 7_operator_retry_leak_control | PASS | n/a (no operator retries in this dataset) |
+| 8_beats_incumbent | **FAIL** | 1367 vs incumbent 1368 |
+
+### Validated `08dacbd5b682c3a7` robot+tap+cam · gbm · per_type — FAILS GATES
+
+- validation 1%: 1366/1514 caught [0.8863, 0.9162] · 11/3286 flagged [0.0019, 0.006]; 5%: 1368/1514 caught [0.8877, 0.9174] · 64/3286 flagged [0.0153, 0.0248]; AUC 0.9474
+- validation types: dropped 122/122, half_seated 120/120, heldout:foreign_object 132/133, heldout:key_rotated 165/165, heldout:premature_release 152/152, heldout:retract_snag 157/157, heldout:wedged 156/156, heldout:wrong_hole 0/147, jammed 108/108, misaligned 138/138, slip 116/116
+- escapes after retry + second check (validation, 1% point): 30.8–315.4 per 1,000 (148–1514 of 4800); no checker 315.4
+- shuffled labels: AUC 0.4965, caught 11/1798 [0.0034, 0.0109]
+- too-good flags: none
+
+| gate | pass | detail |
+|---|---|---|
+| 1_false_alarms_under_1pct | PASS | 11/3286 flagged, Wilson [0.0019, 0.006] |
+| 2_no_type_with_50plus_failures_drops | **FAIL** | val:heldout:foreign_object 133->132/133; val:heldout:wrong_hole 1->0/147 |
+| 3_small_types_not_decided | PASS | no small types |
+| 4_wilson_cis_present | PASS | catch [0.8863, 0.9162], fa [0.0019, 0.006] |
+| 5_shuffled_label_leak_test | PASS | row null (n=50): AUC 0.5004±0.01 (within-fold 0.5007), catch-FA 0.0005, real AUC p=0.0196 | group null (n=50): AUC 0.4986±0.0088 (within-fold 0.4989), catch-FA -0.0004, real AUC p=0.0196 |
+| 6_split_hygiene | PASS | {'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True, 'adjacent_group_label_auc_within_0.30_0.70': True, 'adjacent_group_label_auc': 0.6023} |
+| 7_operator_retry_leak_control | PASS | n/a (no operator retries in this dataset) |
+| 8_beats_incumbent | **FAIL** | 1366 vs incumbent 1368 |
+
+**Miss triage (search split, best config, 1% point):** 0 misses of 1798 failures; learnable from recorded signals 0; needs a missing signal 0. **Ceiling 1798/1798 (100.0%)**, at the union's cost of 109/7202 good flagged — learnable = caught out-of-fold at the 1% point by some robot-valid config in this batch (union of configs: an optimistic upper bound; the union's own false alarms are shown).
+

@@ -1,0 +1,53 @@
+{
+ "dataset": "droid:RPL",
+ "config_sha": "d437c7b616d2534c",
+ "config": {
+  "features": [
+   "x"
+  ],
+  "model": "logreg",
+  "cut": "global"
+ },
+ "t_pass": 0.019107845339462415,
+ "t_fail": 0.9906443113475659,
+ "q": 0.01,
+ "sealed_sha256": "21d3c2166d8a62d4fd7718db590892e6fc82f9c89b99f427d737a4e0263a97db",
+ "sealed_rows": 44,
+ "sealed_failures": 17,
+ "sealed_good": 27,
+ "failures_let_through_as_good": [
+  0,
+  17,
+  [
+   0.0,
+   0.1843
+  ]
+ ],
+ "decided": [
+  11,
+  44,
+  [
+   0.1457,
+   0.3944
+  ]
+ ],
+ "correct_among_decided": [
+  11,
+  11,
+  [
+   0.7412,
+   1.0
+  ]
+ ],
+ "goods_rejected": [
+  0,
+  27
+ ],
+ "sent_to_person": 33,
+ "validation_scores_reproduced": true,
+ "git": [
+  "9e71c3e1d0e15a554426e72fa18b0bbceda3d128",
+  true
+ ],
+ "t": "Thu Dec 10 21:56:05 2026"
+}

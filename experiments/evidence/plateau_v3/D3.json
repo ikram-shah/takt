@@ -1,0 +1,173 @@
+{
+ "REASSEMBLE non-exam": {
+  "1%": {
+   "caught": 354,
+   "n_fail": 474,
+   "flagged": 39,
+   "n_good": 4112
+  },
+  "5%": {
+   "caught": 412,
+   "n_fail": 474,
+   "flagged": 262,
+   "n_good": 4112
+  },
+  "unseen": {
+   "1%": {
+    "pick": "51/94",
+    "insert": "10/239",
+    "remove": "70/121",
+    "place": "0/19"
+   },
+   "5%": {
+    "pick": "56/94",
+    "insert": "17/239",
+    "remove": "93/121",
+    "place": "2/19"
+   }
+  },
+  "unseen_caught": {
+   "1%": 131,
+   "5%": 168
+  },
+  "known_by_type": {
+   "1%": {
+    "insert": 149,
+    "other": 0,
+    "pick": 87,
+    "place": 4,
+    "remove": 114
+   },
+   "5%": {
+    "insert": 197,
+    "other": 0,
+    "pick": 92,
+    "place": 7,
+    "remove": 116
+   }
+  },
+  "type_n": {
+   "insert": 239,
+   "other": 1,
+   "pick": 94,
+   "place": 19,
+   "remove": 121
+  },
+  "not_retried_failures": {
+   "1%": "109/132",
+   "5%": "116/132"
+  }
+ },
+ "DROID CLVR": {
+  "1%": {
+   "caught": 131,
+   "n_fail": 433,
+   "flagged": 1,
+   "n_good": 433
+  },
+  "5%": {
+   "caught": 203,
+   "n_fail": 433,
+   "flagged": 10,
+   "n_good": 433
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID GuptaLab": {
+  "1%": {
+   "caught": 82,
+   "n_fail": 186,
+   "flagged": 56,
+   "n_good": 188
+  },
+  "5%": {
+   "caught": 95,
+   "n_fail": 186,
+   "flagged": 62,
+   "n_good": 188
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID IRIS": {
+  "1%": {
+   "caught": 56,
+   "n_fail": 217,
+   "flagged": 1,
+   "n_good": 216
+  },
+  "5%": {
+   "caught": 134,
+   "n_fail": 217,
+   "flagged": 11,
+   "n_good": 216
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID PennPAL": {
+  "1%": {
+   "caught": 28,
+   "n_fail": 103,
+   "flagged": 1,
+   "n_good": 103
+  },
+  "5%": {
+   "caught": 47,
+   "n_fail": 103,
+   "flagged": 2,
+   "n_good": 103
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID RAIL": {
+  "1%": {
+   "caught": 794,
+   "n_fail": 2959,
+   "flagged": 6,
+   "n_good": 1002
+  },
+  "5%": {
+   "caught": 1679,
+   "n_fail": 2959,
+   "flagged": 36,
+   "n_good": 1002
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID RPL": {
+  "1%": {
+   "caught": 173,
+   "n_fail": 581,
+   "flagged": 12,
+   "n_good": 595
+  },
+  "5%": {
+   "caught": 275,
+   "n_fail": 581,
+   "flagged": 18,
+   "n_good": 595
+  },
+  "known_by_type": null,
+  "type_n": null
+ },
+ "DROID TRI": {
+  "1%": {
+   "caught": 323,
+   "n_fail": 1756,
+   "flagged": 5,
+   "n_good": 1000
+  },
+  "5%": {
+   "caught": 819,
+   "n_fail": 1756,
+   "flagged": 30,
+   "n_good": 1000
+  },
+  "known_by_type": null,
+  "type_n": null
+ }
+}

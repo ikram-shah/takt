@@ -1,0 +1,16 @@
+{
+  "cmd": [
+    ".venv/bin/lerobot-eval",
+    "--policy.path=lerobot/act_aloha_sim_insertion_human",
+    "--env.type=aloha",
+    "--env.task=AlohaInsertion-v0",
+    "--eval.n_episodes=50",
+    "--eval.batch_size=1",
+    "--policy.device=mps",
+    "--output_dir=runs/eval_insertion"
+  ],
+  "returncode": 0,
+  "wall_s": 305.51844000816345,
+  "peak_tree_rss_mb": 1609.796875,
+  "procs_at_peak": 2
+}

@@ -1,0 +1,51 @@
+{
+ "hypothesis": "Early and place failures leave the gripper still moving after the step ends (fingers closing on nothing after a missed pick, opening or slipping after a bad place). The change in gripper position in the 1 s after the step is not in r2 (r3's end-state inputs had the post-step gripper MEAN, learned inside the model, and drifted).",
+ "change": "R: add a non-learned layer P = |robust z| of the post-step gripper position change vs good runs of the same verb (experiments/probes/p_layer.py), max-fused with L. H unchanged. POST-EXAM round r7 (= r6's change, re-judged under the per-dataset rule): reported separately from the sealed exam.",
+ "R": {
+  "model": {
+   "fuse": [
+    {
+     "groups": [
+      "ft",
+      "grip"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    },
+    {
+     "groups": [
+      "jointvel",
+      "joint"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    }
+   ]
+  },
+  "layers": [
+   [
+    "L",
+    1.0
+   ],
+   [
+    "P",
+    1.0
+   ]
+  ]
+ },
+ "H": {
+  "model": "indomain",
+  "groups": [
+   "ft",
+   "joint"
+  ]
+ },
+ "rule": "per_dataset",
+ "reset_streak": true
+}

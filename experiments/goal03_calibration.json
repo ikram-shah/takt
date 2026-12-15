@@ -1,0 +1,114 @@
+{
+ "bin-picking-v3": {
+  "budgets": {
+   "finish": 508
+  },
+  "calibration_seeds": "800000..800039",
+  "episodes": 40,
+  "median_success_len": 115.0,
+  "segments": [
+   "finish"
+  ],
+  "successes": 26
+ },
+ "box-close-v3": {
+  "budgets": {
+   "finish": 233,
+   "grasp": 51,
+   "reach": 50
+  },
+  "calibration_seeds": "800000..800039",
+  "episodes": 40,
+  "median_success_len": 99.0,
+  "segments": [
+   "grasp",
+   "reach",
+   "finish"
+  ],
+  "successes": 19
+ },
+ "coffee-push-v3": {
+  "budgets": {
+   "finish": 75,
+   "reach": 91
+  },
+  "calibration_seeds": "800000..800039",
+  "episodes": 40,
+  "median_success_len": 54.0,
+  "segments": [
+   "reach",
+   "finish"
+  ],
+  "successes": 21
+ },
+ "disassemble-v3": {
+  "budgets": {
+   "finish": 462,
+   "reach": 51
+  },
+  "calibration_seeds": "800000..800039",
+  "episodes": 40,
+  "median_success_len": 151.0,
+  "segments": [
+   "reach",
+   "finish"
+  ],
+  "successes": 19
+ },
+ "drawer-open-v3": {
+  "budgets": {
+   "finish": 152,
+   "grasp": 51
+  },
+  "calibration_seeds": "800000..800039",
+  "episodes": 40,
+  "median_success_len": 95.5,
+  "segments": [
+   "grasp",
+   "finish"
+  ],
+  "successes": 28
+ },
+ "peg-insert-side-v3": {
+  "budgets": {
+   "finish": 130,
+   "reach": 99
+  },
+  "calibration_seeds": "800000..800039",
+  "episodes": 40,
+  "median_success_len": 80.0,
+  "segments": [
+   "reach",
+   "finish"
+  ],
+  "successes": 11
+ },
+ "pick-place-v3": {
+  "budgets": {
+   "finish": 69,
+   "grasp": 64,
+   "reach": 78
+  },
+  "calibration_seeds": "800000..800039",
+  "episodes": 40,
+  "median_success_len": 55.0,
+  "segments": [
+   "reach",
+   "grasp",
+   "finish"
+  ],
+  "successes": 5
+ },
+ "plate-slide-v3": {
+  "budgets": {
+   "finish": 164
+  },
+  "calibration_seeds": "800000..800039",
+  "episodes": 40,
+  "median_success_len": 71.0,
+  "segments": [
+   "finish"
+  ],
+  "successes": 23
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "round": "s2",
+ "cfg": {
+  "feats": "rich",
+  "novelty": true,
+  "hypothesis": "s1 + max-percentile fusion with a good-runs-only novelty score (mean of top-5 robust |z| vs good training cycles)"
+ },
+ "cv_0.01": {
+  "caught": 7969,
+  "n_fail": 8000,
+  "catch_ci": [
+   0.994625,
+   0.9975
+  ],
+  "flagged": 312,
+  "n_good": 32000,
+  "fa_ci": [
+   0.00871875,
+   0.01084375
+  ],
+  "by_mode": {
+   "dropped": "2666/2666",
+   "half_seated": "2636/2667",
+   "misaligned": "2667/2667"
+  },
+  "by_noise": {
+   "low": "3939/3947",
+   "mid": "4030/4053"
+  }
+ },
+ "cv_0.05": {
+  "caught": 7995,
+  "n_fail": 8000,
+  "catch_ci": [
+   0.998875,
+   0.999875
+  ],
+  "flagged": 1531,
+  "n_good": 32000,
+  "fa_ci": [
+   0.04540625,
+   0.050220312499999996
+  ],
+  "by_mode": {
+   "dropped": "2666/2666",
+   "half_seated": "2662/2667",
+   "misaligned": "2667/2667"
+  },
+  "by_noise": {
+   "low": "3946/3947",
+   "mid": "4049/4053"
+  }
+ },
+ "leave_one_type_out": {
+  "dropped": {
+   "0.01": "2156/2666",
+   "0.05": "2323/2666"
+  },
+  "half_seated": {
+   "0.01": "1610/2667",
+   "0.05": "1683/2667"
+  },
+  "misaligned": {
+   "0.01": "2667/2667",
+   "0.05": "2667/2667"
+  }
+ },
+ "secs": 421
+}

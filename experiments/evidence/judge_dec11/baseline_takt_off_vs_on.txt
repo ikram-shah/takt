@@ -1,0 +1,10 @@
+ok   clean           without Takt: 0 problem(s) through · with Takt: 0
+ok   missed-then-ok  without Takt: 1 problem(s) through · with Takt: 0
+ok   retry-storm     without Takt: 3 problem(s) through · with Takt: 0
+ok   out-of-time     without Takt: 1 problem(s) through · with Takt: 0
+ok   hung-policy     without Takt: 1 problem(s) through · with Takt: 0
+ok   stale-sensor    without Takt: 1 problem(s) through · with Takt: 0
+ok   duplicate-id    without Takt: 1 problem(s) through · with Takt: 0
+ok   unsure          without Takt: 1 problem(s) through · with Takt: 0
+ok   ai-release      without Takt: 2 problem(s) through · with Takt: 0
+total without Takt: 11; scenarios where Takt let one through: 0

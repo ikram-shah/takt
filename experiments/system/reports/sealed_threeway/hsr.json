@@ -1,0 +1,53 @@
+{
+ "dataset": "hsr",
+ "config_sha": "d8ae9b7784b7362b",
+ "config": {
+  "features": [
+   "ftj"
+  ],
+  "model": "logreg",
+  "cut": "global"
+ },
+ "t_pass": 0.01580348901808543,
+ "t_fail": 0.9151155892293228,
+ "q": 0.01,
+ "sealed_sha256": "c675e138c443422a30d2d37b782dcecd2b1a55726f642d6fc7e02bed2f7713f9",
+ "sealed_rows": 89,
+ "sealed_failures": 65,
+ "sealed_good": 24,
+ "failures_let_through_as_good": [
+  2,
+  65,
+  [
+   0.0085,
+   0.1054
+  ]
+ ],
+ "decided": [
+  50,
+  89,
+  [
+   0.4583,
+   0.6602
+  ]
+ ],
+ "correct_among_decided": [
+  46,
+  50,
+  [
+   0.8116,
+   0.9685
+  ]
+ ],
+ "goods_rejected": [
+  2,
+  24
+ ],
+ "sent_to_person": 39,
+ "validation_scores_reproduced": true,
+ "git": [
+  "9e71c3e1d0e15a554426e72fa18b0bbceda3d128",
+  false
+ ],
+ "t": "Thu Dec 10 21:55:51 2026"
+}

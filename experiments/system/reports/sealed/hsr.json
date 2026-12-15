@@ -1,0 +1,77 @@
+{
+ "dataset": "hsr",
+ "label": "REAL (held out from this system; earlier project rounds saw these recordings)",
+ "config": {
+  "features": [
+   "ftj"
+  ],
+  "model": "logreg",
+  "cut": "global"
+ },
+ "config_sha": "d8ae9b7784b7362b",
+ "sealed_key": "hsr",
+ "sealed_sha": "c675e138c443422a30d2d37b782dcecd2b1a55726f642d6fc7e02bed2f7713f9",
+ "trained_rows": 356,
+ "heldout_rows_excluded": 0,
+ "git": [
+  "4d2a6db36f144662be5e317d853a6a81feeabfd5",
+  true
+ ],
+ "approval": "runs/system/approvals/b01r__hsr__d8ae9b7784b7362b.json",
+ "1%": {
+  "caught": 40,
+  "n_fail": 65,
+  "flagged": 1,
+  "n_good": 24,
+  "catch_ci": [
+   0.4938,
+   0.7241
+  ],
+  "fa_ci": [
+   0.0074,
+   0.2024
+  ],
+  "by_type": {
+   "drop": [
+    7,
+    21
+   ],
+   "no approach": [
+    20,
+    24
+   ],
+   "no grasp/release": [
+    13,
+    20
+   ]
+  }
+ },
+ "5%": {
+  "caught": 41,
+  "n_fail": 65,
+  "flagged": 1,
+  "n_good": 24,
+  "catch_ci": [
+   0.5092,
+   0.7377
+  ],
+  "fa_ci": [
+   0.0074,
+   0.2024
+  ],
+  "by_type": {
+   "drop": [
+    7,
+    21
+   ],
+   "no approach": [
+    21,
+    24
+   ],
+   "no grasp/release": [
+    13,
+    20
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+2026-12-12T18:59:27Z start 8a secure images
+2026-12-12T18:59:27Z policy secure-aarch64.secpol: 0 errors, 1 warning
+2026-12-12T18:59:27Z policy secure-x86_64.secpol: 0 errors, 1 warning
+2026-12-12T18:59:57Z x86_64 boot proof: policy md5 f4b91f285b97dc00e555e02997e45b23 matches
+2026-12-12T18:59:57Z aarch64le boot proof: policy md5 87f7b655bb25e7262379591125780e3b matches
+2026-12-12T19:01:01Z x86_64 suite: 169 PASS, 0 FAIL lines; ## exit codes: unit=0 integration=0 mac_bridge_failures=0 py_client=0 plugin=0 prio_control=0
+2026-12-12T19:01:02Z aarch64le suite: 169 PASS, 0 FAIL lines; ## exit codes: unit=0 integration=0 mac_bridge_failures=0 py_client=0 plugin=0 prio_control=0
+2026-12-12T19:01:11Z x86_64 matrix: 62 rows
+2026-12-12T19:01:14Z aarch64le matrix: 62 rows
+2026-12-12T19:01:14Z ALL DONE

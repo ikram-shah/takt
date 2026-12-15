@@ -1,0 +1,44 @@
+{
+ "hypothesis": "Handover misses are mostly robot->human drops (1/58) and failed human->robot grasps (13/57); a REASSEMBLE-trained model has never seen a handover. An in-domain model trained on HSR's labelled trials (inside the CV folds) will learn these force signatures.",
+ "change": "H: model = in-domain HistGBM on HSR F/T stats + task + duration, trained per CV fold; same per-robot calibration. R unchanged.",
+ "R": {
+  "model": {
+   "fuse": [
+    {
+     "groups": [
+      "ft",
+      "grip"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    },
+    {
+     "groups": [
+      "jointvel",
+      "joint"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    }
+   ]
+  },
+  "layers": [
+   [
+    "L",
+    1.0
+   ]
+  ]
+ },
+ "H": {
+  "model": "indomain",
+  "groups": [
+   "ft"
+  ]
+ }
+}

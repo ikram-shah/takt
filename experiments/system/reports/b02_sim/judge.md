@@ -1,0 +1,28 @@
+# Judge verdict — b02_sim (read-only judge subagent; saved verbatim by the builder)
+
+VERDICT sim:none: QUERY  — no candidate passes: 7a89cb1bed8a175b fails FA at 34/3286 (1.03%) plus type drops, and loses on catch, 926 vs 932. 751bf2c1e08fa575 (705/1514) and a0a018309b2f92f8 (706/1514) drop most types. The baseline 6fc294b05b6183ad passes every gate (932/1514, 32/3286), so it could be the first incumbent, but its validation result file has no data/split/git/gates provenance.
+VERDICT sim:tap: QUERY  — 2555c35fd8647420 passes every gate on my recomputed counts (1424/1514 [0.9275,0.9514], 23/3286 [0.0047,0.0105], wrong_hole 68/147 vs 1/147, shuffled AUC 0.5153), so it would be the keep. fe5d7bf9f47d2d7d also passes (1368/1514, 23/3286), but its search FA is 105/7202 = 1.46%. Held as QUERY: validation results have no provenance, and the sim:tap search runs were recorded at 5476b07 with a dirty tree, which is before runner/core/gates/data were committed (1afc3ef).
+VERDICT sim:cam: QUERY  — no candidate passes: 7e5cfd498ebe78fd and 05147c66a084b766 drop val heldout:wrong_hole 1->0/147, and 7e5c also drops search misaligned 350->349. 45a43198e0e0d796 fails FA at 37/3286 (1.13%) plus type drops. The baseline 6fc294b05b6183ad passes its gates (932/1514, 32/3286), but has the same provenance gap.
+VERDICT sim:tapcam: QUERY  — 8cc842684ff83d63 (tap+cam, gbm, global) passes every gate (1368/1514 [0.8877,0.9174], 18/3286 [0.0035,0.0086], shuffled AUC 0.5058), so it would be the keep. c92a4eef629dfb46 and 08dacbd5b682c3a7 fail on wrong_hole 1->0/147. Same provenance gap.
+
+## Checks
+- Hashes: gates.py SHA-256 4cfb0b41...7706 = report gates_sha. sim.npz SHA-256 99cdc2fd...25d0 = data_sha in the report and in all 51 search JSONs. sim.json SHA-256 bffa498a...c760 = split_sha. Per-split group hashes in sim.json verify.
+- Counts, recomputed from val/*.npz (rows, f1, f5) and search/*.npz (rows, f1) against the cache y/ftype with core.counts/core.wilson: caught/n_fail, flagged/n_good, by_type and the Wilson CIs match the report exactly. That covers the incumbent and all 12 validated configs (1% and 5% points) and all 51 search JSONs. 0 mismatches. Shuffled CIs recompute; validation JSON shuffled blocks = report. REASSEMBLE not-retried counts: n/a (sim has no retries).
+- Rows: val rows = the 4800 validation-group rows; search rows = the 9000 search-group rows. Labels agree with ftype (success <-> y=0).
+- Gates: re-ran gates.evaluate on my counts (real=False). Pass/fail sets equal the report for every validated config and for each baseline (baseline all_pass True in all four datasets).
+- Split hygiene: search/validation/sealed are pairwise disjoint (450/240/240 groups). The cache holds 690 groups = search ∪ validation, 0 sealed. CV folds are group-disjoint in every search npz. Note: the split seed (31337) and fractions (~48/26/26 by group) come from the sim lab, not splits.make (seed 20261207, 60/20/20); the note in sim.json says so. Acceptable.
+- Held-out sim types: 0 heldout:* rows and 0 H* groups in search. Validation has 910 held-out failures across 6 types. The report is labelled SIMULATION.
+- Looks: looks.jsonl has exactly 3 non-incumbent looks per dataset, plus 1 incumbent look each. I accept treating each sensor setting as its own hardware question with its own budget, because the configs are disjoint. Caveat: that adds up to 12 non-incumbent looks on one shared 4800-row validation split, so tap vs tapcam vs cam must not be ranked against each other on validation. Leave that to sealed.
+- Provenance (FAILED, hence QUERY):
+  (a) None of the 16 val/*.json files carry data_sha, split_sha, git or gates_sha. runner.validate() never writes them, although DESIGN.md §7 requires them on every result file.
+  (b) The sim:none and sim:tap search JSONs record git 5476b07 with dirty=True. That commit holds only DESIGN.md and CONTRACT.md, so the git field does not pin the code that produced those results.
+  (c) The rest were recorded at 1afc3ef: sim:cam and tapcam candidates clean, the tap and cam baselines clean, the tapcam baseline dirty. The report says 890af40 dirty, committed 2 s before the report was written. So the batch spans three commits.
+  (d) The working tree still has an uncommitted core.py diff (a folds guard and the cria/ur5 triage strings). I checked it: it does not change any sim count.
+  Resolution: the builder confirms that core/runner/data/gates at 1afc3ef match the code that ran the 19:50–19:51 runs, and attaches the report-level provenance to the validation results. Then PASS 2555c35fd8647420 (sim:tap), 8cc842684ff83d63 (sim:tapcam) and baseline 6fc294b05b6183ad (sim:none, sim:cam).
+- Too good / suspicious, all explained:
+  - Search catch is 1798/1798 (AUC 1.0) for every tap config. That is by construction: sensors.py gives success seat=1.0 exactly and every seen failure seat ≤0.95 or absent, and tap Fz scales with protrusion. Not a leak: shuffled AUC 0.49–0.52 everywhere, and Wilson lower bounds ≤0.0077 against the 0.02 limit.
+  - Validation is below search for every validated sensor config (by ~6–12 points), never more than 10 points above. The gap is held-out types, mainly wrong_hole: seat=1.0 with a 2–5 mm lateral offset. GBM cannot extrapolate there; logreg partly does (68/147).
+  - Tap and cam are tagged "sensor", not reads_after_step. Both read the end state of the step being checked, so they are legitimate proposed hardware.
+- Fragility notes:
+  - Gate 2 on sim:tap, sim:cam and sim:tapcam is decided by the baseline's single wrong_hole catch (1/147, about its false-alarm rate). 8cc842684ff83d63 passes by tying it, 1 vs 1.
+  - The baseline FA is 32/3286 = 0.974%, Wilson upper 1.37%, so its gate-1 pass is marginal.

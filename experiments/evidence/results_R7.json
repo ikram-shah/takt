@@ -1,0 +1,34 @@
+{
+ "round": "R7",
+ "change": "logistic -> HistGBM (retry on calibrated threshold)",
+ "why": "GBM ranked best (AUROC .93) but its cut drifted",
+ "cfg": {
+  "model": "gbm",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ]
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.6421404682274248,
+  "lo": 0.5886287625418061,
+  "hi": 0.6956521739130435,
+  "fa": 0.07975222609368951,
+  "auroc": 0.9269380319221252
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.15719063545150502,
+  "lo": 0.11705685618729098,
+  "hi": 0.20066889632107024,
+  "fa": 0.06349206349206349,
+  "auroc": 0.6580704555253866
+ },
+ "latency_ms": 6.7225024995423155,
+ "kept": false,
+ "vs": "R2b",
+ "base": null,
+ "note": "duplicate of R4 (R5/R6 reverted, so the base was unchanged)"
+}

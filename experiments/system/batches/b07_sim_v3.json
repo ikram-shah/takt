@@ -1,0 +1,134 @@
+{
+ "name": "b07_sim_v3",
+ "procs": 2,
+ "validate_top": 3,
+ "note": "SIMULATION: re-check under gates v3 of exactly the configs b02r_sim validated plus its baseline (fixed configs, no new selection).",
+ "datasets": [
+  "sim:none",
+  "sim:tap",
+  "sim:cam",
+  "sim:tapcam"
+ ],
+ "baseline": {
+  "sim": {
+   "features": [
+    "robot"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  }
+ },
+ "grid": {
+  "sim:none": {
+   "configs": [
+    {
+     "features": [
+      "robot"
+     ],
+     "model": "gbm",
+     "cut": "per_type"
+    },
+    {
+     "features": [
+      "robot"
+     ],
+     "model": "logreg",
+     "cut": "per_type"
+    },
+    {
+     "features": [
+      "robot"
+     ],
+     "model": "logreg",
+     "cut": "global"
+    }
+   ]
+  },
+  "sim:tap": {
+   "configs": [
+    {
+     "features": [
+      "robot",
+      "tap"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "robot",
+      "tap"
+     ],
+     "model": "gbm",
+     "cut": "per_type"
+    },
+    {
+     "features": [
+      "robot",
+      "tap"
+     ],
+     "model": "logreg",
+     "cut": "global"
+    }
+   ]
+  },
+  "sim:cam": {
+   "configs": [
+    {
+     "features": [
+      "robot",
+      "cam"
+     ],
+     "model": "gbm",
+     "cut": "per_type"
+    },
+    {
+     "features": [
+      "robot",
+      "cam"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "robot",
+      "cam"
+     ],
+     "model": "logreg",
+     "cut": "per_type"
+    }
+   ]
+  },
+  "sim:tapcam": {
+   "configs": [
+    {
+     "features": [
+      "robot",
+      "tap",
+      "cam"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    },
+    {
+     "features": [
+      "robot",
+      "tap",
+      "cam"
+     ],
+     "model": "gbm",
+     "cut": "per_type"
+    },
+    {
+     "features": [
+      "tap",
+      "cam"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    }
+   ]
+  }
+ }
+}

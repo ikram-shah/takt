@@ -1,0 +1,12 @@
+{
+  "insertion": {
+    "grasp": 264,
+    "lift": 145,
+    "insert": 176
+  },
+  "transfer_cube": {
+    "grasp": 217,
+    "lift": 117,
+    "handover": 178
+  }
+}

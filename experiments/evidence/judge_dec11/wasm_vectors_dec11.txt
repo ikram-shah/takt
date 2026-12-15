@@ -1,0 +1,26 @@
+FAIL  clean
+   t=1200 result: expected COMMIT/verified, got COMMIT/worked
+FAIL  missed-then-ok
+   t=1300 result: expected RECOVER/retry_in_budget, got HOLD/unrecoverable
+   t=1400 begin: expected ACK, got REFUSED/unrecoverable
+   t=2700 result: expected COMMIT/verified, got REFUSED/unrecoverable
+FAIL  retry-storm
+   t=1000 result: expected RECOVER, got HOLD/unrecoverable
+   t=1100 begin: expected ACK, got REFUSED/unrecoverable
+   t=2100 result: expected RECOVER, got REFUSED/unrecoverable
+   t=2200 begin: expected ACK, got REFUSED/unrecoverable
+   t=3200 result: expected HOLD/budget_spent, got REFUSED/unrecoverable
+FAIL  out-of-time
+   t=60500 result: expected HOLD/deadline, got HOLD/budget
+PASS  hung-policy
+FAIL  stale-sensor
+   t=1200 result: expected HOLD/stale_evidence, got HOLD/stale_sensor
+FAIL  duplicate-id
+   t=1150 result: expected DUPLICATE/duplicate_action, got DUPLICATE/worked
+FAIL  unsure
+   t=1200 result: expected HOLD/unsure, got RECOVER/recoverable
+FAIL  ai-release
+   t=1200 result: expected HOLD/no_evidence, got HOLD/unrecoverable
+   t=1300 release: expected REFUSED/not_authorised, got REFUSED/unrecoverable
+   t=5000 release: expected RELEASED/operator_release, got RELEASED/release
+16 step(s) differ

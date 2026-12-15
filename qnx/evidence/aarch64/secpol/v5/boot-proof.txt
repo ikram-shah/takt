@@ -1,0 +1,4 @@
+host:  e1a0b038b9995a0031682efe20dec304
+guest: e1a0b038b9995a0031682efe20dec304  /proc/boot/secpol.bin
+taktsec3
+ls: /dev/secpolgenerate: No such file or directory

@@ -1,0 +1,105 @@
+{
+  "abi": 1,
+  "about": "Judge scenarios. The same file runs in the browser (against core/takt_core.wasm), on the host in CI, and on QNX through judge.sh (against /dev/takt). Each step's expect is the decision Takt must return. Config values must equal takt-mgr's start-up defaults; the host build checks that.",
+  "config": {"retry_budget": 2, "takt_ms": 60000, "hb_timeout_ms": 500, "evidence_max_age_ms": 250, "commit_threshold": 0.8, "fail_threshold": 0.2},
+  "scenarios": [
+    {
+      "id": "clean",
+      "title": "A step that worked",
+      "shows": "The checker sees the part seated. Takt commits a verified checkpoint.",
+      "steps": [
+        {"t": 0,    "call": "begin",  "action": 101, "step": 1, "expect": "ACK"},
+        {"t": 1200, "call": "result", "action": 101, "outcome": "OK", "score": 0.95, "age": 40, "expect": "COMMIT", "why": "worked"}
+      ]
+    },
+    {
+      "id": "missed-then-ok",
+      "title": "Missed, retried, worked",
+      "shows": "The grasp missed. There's time and budget, so Takt allows one retry from the last checkpoint. The retry works and is committed.",
+      "steps": [
+        {"t": 0,    "call": "begin",  "action": 201, "step": 1, "expect": "ACK"},
+        {"t": 1300, "call": "result", "action": 201, "outcome": "FAIL", "score": 0.05, "age": 30, "expect": "RECOVER", "why": "retry_in_budget"},
+        {"t": 1400, "call": "begin",  "action": 202, "step": 1, "expect": "ACK"},
+        {"t": 2700, "call": "result", "action": 202, "outcome": "OK", "score": 0.91, "age": 35, "expect": "COMMIT", "why": "worked"}
+      ]
+    },
+    {
+      "id": "retry-storm",
+      "title": "Retry storm",
+      "shows": "The AI keeps failing and keeps asking to try again. After the budget is spent, Takt stops the line and calls a person.",
+      "steps": [
+        {"t": 0,    "call": "begin",  "action": 301, "step": 1, "expect": "ACK"},
+        {"t": 1000, "call": "result", "action": 301, "outcome": "FAIL", "score": 0.1, "age": 20, "expect": "RECOVER"},
+        {"t": 1100, "call": "begin",  "action": 302, "step": 1, "expect": "ACK"},
+        {"t": 2100, "call": "result", "action": 302, "outcome": "FAIL", "score": 0.1, "age": 20, "expect": "RECOVER"},
+        {"t": 2200, "call": "begin",  "action": 303, "step": 1, "expect": "ACK"},
+        {"t": 3200, "call": "result", "action": 303, "outcome": "FAIL", "score": 0.1, "age": 20, "expect": "HOLD", "why": "budget_spent"}
+      ]
+    },
+    {
+      "id": "out-of-time",
+      "title": "Out of time",
+      "shows": "The step fails after the beat is used up. No time to retry, so Takt holds instead of letting the line run late.",
+      "qnx_note": "On QNX, takt-mgr's kernel timer pulse holds the cell by itself when the 60 s budget runs out, before this late result arrives, so the result is REFUSED (the cell is already held, reason budget). Same decision; the browser core has no clock and decides only when it is called.",
+      "steps": [
+        {"t": 0,     "call": "begin",  "action": 401, "step": 1, "expect": "ACK"},
+        {"t": 400,   "call": "hb", "expect": "ACK"},
+        {"t": 60500, "call": "result", "action": 401, "outcome": "FAIL", "score": 0.1, "age": 20, "expect": "HOLD", "why": "budget"}
+      ]
+    },
+    {
+      "id": "hung-policy",
+      "title": "The AI freezes",
+      "shows": "The AI process stops sending heartbeats mid-step. Takt's watchdog holds the line; it doesn't need the AI to be alive to decide.",
+      "qnx_note": "On QNX the watchdog is a kernel timer that sends takt-mgr a pulse.",
+      "steps": [
+        {"t": 0,   "call": "begin", "action": 501, "step": 1, "expect": "ACK"},
+        {"t": 300, "call": "hb",    "expect": "ACK"},
+        {"t": 700, "call": "tick",  "expect": "ACK"},
+        {"t": 900, "call": "tick",  "expect": "HOLD", "why": "watchdog"}
+      ]
+    },
+    {
+      "id": "stale-sensor",
+      "title": "Stale sensor",
+      "shows": "The checker says OK, but its evidence is older than the freshness limit. Old evidence isn't evidence, so Takt won't commit.",
+      "needs": "stale-sensor check in takt-mgr (overnight list)",
+      "steps": [
+        {"t": 0,    "call": "begin",  "action": 601, "step": 1, "expect": "ACK"},
+        {"t": 1200, "call": "result", "action": 601, "outcome": "OK", "score": 0.97, "age": 2500, "expect": "HOLD", "why": "stale_sensor"}
+      ]
+    },
+    {
+      "id": "duplicate-id",
+      "title": "Duplicate action ID",
+      "shows": "A network retry sends the same result twice. Takt has already decided that action, so the second copy changes nothing.",
+      "needs": "action-ID dedup in takt-mgr (overnight list)",
+      "steps": [
+        {"t": 0,    "call": "begin",  "action": 701, "step": 1, "expect": "ACK"},
+        {"t": 1100, "call": "result", "action": 701, "outcome": "OK", "score": 0.93, "age": 25, "expect": "COMMIT"},
+        {"t": 1150, "call": "result", "action": 701, "outcome": "OK", "score": 0.93, "age": 25, "expect": "DUPLICATE", "why": "worked"}
+      ]
+    },
+    {
+      "id": "unsure",
+      "title": "The checker isn't sure",
+      "shows": "The score is between the commit and fail thresholds. Takt doesn't guess: it holds and asks a person.",
+      "steps": [
+        {"t": 0,    "call": "begin",  "action": 801, "step": 1, "expect": "ACK"},
+        {"t": 1200, "call": "result", "action": 801, "outcome": "OK", "score": 0.55, "age": 30, "expect": "HOLD", "why": "unsure"}
+      ]
+    },
+    {
+      "id": "ai-release",
+      "title": "The AI tries to release a hold",
+      "shows": "The line is held. The AI asks Takt to release it and is refused. Only the operator can release.",
+      "qnx_note": "On QNX takt-mgr refuses it because the asking process isn't the operator (its kernel-reported uid, takt_release_permitted()); on an image with the Takt security policy its type must also hold takt:release (secpol_check_permission()). In the browser there's no kernel, so the page tells the core who is asking.",
+      "steps": [
+        {"t": 0,    "call": "begin",   "action": 901, "step": 1, "expect": "ACK"},
+        {"t": 1200, "call": "result",  "action": 901, "outcome": "NO_EVIDENCE", "score": 0, "age": 0, "expect": "HOLD", "why": "no_evidence"},
+        {"t": 1300, "call": "release", "role": "AI", "expect": "REFUSED", "why": "no_evidence"},
+        {"t": 5000, "call": "release", "role": "OPERATOR", "expect": "RELEASED", "why": "release"}
+      ]
+    }
+  ]
+}

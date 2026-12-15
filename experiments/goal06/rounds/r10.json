@@ -1,0 +1,52 @@
+{
+ "hypothesis": "Inserts are the largest miss group (55/166 missed; picks 54/60 caught). One cut across verbs under-flags inserts. Verb-conditional ranking with the cut calibrated at half the target (r5's change: +14 over r2, false alarms held on new parts) on top of r7 should recover inserts that P does not reach.",
+ "change": "R: r7 layers (L, P) with percentiles against good runs of the same verb, and the chain cut calibrated at 0.5 x target on training chains. H unchanged.",
+ "R": {
+  "model": {
+   "fuse": [
+    {
+     "groups": [
+      "ft",
+      "grip"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    },
+    {
+     "groups": [
+      "jointvel",
+      "joint"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    }
+   ]
+  },
+  "layers": [
+   [
+    "L",
+    1.0
+   ],
+   [
+    "P",
+    1.0
+   ]
+  ],
+  "pct_by_verb": true,
+  "cut_margin": 0.5
+ },
+ "H": {
+  "model": "indomain",
+  "groups": [
+   "ft",
+   "joint"
+  ]
+ },
+ "rule": "per_dataset"
+}

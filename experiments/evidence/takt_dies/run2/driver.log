@@ -1,0 +1,25 @@
+2026-12-11T06:46:36Z x86_64 s3000 start
+2026-12-11T06:46:36Z aarch64le s4000 start
+2026-12-11T06:48:37Z x86_64 s3000 end: trials: 200  fail lines: 5
+2026-12-11T06:48:37Z x86_64 s3001 start
+2026-12-11T06:48:37Z aarch64le s4000 end: trials: 200  fail lines: 3
+2026-12-11T06:48:37Z aarch64le s4001 start
+2026-12-11T06:50:38Z x86_64 s3001 end: trials: 200  fail lines: 0
+2026-12-11T06:50:38Z x86_64 s3002 start
+2026-12-11T06:50:38Z aarch64le s4001 end: trials: 200  fail lines: 0
+2026-12-11T06:50:38Z aarch64le s4002 start
+2026-12-11T06:52:39Z x86_64 s3002 end: trials: 200  fail lines: 0
+2026-12-11T06:52:39Z x86_64 s3003 start
+2026-12-11T06:52:39Z aarch64le s4002 end: trials: 200  fail lines: 0
+2026-12-11T06:52:39Z aarch64le s4003 start
+2026-12-11T06:54:40Z x86_64 s3003 end: trials: 200  fail lines: 2
+2026-12-11T06:54:40Z x86_64 s3004 start
+2026-12-11T06:54:40Z aarch64le s4003 end: trials: 200  fail lines: 2
+2026-12-11T06:54:40Z aarch64le s4004 start
+2026-12-11T06:56:41Z x86_64 s3004 end: trials: 200  fail lines: 2
+2026-12-11T06:56:41Z x86_64 s3005 start
+2026-12-11T06:56:41Z aarch64le s4004 end: trials: 200  fail lines: 2
+2026-12-11T06:56:41Z aarch64le s4005 start
+2026-12-11T06:58:41Z x86_64 s3005 end: trials: 200  fail lines: 1
+2026-12-11T06:58:42Z aarch64le s4005 end: trials: 200  fail lines: 1
+2026-12-11T06:58:42Z DONE

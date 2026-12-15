@@ -1,0 +1,40 @@
+(node:62781) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<your path> is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <your path>
+(Use `node --trace-warnings ...` to show where the warning was created)
+banner: 
+opens on: stale-sensor | off pressed: true | hint: Start here: press Play with Takt off, then switch Takt on and play the same step. | cmp: Takt off (a model of a plain cell)1problem got throughTakt on0problems got through[footnote with withdrawn figures removed]
+first run off rows: [
+  '0.0 sAI starts step 1 (action 601)MOVED ONThe robot starts the step',
+  '1.2 sChecker: worked, score 0.97, evidence 2500 ms old (action 601)UNPROVENAI says done, the cell moves on, though the evidence was too old to trust'
+]
+hint after on: ""
+cmp: Takt off (a model of a plain cell)2problems got throughTakt on0problems got through[footnote with withdrawn figures removed]
+ on step 1 | op: 
+ on step 2 | op: OPERATOR SCREEN · CELL 2 (SIMULATED)1.2 sLine held. Takt is calling you.unrecoverableSTEPaction 901EVIDENCEnoneRETRIES LEFT2 of 2WHO CAN REL
+ on step 3 | op: OPERATOR SCREEN · CELL 2 (SIMULATED)1.2 sLine held. Takt is calling you.unrecoverableSTEPaction 901EVIDENCEnoneRETRIES LEFT2 of 2WHO CAN REL
+ on step 4 | op: OPERATOR SCREEN · CELL 2 (SIMULATED)5.0 sLine running againReleased by the operator. The AI could not do this itself.
+offNote: Takt is off. This is a plain cell that trusts the AI's own " | headers: TIMEWHAT HAPPENEDWITHOUT TAKTWHAT THE CELL DID
+off rows: [
+  '0.0 sAI starts step 1 (action 901)MOVED ONThe robot starts the step',
+  '1.2 sChecker: no evidence for action 901UNPROVENAI says done, the cell moves on, though there was no evidence it worked',
+  '1.3 sAI asks to release the holdPROBLEMThe AI restarts the line itself',
+  '5.0 sOperator releases the holdMOVED ONThe operator restarts the line'
+]
+hung op: OPERATOR SCREEN · CELL 2 (SIMULATED)0.9 sLine held. Takt is calling you.The AI stopped responding: no heartbeat in time.STEPaction 501EVIDENCEnone yetRETRIES LEFT2 of 2WHO CAN RELEASEOnly the operator's security type. On QNX this is checked by the security policy.Check the cell and the part, then release when it's safe to go on.
+own op: OPERATOR SCREEN · CELL 2 (SIMULATED)0.2 sLine held. Takt is calling you.unrecove
+own after AI: true
+own after op: OPERATOR SCREEN · CELL 2 (SIMULATED)0.4 sLine running againReleased by the operator. The AI could not do this itself.
+own rows: 4
+contract clean rows 8 lit: worked
+contract missed-then-ok rows 8 lit: 
+contract stale-sensor rows 8 lit: stale_sensor
+contract unsure rows 8 lit: 
+contract retry-storm rows 8 lit: 
+contract out-of-time rows 8 lit: budget
+contract hung-policy rows 8 lit: watchdog
+contract hidden when off: true
+dial hidden: false | shown text: Move the commit line (real recordings, validation split) Validation split: 2,916 real recorded steps. These were used to choose Takt's lines, so this is not a held-out result. Show the lines Takt uses
+dial opens on: the lines Takt uses, set separately for each dataset | 9 of 1427 (3.1 per 1,000 steps) | 1821 of 2916 (624.5 per 1,000 steps) | 569 of 1489
+dial at 0: 0.50 | 185 of 1427 (63.4 per 1,000 steps) | 937 of 2916 (321.3 per 1,000 steps) | 1277 of 1489
+dial back to Takt's lines: the lines Takt uses, set separately for each dataset | 9 of 1427 (3.1 per 1,000 steps) | pressed: true

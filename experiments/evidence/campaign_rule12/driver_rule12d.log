@@ -1,0 +1,815 @@
+2026-12-12T04:40:05Z x86_64 s12400 start
+2026-12-12T04:40:05Z aarch64le s13400 start
+2026-12-12T04:46:07Z x86_64 s12400 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T04:46:08Z x86_64 s12400 end: trials: 1200  fail lines: 0
+2026-12-12T04:46:08Z x86_64 s12401 start (dies)
+2026-12-12T04:48:08Z aarch64le s13400 guest /data: /dev/hd0t179                 63M      7.2M       55M      12%  /data/          
+2026-12-12T04:48:08Z aarch64le s13400 end: trials: 1200  fail lines: 0
+2026-12-12T04:48:08Z aarch64le s13401 start (dies)
+2026-12-12T04:52:10Z x86_64 s12401 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T04:52:11Z x86_64 s12401 end: trials: 1200  fail lines: 0
+2026-12-12T04:52:11Z x86_64 s12402 start
+2026-12-12T04:54:11Z aarch64le s13401 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T04:54:11Z aarch64le s13401 end: trials: 1200  fail lines: 0
+2026-12-12T04:54:11Z aarch64le s13402 start
+2026-12-12T04:58:13Z x86_64 s12402 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T04:58:13Z x86_64 s12402 end: trials: 1200  fail lines: 0
+2026-12-12T04:58:13Z x86_64 s12403 start (dies)
+2026-12-12T05:00:14Z aarch64le s13402 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T05:00:14Z aarch64le s13402 end: trials: 1200  fail lines: 0
+2026-12-12T05:00:14Z aarch64le s13403 start (dies)
+2026-12-12T05:04:16Z x86_64 s12403 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T05:04:17Z x86_64 s12403 end: trials: 1200  fail lines: 2
+2026-12-12T05:04:17Z x86_64 s12404 start
+2026-12-12T05:06:18Z aarch64le s13403 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T05:06:18Z aarch64le s13403 end: trials: 1200  fail lines: 2
+2026-12-12T05:06:18Z aarch64le s13404 start
+2026-12-12T05:12:20Z x86_64 s12404 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T05:12:20Z x86_64 s12404 end: trials: 1200  fail lines: 0
+2026-12-12T05:12:20Z x86_64 s12405 start (dies)
+2026-12-12T05:12:21Z aarch64le s13404 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T05:12:21Z aarch64le s13404 end: trials: 1200  fail lines: 0
+2026-12-12T05:12:21Z aarch64le s13405 start (dies)
+2026-12-12T05:18:23Z x86_64 s12405 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T05:18:23Z x86_64 s12405 end: trials: 1200  fail lines: 1
+2026-12-12T05:18:23Z x86_64 s12406 start
+2026-12-12T05:18:24Z aarch64le s13405 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T05:18:25Z aarch64le s13405 end: trials: 1200  fail lines: 2
+2026-12-12T05:18:25Z aarch64le s13406 start
+2026-12-12T05:24:27Z x86_64 s12406 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T05:24:28Z x86_64 s12406 end: trials: 1200  fail lines: 0
+2026-12-12T05:24:28Z x86_64 s12407 start (dies)
+2026-12-12T05:24:29Z aarch64le s13406 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T05:24:30Z aarch64le s13406 end: trials: 1200  fail lines: 0
+2026-12-12T05:24:30Z aarch64le s13407 start (dies)
+2026-12-12T05:30:30Z x86_64 s12407 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T05:30:31Z x86_64 s12407 end: trials: 1200  fail lines: 1
+2026-12-12T05:30:31Z x86_64 s12408 start
+2026-12-12T05:30:33Z aarch64le s13407 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T05:30:33Z aarch64le s13407 end: trials: 1200  fail lines: 1
+2026-12-12T05:30:33Z aarch64le s13408 start
+2026-12-12T05:36:34Z x86_64 s12408 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T05:36:34Z x86_64 s12408 end: trials: 1200  fail lines: 0
+2026-12-12T05:36:34Z x86_64 s12409 start (dies)
+2026-12-12T05:36:36Z aarch64le s13408 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T05:36:36Z aarch64le s13408 end: trials: 1200  fail lines: 0
+2026-12-12T05:36:36Z aarch64le s13409 start (dies)
+2026-12-12T05:42:38Z x86_64 s12409 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T05:42:38Z x86_64 s12409 end: trials: 1200  fail lines: 12
+2026-12-12T05:42:38Z x86_64 s12410 start
+2026-12-12T05:42:41Z aarch64le s13409 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T05:42:41Z aarch64le s13409 end: trials: 1200  fail lines: 29
+2026-12-12T05:42:41Z aarch64le s13410 start
+2026-12-12T05:48:41Z x86_64 s12410 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T05:48:42Z x86_64 s12410 end: trials: 1200  fail lines: 0
+2026-12-12T05:48:42Z x86_64 s12411 start (dies)
+2026-12-12T05:48:46Z aarch64le s13410 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T05:48:47Z aarch64le s13410 end: trials: 1200  fail lines: 0
+2026-12-12T05:48:47Z aarch64le s13411 start (dies)
+2026-12-12T05:54:44Z x86_64 s12411 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T05:54:45Z x86_64 s12411 end: trials: 1200  fail lines: 0
+2026-12-12T05:54:45Z x86_64 s12412 start
+2026-12-12T05:54:50Z aarch64le s13411 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T05:54:51Z aarch64le s13411 end: trials: 1200  fail lines: 6
+2026-12-12T05:54:51Z aarch64le s13412 start
+2026-12-12T06:00:48Z x86_64 s12412 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T06:00:48Z x86_64 s12412 end: trials: 1200  fail lines: 0
+2026-12-12T06:00:48Z x86_64 s12413 start (dies)
+2026-12-12T06:00:53Z aarch64le s13412 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T06:00:54Z aarch64le s13412 end: trials: 1200  fail lines: 0
+2026-12-12T06:00:54Z aarch64le s13413 start (dies)
+2026-12-12T06:06:51Z x86_64 s12413 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T06:06:51Z x86_64 s12413 end: trials: 1200  fail lines: 3
+2026-12-12T06:06:51Z x86_64 s12414 start
+2026-12-12T06:06:57Z aarch64le s13413 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T06:06:57Z aarch64le s13413 end: trials: 1200  fail lines: 9
+2026-12-12T06:06:57Z aarch64le s13414 start
+2026-12-12T06:12:54Z x86_64 s12414 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T06:12:54Z x86_64 s12414 end: trials: 1200  fail lines: 0
+2026-12-12T06:12:54Z x86_64 s12415 start (dies)
+2026-12-12T06:18:57Z x86_64 s12415 guest /data: /dev/hd0t179                 63M      8.6M       54M      14%  /data/          
+2026-12-12T06:18:58Z x86_64 s12415 end: trials: 1200  fail lines: 5
+2026-12-12T06:18:58Z x86_64 s12416 start
+2026-12-12T06:19:58Z aarch64le s13414 STALLED (ssh silent): rebooting the guest
+2026-12-12T06:20:17Z aarch64le s13414 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T06:20:17Z aarch64le s13414 end: 
+2026-12-12T06:20:17Z aarch64le s13415 start (dies)
+2026-12-12T06:25:00Z x86_64 s12416 guest /data: /dev/hd0t179                 63M      8.6M       54M      14%  /data/          
+2026-12-12T06:25:01Z x86_64 s12416 end: trials: 1200  fail lines: 0
+2026-12-12T06:25:01Z x86_64 s12417 start (dies)
+2026-12-12T06:26:20Z aarch64le s13415 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T06:26:20Z aarch64le s13415 end: trials: 1200  fail lines: 3
+2026-12-12T06:26:20Z aarch64le s13416 start
+2026-12-12T06:31:04Z x86_64 s12417 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T06:31:04Z x86_64 s12417 end: trials: 1200  fail lines: 2
+2026-12-12T06:31:04Z x86_64 s12418 start
+2026-12-12T06:32:23Z aarch64le s13416 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T06:32:23Z aarch64le s13416 end: trials: 1200  fail lines: 0
+2026-12-12T06:32:23Z aarch64le s13417 start (dies)
+2026-12-12T06:37:07Z x86_64 s12418 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T06:37:08Z x86_64 s12418 end: trials: 1200  fail lines: 0
+2026-12-12T06:37:08Z x86_64 s12419 start (dies)
+2026-12-12T06:38:26Z aarch64le s13417 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T06:38:27Z aarch64le s13417 end: trials: 1200  fail lines: 2
+2026-12-12T06:38:27Z aarch64le s13418 start
+2026-12-12T06:43:11Z x86_64 s12419 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T06:43:11Z x86_64 s12419 end: trials: 1200  fail lines: 2
+2026-12-12T06:43:11Z x86_64 s12420 start
+2026-12-12T06:46:30Z aarch64le s13418 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T06:46:30Z aarch64le s13418 end: trials: 1200  fail lines: 0
+2026-12-12T06:46:30Z aarch64le s13419 start (dies)
+2026-12-12T06:51:14Z x86_64 s12420 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T06:51:15Z x86_64 s12420 end: trials: 1200  fail lines: 0
+2026-12-12T06:51:15Z x86_64 s12421 start (dies)
+2026-12-12T06:52:33Z aarch64le s13419 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T06:52:33Z aarch64le s13419 end: trials: 1200  fail lines: 1
+2026-12-12T06:52:33Z aarch64le s13420 start
+2026-12-12T06:57:17Z x86_64 s12421 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T06:57:18Z x86_64 s12421 end: trials: 1200  fail lines: 3
+2026-12-12T06:57:18Z x86_64 s12422 start
+2026-12-12T06:58:36Z aarch64le s13420 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T06:58:36Z aarch64le s13420 end: trials: 1200  fail lines: 0
+2026-12-12T06:58:36Z aarch64le s13421 start (dies)
+2026-12-12T07:03:20Z x86_64 s12422 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T07:03:21Z x86_64 s12422 end: trials: 1200  fail lines: 0
+2026-12-12T07:03:21Z x86_64 s12423 start (dies)
+2026-12-12T07:04:39Z aarch64le s13421 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T07:04:40Z aarch64le s13421 end: trials: 1200  fail lines: 3
+2026-12-12T07:04:40Z aarch64le s13422 start
+2026-12-12T07:09:24Z x86_64 s12423 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T07:09:24Z x86_64 s12423 end: trials: 1200  fail lines: 1
+2026-12-12T07:09:24Z x86_64 s12424 start
+2026-12-12T07:12:43Z aarch64le s13422 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T07:12:43Z aarch64le s13422 end: trials: 1200  fail lines: 0
+2026-12-12T07:12:43Z aarch64le s13423 start (dies)
+2026-12-12T07:17:29Z x86_64 s12424 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T07:17:29Z x86_64 s12424 end: trials: 1200  fail lines: 0
+2026-12-12T07:17:29Z x86_64 s12425 start (dies)
+2026-12-12T07:18:46Z aarch64le s13423 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T07:18:46Z aarch64le s13423 end: trials: 1200  fail lines: 4
+2026-12-12T07:18:46Z aarch64le s13424 start
+2026-12-12T07:23:32Z x86_64 s12425 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T07:23:32Z x86_64 s12425 end: trials: 1200  fail lines: 3
+2026-12-12T07:23:32Z x86_64 s12426 start
+2026-12-12T07:24:49Z aarch64le s13424 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T07:24:49Z aarch64le s13424 end: trials: 1200  fail lines: 0
+2026-12-12T07:24:49Z aarch64le s13425 start (dies)
+2026-12-12T07:29:35Z x86_64 s12426 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T07:29:36Z x86_64 s12426 end: trials: 1200  fail lines: 0
+2026-12-12T07:29:36Z x86_64 s12427 start (dies)
+2026-12-12T07:30:52Z aarch64le s13425 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T07:30:52Z aarch64le s13425 end: trials: 1200  fail lines: 2
+2026-12-12T07:30:52Z aarch64le s13426 start
+2026-12-12T07:35:40Z x86_64 s12427 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T07:35:40Z x86_64 s12427 end: trials: 1200  fail lines: 2
+2026-12-12T07:35:40Z x86_64 s12428 start
+2026-12-12T07:36:55Z aarch64le s13426 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T07:36:55Z aarch64le s13426 end: trials: 1200  fail lines: 0
+2026-12-12T07:36:55Z aarch64le s13427 start (dies)
+2026-12-12T07:41:43Z x86_64 s12428 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T07:41:44Z x86_64 s12428 end: trials: 1200  fail lines: 0
+2026-12-12T07:41:44Z x86_64 s12429 start (dies)
+2026-12-12T07:42:58Z aarch64le s13427 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T07:42:58Z aarch64le s13427 end: trials: 1200  fail lines: 10
+2026-12-12T07:42:58Z aarch64le s13428 start
+2026-12-12T07:47:46Z x86_64 s12429 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T07:47:47Z x86_64 s12429 end: trials: 1200  fail lines: 1
+2026-12-12T07:47:47Z x86_64 s12430 start
+2026-12-12T07:49:01Z aarch64le s13428 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T07:49:01Z aarch64le s13428 end: trials: 1200  fail lines: 0
+2026-12-12T07:49:01Z aarch64le s13429 start (dies)
+2026-12-12T07:55:04Z aarch64le s13429 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T07:55:04Z aarch64le s13429 end: trials: 1200  fail lines: 5
+2026-12-12T07:55:04Z aarch64le s13430 start
+2026-12-12T07:55:50Z x86_64 s12430 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T07:55:50Z x86_64 s12430 end: trials: 1200  fail lines: 0
+2026-12-12T07:55:50Z x86_64 s12431 start (dies)
+2026-12-12T08:01:06Z aarch64le s13430 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T08:01:07Z aarch64le s13430 end: trials: 1200  fail lines: 0
+2026-12-12T08:01:07Z aarch64le s13431 start (dies)
+2026-12-12T08:01:53Z x86_64 s12431 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T08:01:53Z x86_64 s12431 end: trials: 1200  fail lines: 1
+2026-12-12T08:01:53Z x86_64 s12432 start
+2026-12-12T08:07:09Z aarch64le s13431 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T08:07:09Z aarch64le s13431 end: trials: 1200  fail lines: 6
+2026-12-12T08:07:09Z aarch64le s13432 start
+2026-12-12T08:07:56Z x86_64 s12432 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T08:07:56Z x86_64 s12432 end: trials: 1200  fail lines: 0
+2026-12-12T08:07:56Z x86_64 s12433 start (dies)
+2026-12-12T08:13:59Z x86_64 s12433 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T08:13:59Z x86_64 s12433 end: trials: 1200  fail lines: 0
+2026-12-12T08:13:59Z x86_64 s12434 start
+2026-12-12T08:15:12Z aarch64le s13432 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T08:15:12Z aarch64le s13432 end: trials: 1200  fail lines: 0
+2026-12-12T08:15:12Z aarch64le s13433 start (dies)
+2026-12-12T08:20:02Z x86_64 s12434 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T08:20:03Z x86_64 s12434 end: trials: 1200  fail lines: 0
+2026-12-12T08:20:03Z x86_64 s12435 start (dies)
+2026-12-12T08:21:15Z aarch64le s13433 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T08:21:15Z aarch64le s13433 end: trials: 1200  fail lines: 2
+2026-12-12T08:21:15Z aarch64le s13434 start
+2026-12-12T08:26:05Z x86_64 s12435 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T08:26:05Z x86_64 s12435 end: trials: 1200  fail lines: 0
+2026-12-12T08:26:05Z x86_64 s12436 start
+2026-12-12T08:29:18Z aarch64le s13434 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T08:29:18Z aarch64le s13434 end: trials: 1200  fail lines: 0
+2026-12-12T08:29:18Z aarch64le s13435 start (dies)
+2026-12-12T08:32:08Z x86_64 s12436 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T08:32:08Z x86_64 s12436 end: trials: 1200  fail lines: 0
+2026-12-12T08:32:08Z x86_64 s12437 start (dies)
+2026-12-12T08:35:20Z aarch64le s13435 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T08:35:20Z aarch64le s13435 end: trials: 1200  fail lines: 2
+2026-12-12T08:35:20Z aarch64le s13436 start
+2026-12-12T08:38:11Z x86_64 s12437 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T08:38:11Z x86_64 s12437 end: trials: 1200  fail lines: 1
+2026-12-12T08:38:11Z x86_64 s12438 start
+2026-12-12T08:41:23Z aarch64le s13436 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T08:41:23Z aarch64le s13436 end: trials: 1200  fail lines: 0
+2026-12-12T08:41:23Z aarch64le s13437 start (dies)
+2026-12-12T08:46:14Z x86_64 s12438 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T08:46:14Z x86_64 s12438 end: trials: 1200  fail lines: 0
+2026-12-12T08:46:14Z x86_64 s12439 start (dies)
+2026-12-12T08:47:25Z aarch64le s13437 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T08:47:26Z aarch64le s13437 end: trials: 1200  fail lines: 0
+2026-12-12T08:47:26Z aarch64le s13438 start
+2026-12-12T08:52:17Z x86_64 s12439 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T08:52:17Z x86_64 s12439 end: trials: 1200  fail lines: 0
+2026-12-12T08:52:17Z x86_64 s12440 start
+2026-12-12T08:53:28Z aarch64le s13438 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T08:53:28Z aarch64le s13438 end: trials: 1200  fail lines: 0
+2026-12-12T08:53:28Z aarch64le s13439 start (dies)
+2026-12-12T08:58:19Z x86_64 s12440 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T08:58:20Z x86_64 s12440 end: trials: 1200  fail lines: 0
+2026-12-12T08:58:20Z x86_64 s12441 start (dies)
+2026-12-12T08:59:31Z aarch64le s13439 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T08:59:31Z aarch64le s13439 end: trials: 1200  fail lines: 3
+2026-12-12T08:59:31Z aarch64le s13440 start
+2026-12-12T09:04:22Z x86_64 s12441 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T09:04:23Z x86_64 s12441 end: trials: 1200  fail lines: 0
+2026-12-12T09:04:23Z x86_64 s12442 start
+2026-12-12T09:07:34Z aarch64le s13440 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T09:07:34Z aarch64le s13440 end: trials: 1200  fail lines: 0
+2026-12-12T09:07:34Z aarch64le s13441 start (dies)
+2026-12-12T09:10:25Z x86_64 s12442 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T09:10:25Z x86_64 s12442 end: trials: 1200  fail lines: 0
+2026-12-12T09:10:26Z x86_64 s12443 start (dies)
+2026-12-12T09:13:36Z aarch64le s13441 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T09:13:37Z aarch64le s13441 end: trials: 1200  fail lines: 0
+2026-12-12T09:13:37Z aarch64le s13442 start
+2026-12-12T09:16:28Z x86_64 s12443 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T09:16:28Z x86_64 s12443 end: trials: 1200  fail lines: 0
+2026-12-12T09:16:28Z x86_64 s12444 start
+2026-12-12T09:19:39Z aarch64le s13442 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T09:19:39Z aarch64le s13442 end: trials: 1200  fail lines: 0
+2026-12-12T09:19:39Z aarch64le s13443 start (dies)
+2026-12-12T09:24:31Z x86_64 s12444 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T09:24:31Z x86_64 s12444 end: trials: 1200  fail lines: 0
+2026-12-12T09:24:31Z x86_64 s12445 start (dies)
+2026-12-12T09:25:42Z aarch64le s13443 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T09:25:42Z aarch64le s13443 end: trials: 1200  fail lines: 0
+2026-12-12T09:25:42Z aarch64le s13444 start
+2026-12-12T09:30:34Z x86_64 s12445 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T09:30:34Z x86_64 s12445 end: trials: 1200  fail lines: 0
+2026-12-12T09:30:34Z x86_64 s12446 start
+2026-12-12T09:31:44Z aarch64le s13444 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T09:31:45Z aarch64le s13444 end: trials: 1200  fail lines: 0
+2026-12-12T09:31:45Z aarch64le s13445 start (dies)
+2026-12-12T09:36:37Z x86_64 s12446 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T09:36:37Z x86_64 s12446 end: trials: 1200  fail lines: 0
+2026-12-12T09:36:37Z x86_64 s12447 start (dies)
+2026-12-12T09:37:47Z aarch64le s13445 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T09:37:47Z aarch64le s13445 end: trials: 1200  fail lines: 3
+2026-12-12T09:37:47Z aarch64le s13446 start
+2026-12-12T09:42:40Z x86_64 s12447 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T09:42:40Z x86_64 s12447 end: trials: 1200  fail lines: 0
+2026-12-12T09:42:40Z x86_64 s12448 start
+2026-12-12T09:43:49Z aarch64le s13446 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T09:43:50Z aarch64le s13446 end: trials: 1200  fail lines: 0
+2026-12-12T09:43:50Z aarch64le s13447 start (dies)
+2026-12-12T09:48:42Z x86_64 s12448 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T09:48:43Z x86_64 s12448 end: trials: 1200  fail lines: 0
+2026-12-12T09:48:43Z x86_64 s12449 start (dies)
+2026-12-12T09:49:52Z aarch64le s13447 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T09:49:52Z aarch64le s13447 end: trials: 1200  fail lines: 1
+2026-12-12T09:49:52Z aarch64le s13448 start
+2026-12-12T09:54:45Z x86_64 s12449 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T09:54:46Z x86_64 s12449 end: trials: 1200  fail lines: 1
+2026-12-12T09:54:46Z x86_64 s12450 start
+2026-12-12T09:55:55Z aarch64le s13448 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T09:55:55Z aarch64le s13448 end: trials: 1200  fail lines: 0
+2026-12-12T09:55:55Z aarch64le s13449 start (dies)
+2026-12-12T10:01:57Z aarch64le s13449 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T10:01:57Z aarch64le s13449 end: trials: 1200  fail lines: 1
+2026-12-12T10:01:57Z aarch64le s13450 start
+2026-12-12T10:02:49Z x86_64 s12450 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T10:02:49Z x86_64 s12450 end: trials: 1200  fail lines: 0
+2026-12-12T10:02:49Z x86_64 s12451 start (dies)
+2026-12-12T10:08:52Z x86_64 s12451 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T10:08:52Z x86_64 s12451 end: trials: 1200  fail lines: 0
+2026-12-12T10:08:52Z x86_64 s12452 start
+2026-12-12T10:10:00Z aarch64le s13450 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T10:10:00Z aarch64le s13450 end: trials: 1200  fail lines: 0
+2026-12-12T10:10:00Z aarch64le s13451 start (dies)
+2026-12-12T10:14:55Z x86_64 s12452 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T10:14:55Z x86_64 s12452 end: trials: 1200  fail lines: 0
+2026-12-12T10:14:55Z x86_64 s12453 start (dies)
+2026-12-12T10:16:03Z aarch64le s13451 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T10:16:03Z aarch64le s13451 end: trials: 1200  fail lines: 1
+2026-12-12T10:16:03Z aarch64le s13452 start
+2026-12-12T10:20:57Z x86_64 s12453 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T10:20:58Z x86_64 s12453 end: trials: 1200  fail lines: 0
+2026-12-12T10:20:58Z x86_64 s12454 start
+2026-12-12T10:22:05Z aarch64le s13452 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T10:22:06Z aarch64le s13452 end: trials: 1200  fail lines: 0
+2026-12-12T10:22:06Z aarch64le s13453 start (dies)
+2026-12-12T10:27:00Z x86_64 s12454 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T10:27:00Z x86_64 s12454 end: trials: 1200  fail lines: 0
+2026-12-12T10:27:00Z x86_64 s12455 start (dies)
+2026-12-12T10:28:08Z aarch64le s13453 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T10:28:08Z aarch64le s13453 end: trials: 1200  fail lines: 0
+2026-12-12T10:28:08Z aarch64le s13454 start
+2026-12-12T10:33:03Z x86_64 s12455 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T10:33:03Z x86_64 s12455 end: trials: 1200  fail lines: 1
+2026-12-12T10:33:03Z x86_64 s12456 start
+2026-12-12T10:34:10Z aarch64le s13454 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T10:34:11Z aarch64le s13454 end: trials: 1200  fail lines: 0
+2026-12-12T10:34:11Z aarch64le s13455 start (dies)
+2026-12-12T10:40:13Z aarch64le s13455 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T10:40:13Z aarch64le s13455 end: trials: 1200  fail lines: 0
+2026-12-12T10:40:13Z aarch64le s13456 start
+2026-12-12T10:41:06Z x86_64 s12456 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T10:41:07Z x86_64 s12456 end: trials: 1200  fail lines: 0
+2026-12-12T10:41:07Z x86_64 s12457 start (dies)
+2026-12-12T10:46:16Z aarch64le s13456 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T10:46:16Z aarch64le s13456 end: trials: 1200  fail lines: 0
+2026-12-12T10:46:16Z aarch64le s13457 start (dies)
+2026-12-12T10:47:09Z x86_64 s12457 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T10:47:09Z x86_64 s12457 end: trials: 1200  fail lines: 1
+2026-12-12T10:47:09Z x86_64 s12458 start
+2026-12-12T10:52:18Z aarch64le s13457 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T10:52:19Z aarch64le s13457 end: trials: 1200  fail lines: 1
+2026-12-12T10:52:19Z aarch64le s13458 start
+2026-12-12T10:53:12Z x86_64 s12458 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T10:53:12Z x86_64 s12458 end: trials: 1200  fail lines: 0
+2026-12-12T10:53:12Z x86_64 s12459 start (dies)
+2026-12-12T10:58:21Z aarch64le s13458 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T10:58:21Z aarch64le s13458 end: trials: 1200  fail lines: 0
+2026-12-12T10:58:21Z aarch64le s13459 start (dies)
+2026-12-12T10:59:15Z x86_64 s12459 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T10:59:15Z x86_64 s12459 end: trials: 1200  fail lines: 1
+2026-12-12T10:59:15Z x86_64 s12460 start
+2026-12-12T11:04:24Z aarch64le s13459 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T11:04:24Z aarch64le s13459 end: trials: 1200  fail lines: 3
+2026-12-12T11:04:24Z aarch64le s13460 start
+2026-12-12T11:05:18Z x86_64 s12460 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T11:05:18Z x86_64 s12460 end: trials: 1200  fail lines: 0
+2026-12-12T11:05:18Z x86_64 s12461 start (dies)
+2026-12-12T11:10:26Z aarch64le s13460 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T11:10:26Z aarch64le s13460 end: trials: 1200  fail lines: 0
+2026-12-12T11:10:26Z aarch64le s13461 start (dies)
+2026-12-12T11:11:20Z x86_64 s12461 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T11:11:21Z x86_64 s12461 end: trials: 1200  fail lines: 0
+2026-12-12T11:11:21Z x86_64 s12462 start
+2026-12-12T11:16:29Z aarch64le s13461 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T11:16:29Z aarch64le s13461 end: trials: 1200  fail lines: 0
+2026-12-12T11:16:29Z aarch64le s13462 start
+2026-12-12T11:19:24Z x86_64 s12462 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T11:19:24Z x86_64 s12462 end: trials: 1200  fail lines: 0
+2026-12-12T11:19:24Z x86_64 s12463 start (dies)
+2026-12-12T11:22:31Z aarch64le s13462 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T11:22:32Z aarch64le s13462 end: trials: 1200  fail lines: 0
+2026-12-12T11:22:32Z aarch64le s13463 start (dies)
+2026-12-12T11:25:27Z x86_64 s12463 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T11:25:27Z x86_64 s12463 end: trials: 1200  fail lines: 1
+2026-12-12T11:25:27Z x86_64 s12464 start
+2026-12-12T11:28:34Z aarch64le s13463 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T11:28:34Z aarch64le s13463 end: trials: 1200  fail lines: 0
+2026-12-12T11:28:35Z aarch64le s13464 start
+2026-12-12T11:31:29Z x86_64 s12464 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T11:31:30Z x86_64 s12464 end: trials: 1200  fail lines: 0
+2026-12-12T11:31:30Z x86_64 s12465 start (dies)
+2026-12-12T11:34:37Z aarch64le s13464 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T11:34:38Z aarch64le s13464 end: trials: 1200  fail lines: 0
+2026-12-12T11:34:38Z aarch64le s13465 start (dies)
+2026-12-12T11:37:32Z x86_64 s12465 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T11:37:33Z x86_64 s12465 end: trials: 1200  fail lines: 0
+2026-12-12T11:37:33Z x86_64 s12466 start
+2026-12-12T11:40:40Z aarch64le s13465 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T11:40:40Z aarch64le s13465 end: trials: 1200  fail lines: 3
+2026-12-12T11:40:40Z aarch64le s13466 start
+2026-12-12T11:43:35Z x86_64 s12466 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T11:43:35Z x86_64 s12466 end: trials: 1200  fail lines: 0
+2026-12-12T11:43:35Z x86_64 s12467 start (dies)
+2026-12-12T11:46:43Z aarch64le s13466 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T11:46:43Z aarch64le s13466 end: trials: 1200  fail lines: 0
+2026-12-12T11:46:43Z aarch64le s13467 start (dies)
+2026-12-12T11:49:38Z x86_64 s12467 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T11:49:38Z x86_64 s12467 end: trials: 1200  fail lines: 0
+2026-12-12T11:49:38Z x86_64 s12468 start
+2026-12-12T11:52:45Z aarch64le s13467 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T11:52:46Z aarch64le s13467 end: trials: 1200  fail lines: 2
+2026-12-12T11:52:46Z aarch64le s13468 start
+2026-12-12T11:55:41Z x86_64 s12468 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T11:55:41Z x86_64 s12468 end: trials: 1200  fail lines: 0
+2026-12-12T11:55:41Z x86_64 s12469 start (dies)
+2026-12-12T12:00:48Z aarch64le s13468 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T12:00:49Z aarch64le s13468 end: trials: 1200  fail lines: 0
+2026-12-12T12:00:49Z aarch64le s13469 start (dies)
+2026-12-12T12:01:44Z x86_64 s12469 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T12:01:44Z x86_64 s12469 end: trials: 1200  fail lines: 0
+2026-12-12T12:01:44Z x86_64 s12470 start
+2026-12-12T12:06:51Z aarch64le s13469 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T12:06:51Z aarch64le s13469 end: trials: 1200  fail lines: 0
+2026-12-12T12:06:51Z aarch64le s13470 start
+2026-12-12T12:07:47Z x86_64 s12470 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T12:07:47Z x86_64 s12470 end: trials: 1200  fail lines: 0
+2026-12-12T12:07:47Z x86_64 s12471 start (dies)
+2026-12-12T12:12:54Z aarch64le s13470 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T12:12:54Z aarch64le s13470 end: trials: 1200  fail lines: 0
+2026-12-12T12:12:54Z aarch64le s13471 start (dies)
+2026-12-12T12:13:49Z x86_64 s12471 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T12:13:50Z x86_64 s12471 end: trials: 1200  fail lines: 0
+2026-12-12T12:13:50Z x86_64 s12472 start
+2026-12-12T12:18:56Z aarch64le s13471 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T12:18:57Z aarch64le s13471 end: trials: 1200  fail lines: 1
+2026-12-12T12:18:57Z aarch64le s13472 start
+2026-12-12T12:19:52Z x86_64 s12472 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T12:19:52Z x86_64 s12472 end: trials: 1200  fail lines: 0
+2026-12-12T12:19:52Z x86_64 s12473 start (dies)
+2026-12-12T12:24:59Z aarch64le s13472 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T12:24:59Z aarch64le s13472 end: trials: 1200  fail lines: 0
+2026-12-12T12:24:59Z aarch64le s13473 start (dies)
+2026-12-12T12:25:55Z x86_64 s12473 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T12:25:55Z x86_64 s12473 end: trials: 1200  fail lines: 1
+2026-12-12T12:25:55Z x86_64 s12474 start
+2026-12-12T12:31:01Z aarch64le s13473 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T12:31:02Z aarch64le s13473 end: trials: 1200  fail lines: 1
+2026-12-12T12:31:02Z aarch64le s13474 start
+2026-12-12T12:31:58Z x86_64 s12474 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T12:31:58Z x86_64 s12474 end: trials: 1200  fail lines: 0
+2026-12-12T12:31:58Z x86_64 s12475 start (dies)
+2026-12-12T12:37:04Z aarch64le s13474 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T12:37:04Z aarch64le s13474 end: trials: 1200  fail lines: 0
+2026-12-12T12:37:04Z aarch64le s13475 start (dies)
+2026-12-12T12:38:00Z x86_64 s12475 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T12:38:01Z x86_64 s12475 end: trials: 1200  fail lines: 0
+2026-12-12T12:38:01Z x86_64 s12476 start
+2026-12-12T12:43:07Z aarch64le s13475 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T12:43:07Z aarch64le s13475 end: trials: 1200  fail lines: 1
+2026-12-12T12:43:07Z aarch64le s13476 start
+2026-12-12T12:44:03Z x86_64 s12476 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T12:44:04Z x86_64 s12476 end: trials: 1200  fail lines: 0
+2026-12-12T12:44:04Z x86_64 s12477 start (dies)
+2026-12-12T12:49:09Z aarch64le s13476 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T12:49:09Z aarch64le s13476 end: trials: 1200  fail lines: 0
+2026-12-12T12:49:10Z aarch64le s13477 start (dies)
+2026-12-12T12:50:06Z x86_64 s12477 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T12:50:06Z x86_64 s12477 end: trials: 1200  fail lines: 1
+2026-12-12T12:50:06Z x86_64 s12478 start
+2026-12-12T12:55:12Z aarch64le s13477 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T12:55:12Z aarch64le s13477 end: trials: 1200  fail lines: 2
+2026-12-12T12:55:12Z aarch64le s13478 start
+2026-12-12T12:56:09Z x86_64 s12478 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T12:56:10Z x86_64 s12478 end: trials: 1200  fail lines: 0
+2026-12-12T12:56:10Z x86_64 s12479 start (dies)
+2026-12-12T13:01:15Z aarch64le s13478 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T13:01:15Z aarch64le s13478 end: trials: 1200  fail lines: 0
+2026-12-12T13:01:15Z aarch64le s13479 start (dies)
+2026-12-12T13:02:12Z x86_64 s12479 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T13:02:13Z x86_64 s12479 end: trials: 1200  fail lines: 0
+2026-12-12T13:02:13Z x86_64 s12480 start
+2026-12-12T13:07:17Z aarch64le s13479 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T13:07:17Z aarch64le s13479 end: trials: 1200  fail lines: 2
+2026-12-12T13:07:17Z aarch64le s13480 start
+2026-12-12T13:08:15Z x86_64 s12480 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T13:08:16Z x86_64 s12480 end: trials: 1200  fail lines: 0
+2026-12-12T13:08:16Z x86_64 s12481 start (dies)
+2026-12-12T13:14:18Z x86_64 s12481 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T13:14:18Z x86_64 s12481 end: trials: 1200  fail lines: 0
+2026-12-12T13:14:18Z x86_64 s12482 start
+2026-12-12T13:15:20Z aarch64le s13480 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T13:15:20Z aarch64le s13480 end: trials: 1200  fail lines: 0
+2026-12-12T13:15:20Z aarch64le s13481 start (dies)
+2026-12-12T13:20:21Z x86_64 s12482 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T13:20:21Z x86_64 s12482 end: trials: 1200  fail lines: 0
+2026-12-12T13:20:21Z x86_64 s12483 start (dies)
+2026-12-12T13:21:23Z aarch64le s13481 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T13:21:23Z aarch64le s13481 end: trials: 1200  fail lines: 0
+2026-12-12T13:21:23Z aarch64le s13482 start
+2026-12-12T13:26:24Z x86_64 s12483 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T13:26:24Z x86_64 s12483 end: trials: 1200  fail lines: 0
+2026-12-12T13:26:24Z x86_64 s12484 start
+2026-12-12T13:32:24Z aarch64le s13482 STALLED (ssh silent): rebooting the guest
+2026-12-12T13:32:26Z x86_64 s12484 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T13:32:27Z x86_64 s12484 end: trials: 1200  fail lines: 0
+2026-12-12T13:32:27Z x86_64 s12485 start (dies)
+2026-12-12T13:32:42Z aarch64le s13482 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T13:32:42Z aarch64le s13482 end: 
+2026-12-12T13:32:43Z aarch64le s13483 start (dies)
+2026-12-12T13:38:29Z x86_64 s12485 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T13:38:30Z x86_64 s12485 end: trials: 1200  fail lines: 0
+2026-12-12T13:38:30Z x86_64 s12486 start
+2026-12-12T13:38:45Z aarch64le s13483 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T13:38:46Z aarch64le s13483 end: trials: 1200  fail lines: 3
+2026-12-12T13:38:46Z aarch64le s13484 start
+2026-12-12T13:44:32Z x86_64 s12486 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T13:44:32Z x86_64 s12486 end: trials: 1200  fail lines: 0
+2026-12-12T13:44:32Z x86_64 s12487 start (dies)
+2026-12-12T13:44:48Z aarch64le s13484 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T13:44:49Z aarch64le s13484 end: trials: 1200  fail lines: 0
+2026-12-12T13:44:49Z aarch64le s13485 start (dies)
+2026-12-12T13:50:35Z x86_64 s12487 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T13:50:35Z x86_64 s12487 end: trials: 1200  fail lines: 0
+2026-12-12T13:50:35Z x86_64 s12488 start
+2026-12-12T13:50:51Z aarch64le s13485 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T13:50:52Z aarch64le s13485 end: trials: 1200  fail lines: 1
+2026-12-12T13:50:52Z aarch64le s13486 start
+2026-12-12T13:56:38Z x86_64 s12488 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T13:56:38Z x86_64 s12488 end: trials: 1200  fail lines: 0
+2026-12-12T13:56:38Z x86_64 s12489 start (dies)
+2026-12-12T13:56:54Z aarch64le s13486 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T13:56:55Z aarch64le s13486 end: trials: 1200  fail lines: 0
+2026-12-12T13:56:55Z aarch64le s13487 start (dies)
+2026-12-12T14:02:40Z x86_64 s12489 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T14:02:41Z x86_64 s12489 end: trials: 1200  fail lines: 0
+2026-12-12T14:02:41Z x86_64 s12490 start
+2026-12-12T14:02:57Z aarch64le s13487 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T14:02:58Z aarch64le s13487 end: trials: 1200  fail lines: 0
+2026-12-12T14:02:58Z aarch64le s13488 start
+2026-12-12T14:08:43Z x86_64 s12490 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T14:08:43Z x86_64 s12490 end: trials: 1200  fail lines: 0
+2026-12-12T14:08:43Z x86_64 s12491 start (dies)
+2026-12-12T14:11:01Z aarch64le s13488 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T14:11:01Z aarch64le s13488 end: trials: 1200  fail lines: 0
+2026-12-12T14:11:01Z aarch64le s13489 start (dies)
+2026-12-12T14:14:46Z x86_64 s12491 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T14:14:46Z x86_64 s12491 end: trials: 1200  fail lines: 0
+2026-12-12T14:14:46Z x86_64 s12492 start
+2026-12-12T14:17:03Z aarch64le s13489 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T14:17:04Z aarch64le s13489 end: trials: 1200  fail lines: 2
+2026-12-12T14:17:04Z aarch64le s13490 start
+2026-12-12T14:20:49Z x86_64 s12492 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T14:20:49Z x86_64 s12492 end: trials: 1200  fail lines: 0
+2026-12-12T14:20:49Z x86_64 s12493 start (dies)
+2026-12-12T14:23:06Z aarch64le s13490 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T14:23:07Z aarch64le s13490 end: trials: 1200  fail lines: 0
+2026-12-12T14:23:07Z aarch64le s13491 start (dies)
+2026-12-12T14:26:52Z x86_64 s12493 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T14:26:52Z x86_64 s12493 end: trials: 1200  fail lines: 0
+2026-12-12T14:26:52Z x86_64 s12494 start
+2026-12-12T14:29:09Z aarch64le s13491 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T14:29:10Z aarch64le s13491 end: trials: 1200  fail lines: 0
+2026-12-12T14:29:10Z aarch64le s13492 start
+2026-12-12T14:32:54Z x86_64 s12494 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T14:32:55Z x86_64 s12494 end: trials: 1200  fail lines: 0
+2026-12-12T14:32:55Z x86_64 s12495 start (dies)
+2026-12-12T14:35:12Z aarch64le s13492 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T14:35:13Z aarch64le s13492 end: trials: 1200  fail lines: 0
+2026-12-12T14:35:13Z aarch64le s13493 start (dies)
+2026-12-12T14:38:57Z x86_64 s12495 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T14:38:58Z x86_64 s12495 end: trials: 1200  fail lines: 0
+2026-12-12T14:38:58Z x86_64 s12496 start
+2026-12-12T14:41:15Z aarch64le s13493 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T14:41:16Z aarch64le s13493 end: trials: 1200  fail lines: 0
+2026-12-12T14:41:16Z aarch64le s13494 start
+2026-12-12T14:45:00Z x86_64 s12496 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T14:45:00Z x86_64 s12496 end: trials: 1200  fail lines: 0
+2026-12-12T14:45:00Z x86_64 s12497 start (dies)
+2026-12-12T14:49:19Z aarch64le s13494 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T14:49:19Z aarch64le s13494 end: trials: 1200  fail lines: 0
+2026-12-12T14:49:19Z aarch64le s13495 start (dies)
+2026-12-12T14:51:03Z x86_64 s12497 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T14:51:03Z x86_64 s12497 end: trials: 1200  fail lines: 0
+2026-12-12T14:51:03Z x86_64 s12498 start
+2026-12-12T14:55:22Z aarch64le s13495 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T14:55:22Z aarch64le s13495 end: trials: 1200  fail lines: 1
+2026-12-12T14:55:22Z aarch64le s13496 start
+2026-12-12T14:57:06Z x86_64 s12498 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T14:57:06Z x86_64 s12498 end: trials: 1200  fail lines: 0
+2026-12-12T14:57:06Z x86_64 s12499 start (dies)
+2026-12-12T15:03:08Z x86_64 s12499 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T15:03:09Z x86_64 s12499 end: trials: 1200  fail lines: 1
+2026-12-12T15:03:09Z x86_64 s12500 start
+2026-12-12T15:03:25Z aarch64le s13496 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T15:03:25Z aarch64le s13496 end: trials: 1200  fail lines: 0
+2026-12-12T15:03:25Z aarch64le s13497 start (dies)
+2026-12-12T15:09:11Z x86_64 s12500 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T15:09:11Z x86_64 s12500 end: trials: 1200  fail lines: 0
+2026-12-12T15:09:11Z x86_64 s12501 start (dies)
+2026-12-12T15:09:28Z aarch64le s13497 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T15:09:29Z aarch64le s13497 end: trials: 1200  fail lines: 1
+2026-12-12T15:09:29Z aarch64le s13498 start
+2026-12-12T15:15:14Z x86_64 s12501 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T15:15:14Z x86_64 s12501 end: trials: 1200  fail lines: 0
+2026-12-12T15:15:14Z x86_64 s12502 start
+2026-12-12T15:15:31Z aarch64le s13498 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T15:15:31Z aarch64le s13498 end: trials: 1200  fail lines: 0
+2026-12-12T15:15:32Z aarch64le s13499 start (dies)
+2026-12-12T15:21:16Z x86_64 s12502 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T15:21:17Z x86_64 s12502 end: trials: 1200  fail lines: 0
+2026-12-12T15:21:17Z x86_64 s12503 start (dies)
+2026-12-12T15:21:34Z aarch64le s13499 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T15:21:34Z aarch64le s13499 end: trials: 1200  fail lines: 1
+2026-12-12T15:21:35Z aarch64le s13500 start
+2026-12-12T15:27:19Z x86_64 s12503 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T15:27:19Z x86_64 s12503 end: trials: 1200  fail lines: 1
+2026-12-12T15:27:19Z x86_64 s12504 start
+2026-12-12T15:27:37Z aarch64le s13500 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T15:27:37Z aarch64le s13500 end: trials: 1200  fail lines: 0
+2026-12-12T15:27:37Z aarch64le s13501 start (dies)
+2026-12-12T15:33:22Z x86_64 s12504 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T15:33:22Z x86_64 s12504 end: trials: 1200  fail lines: 0
+2026-12-12T15:33:22Z x86_64 s12505 start (dies)
+2026-12-12T15:33:40Z aarch64le s13501 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T15:33:40Z aarch64le s13501 end: trials: 1200  fail lines: 1
+2026-12-12T15:33:40Z aarch64le s13502 start
+2026-12-12T15:39:25Z x86_64 s12505 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T15:39:25Z x86_64 s12505 end: trials: 1200  fail lines: 0
+2026-12-12T15:39:25Z x86_64 s12506 start
+2026-12-12T15:39:43Z aarch64le s13502 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T15:39:43Z aarch64le s13502 end: trials: 1200  fail lines: 0
+2026-12-12T15:39:43Z aarch64le s13503 start (dies)
+2026-12-12T15:45:27Z x86_64 s12506 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T15:45:28Z x86_64 s12506 end: trials: 1200  fail lines: 0
+2026-12-12T15:45:28Z x86_64 s12507 start (dies)
+2026-12-12T15:45:46Z aarch64le s13503 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T15:45:47Z aarch64le s13503 end: trials: 1200  fail lines: 2
+2026-12-12T15:45:47Z aarch64le s13504 start
+2026-12-12T15:51:30Z x86_64 s12507 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T15:51:31Z x86_64 s12507 end: trials: 1200  fail lines: 0
+2026-12-12T15:51:31Z x86_64 s12508 start
+2026-12-12T15:53:49Z aarch64le s13504 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T15:53:50Z aarch64le s13504 end: trials: 1200  fail lines: 0
+2026-12-12T15:53:50Z aarch64le s13505 start (dies)
+2026-12-12T15:59:33Z x86_64 s12508 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T15:59:34Z x86_64 s12508 end: trials: 1200  fail lines: 0
+2026-12-12T15:59:34Z x86_64 s12509 start (dies)
+2026-12-12T15:59:52Z aarch64le s13505 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T15:59:53Z aarch64le s13505 end: trials: 1200  fail lines: 0
+2026-12-12T15:59:53Z aarch64le s13506 start
+2026-12-12T16:05:36Z x86_64 s12509 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T16:05:36Z x86_64 s12509 end: trials: 1200  fail lines: 0
+2026-12-12T16:05:36Z x86_64 s12510 start
+2026-12-12T16:05:55Z aarch64le s13506 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T16:05:56Z aarch64le s13506 end: trials: 1200  fail lines: 0
+2026-12-12T16:05:56Z aarch64le s13507 start (dies)
+2026-12-12T16:11:39Z x86_64 s12510 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T16:11:39Z x86_64 s12510 end: trials: 1200  fail lines: 0
+2026-12-12T16:11:39Z x86_64 s12511 start (dies)
+2026-12-12T16:11:58Z aarch64le s13507 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T16:11:59Z aarch64le s13507 end: trials: 1200  fail lines: 1
+2026-12-12T16:11:59Z aarch64le s13508 start
+2026-12-12T16:17:41Z x86_64 s12511 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T16:17:42Z x86_64 s12511 end: trials: 1200  fail lines: 0
+2026-12-12T16:17:42Z x86_64 s12512 start
+2026-12-12T16:20:02Z aarch64le s13508 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T16:20:02Z aarch64le s13508 end: trials: 1200  fail lines: 0
+2026-12-12T16:20:02Z aarch64le s13509 start (dies)
+2026-12-12T16:23:44Z x86_64 s12512 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T16:23:45Z x86_64 s12512 end: trials: 1200  fail lines: 0
+2026-12-12T16:23:45Z x86_64 s12513 start (dies)
+2026-12-12T16:26:05Z aarch64le s13509 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T16:26:05Z aarch64le s13509 end: trials: 1200  fail lines: 2
+2026-12-12T16:26:05Z aarch64le s13510 start
+2026-12-12T16:29:47Z x86_64 s12513 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T16:29:47Z x86_64 s12513 end: trials: 1200  fail lines: 0
+2026-12-12T16:29:47Z x86_64 s12514 start
+2026-12-12T16:34:08Z aarch64le s13510 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T16:34:09Z aarch64le s13510 end: trials: 1200  fail lines: 0
+2026-12-12T16:34:09Z aarch64le s13511 start (dies)
+2026-12-12T16:37:50Z x86_64 s12514 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T16:37:50Z x86_64 s12514 end: trials: 1200  fail lines: 0
+2026-12-12T16:37:50Z x86_64 s12515 start (dies)
+2026-12-12T16:40:11Z aarch64le s13511 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T16:40:11Z aarch64le s13511 end: trials: 1200  fail lines: 3
+2026-12-12T16:40:11Z aarch64le s13512 start
+2026-12-12T16:43:53Z x86_64 s12515 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T16:43:53Z x86_64 s12515 end: trials: 1200  fail lines: 1
+2026-12-12T16:43:53Z x86_64 s12516 start
+2026-12-12T16:46:14Z aarch64le s13512 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T16:46:14Z aarch64le s13512 end: trials: 1200  fail lines: 0
+2026-12-12T16:46:14Z aarch64le s13513 start (dies)
+2026-12-12T16:49:56Z x86_64 s12516 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T16:49:56Z x86_64 s12516 end: trials: 1200  fail lines: 0
+2026-12-12T16:49:56Z x86_64 s12517 start (dies)
+2026-12-12T16:52:17Z aarch64le s13513 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T16:52:17Z aarch64le s13513 end: trials: 1200  fail lines: 0
+2026-12-12T16:52:17Z aarch64le s13514 start
+2026-12-12T16:55:59Z x86_64 s12517 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T16:55:59Z x86_64 s12517 end: trials: 1200  fail lines: 1
+2026-12-12T16:55:59Z x86_64 s12518 start
+2026-12-12T17:00:20Z aarch64le s13514 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T17:00:21Z aarch64le s13514 end: trials: 1200  fail lines: 0
+2026-12-12T17:00:21Z aarch64le s13515 start (dies)
+2026-12-12T17:02:01Z x86_64 s12518 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T17:02:02Z x86_64 s12518 end: trials: 1200  fail lines: 0
+2026-12-12T17:02:02Z x86_64 s12519 start (dies)
+2026-12-12T17:06:23Z aarch64le s13515 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T17:06:24Z aarch64le s13515 end: trials: 1200  fail lines: 2
+2026-12-12T17:06:24Z aarch64le s13516 start
+2026-12-12T17:08:04Z x86_64 s12519 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T17:08:05Z x86_64 s12519 end: trials: 1200  fail lines: 1
+2026-12-12T17:08:05Z x86_64 s12520 start
+2026-12-12T17:14:07Z x86_64 s12520 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T17:14:07Z x86_64 s12520 end: trials: 1200  fail lines: 0
+2026-12-12T17:14:07Z x86_64 s12521 start (dies)
+2026-12-12T17:14:27Z aarch64le s13516 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T17:14:27Z aarch64le s13516 end: trials: 1200  fail lines: 0
+2026-12-12T17:14:27Z aarch64le s13517 start (dies)
+2026-12-12T17:20:10Z x86_64 s12521 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T17:20:10Z x86_64 s12521 end: trials: 1200  fail lines: 1
+2026-12-12T17:20:10Z x86_64 s12522 start
+2026-12-12T17:20:30Z aarch64le s13517 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T17:20:30Z aarch64le s13517 end: trials: 1200  fail lines: 0
+2026-12-12T17:20:30Z aarch64le s13518 start
+2026-12-12T17:28:13Z x86_64 s12522 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T17:28:14Z x86_64 s12522 end: trials: 1200  fail lines: 0
+2026-12-12T17:28:14Z x86_64 s12523 start (dies)
+2026-12-12T17:28:33Z aarch64le s13518 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T17:28:33Z aarch64le s13518 end: trials: 1200  fail lines: 0
+2026-12-12T17:28:33Z aarch64le s13519 start (dies)
+2026-12-12T17:34:16Z x86_64 s12523 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T17:34:16Z x86_64 s12523 end: trials: 1200  fail lines: 0
+2026-12-12T17:34:16Z x86_64 s12524 start
+2026-12-12T17:34:36Z aarch64le s13519 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T17:34:36Z aarch64le s13519 end: trials: 1200  fail lines: 2
+2026-12-12T17:34:36Z aarch64le s13520 start
+2026-12-12T17:40:19Z x86_64 s12524 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T17:40:19Z x86_64 s12524 end: trials: 1200  fail lines: 0
+2026-12-12T17:40:19Z x86_64 s12525 start (dies)
+2026-12-12T17:40:39Z aarch64le s13520 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T17:40:39Z aarch64le s13520 end: trials: 1200  fail lines: 0
+2026-12-12T17:40:39Z aarch64le s13521 start (dies)
+2026-12-12T17:46:22Z x86_64 s12525 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T17:46:22Z x86_64 s12525 end: trials: 1200  fail lines: 0
+2026-12-12T17:46:22Z x86_64 s12526 start
+2026-12-12T17:46:42Z aarch64le s13521 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T17:46:42Z aarch64le s13521 end: trials: 1200  fail lines: 2
+2026-12-12T17:46:42Z aarch64le s13522 start
+2026-12-12T17:52:24Z x86_64 s12526 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T17:52:25Z x86_64 s12526 end: trials: 1200  fail lines: 0
+2026-12-12T17:52:25Z x86_64 s12527 start (dies)
+2026-12-12T17:54:45Z aarch64le s13522 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T17:54:46Z aarch64le s13522 end: trials: 1200  fail lines: 0
+2026-12-12T17:54:46Z aarch64le s13523 start (dies)
+2026-12-12T17:58:27Z x86_64 s12527 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T17:58:27Z x86_64 s12527 end: trials: 1200  fail lines: 1
+2026-12-12T17:58:27Z x86_64 s12528 start
+2026-12-12T18:00:48Z aarch64le s13523 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T18:00:49Z aarch64le s13523 end: trials: 1200  fail lines: 2
+2026-12-12T18:00:49Z aarch64le s13524 start
+2026-12-12T18:06:30Z x86_64 s12528 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T18:06:31Z x86_64 s12528 end: trials: 1200  fail lines: 0
+2026-12-12T18:06:31Z x86_64 s12529 start (dies)
+2026-12-12T18:06:51Z aarch64le s13524 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T18:06:52Z aarch64le s13524 end: trials: 1200  fail lines: 0
+2026-12-12T18:06:52Z aarch64le s13525 start (dies)
+2026-12-12T18:12:33Z x86_64 s12529 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T18:12:33Z x86_64 s12529 end: trials: 1200  fail lines: 0
+2026-12-12T18:12:33Z x86_64 s12530 start
+2026-12-12T18:12:54Z aarch64le s13525 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T18:12:55Z aarch64le s13525 end: trials: 1200  fail lines: 0
+2026-12-12T18:12:55Z aarch64le s13526 start
+2026-12-12T18:18:36Z x86_64 s12530 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T18:18:36Z x86_64 s12530 end: trials: 1200  fail lines: 0
+2026-12-12T18:18:36Z x86_64 s12531 start (dies)
+2026-12-12T18:18:57Z aarch64le s13526 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T18:18:58Z aarch64le s13526 end: trials: 1200  fail lines: 0
+2026-12-12T18:18:58Z aarch64le s13527 start (dies)
+2026-12-12T18:24:39Z x86_64 s12531 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T18:24:39Z x86_64 s12531 end: trials: 1200  fail lines: 0
+2026-12-12T18:24:39Z x86_64 s12532 start
+2026-12-12T18:25:00Z aarch64le s13527 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T18:25:01Z aarch64le s13527 end: trials: 1200  fail lines: 0
+2026-12-12T18:25:01Z aarch64le s13528 start
+2026-12-12T18:30:41Z x86_64 s12532 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T18:30:42Z x86_64 s12532 end: trials: 1200  fail lines: 0
+2026-12-12T18:30:42Z x86_64 s12533 start (dies)
+2026-12-12T18:31:03Z aarch64le s13528 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T18:31:04Z aarch64le s13528 end: trials: 1200  fail lines: 0
+2026-12-12T18:31:04Z aarch64le s13529 start (dies)
+2026-12-12T18:36:44Z x86_64 s12533 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T18:36:45Z x86_64 s12533 end: trials: 1200  fail lines: 0
+2026-12-12T18:36:45Z x86_64 s12534 start
+2026-12-12T18:37:06Z aarch64le s13529 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T18:37:07Z aarch64le s13529 end: trials: 1200  fail lines: 0
+2026-12-12T18:37:07Z aarch64le s13530 start
+2026-12-12T18:43:09Z aarch64le s13530 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T18:43:10Z aarch64le s13530 end: trials: 1200  fail lines: 0
+2026-12-12T18:43:10Z aarch64le s13531 start (dies)
+2026-12-12T18:44:47Z x86_64 s12534 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T18:44:48Z x86_64 s12534 end: trials: 1200  fail lines: 0
+2026-12-12T18:44:48Z x86_64 s12535 start (dies)
+2026-12-12T18:49:13Z aarch64le s13531 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T18:49:13Z aarch64le s13531 end: trials: 1200  fail lines: 0
+2026-12-12T18:49:13Z aarch64le s13532 start
+2026-12-12T18:50:50Z x86_64 s12535 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T18:50:51Z x86_64 s12535 end: trials: 1200  fail lines: 0
+2026-12-12T18:50:51Z x86_64 s12536 start
+2026-12-12T18:55:16Z aarch64le s13532 guest /data: /dev/hd0t179                 63M      7.3M       55M      12%  /data/          
+2026-12-12T18:55:16Z aarch64le s13532 end: trials: 1200  fail lines: 0
+2026-12-12T18:55:16Z aarch64le STOP file: no more batches
+2026-12-12T18:56:53Z x86_64 s12536 guest /data: /dev/hd0t179                 63M      8.5M       54M      14%  /data/          
+2026-12-12T18:56:53Z x86_64 s12536 end: trials: 1200  fail lines: 0
+2026-12-12T18:56:53Z x86_64 STOP file: no more batches
+2026-12-12T18:56:53Z DONE

@@ -1,0 +1,7114 @@
+{
+ "rounds": [
+  {
+   "round": "R8",
+   "desc": "R3 models + per-dataset let-through budgets (knapsack in training folds) + precision-95 fail",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     57,
+     5764,
+     [
+      0.0076,
+      0.0128
+     ]
+    ],
+    "to_person": [
+     5179,
+     11842,
+     [
+      0.4284,
+      0.4463
+     ]
+    ],
+    "good_committed": [
+     2883,
+     6078,
+     [
+      0.4618,
+      0.4869
+     ]
+    ],
+    "rejected": [
+     3723,
+     11842
+    ],
+    "reject_precision": [
+     3523,
+     3723,
+     [
+      0.9386,
+      0.9531
+     ]
+    ],
+    "goods_rejected": [
+     200,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      1,
+      261,
+      [
+       0.0007,
+       0.0214
+      ]
+     ],
+     "to_person": [
+      136,
+      356,
+      [
+       0.3331,
+       0.4335
+      ]
+     ],
+     "good_committed": [
+      4,
+      95,
+      [
+       0.0165,
+       0.1033
+      ]
+     ],
+     "rejected": [
+      215,
+      356
+     ],
+     "reject_precision": [
+      203,
+      215,
+      [
+       0.905,
+       0.9678
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      18,
+      355,
+      [
+       0.0323,
+       0.0787
+      ]
+     ],
+     "to_person": [
+      749,
+      3608,
+      [
+       0.1947,
+       0.2211
+      ]
+     ],
+     "good_committed": [
+      2566,
+      3253,
+      [
+       0.7744,
+       0.8025
+      ]
+     ],
+     "rejected": [
+      275,
+      3608
+     ],
+     "reject_precision": [
+      250,
+      275,
+      [
+       0.8692,
+       0.9377
+      ]
+     ],
+     "goods_rejected": [
+      25,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      7,
+      391,
+      [
+       0.0087,
+       0.0365
+      ]
+     ],
+     "to_person": [
+      484,
+      777,
+      [
+       0.5883,
+       0.6563
+      ]
+     ],
+     "good_committed": [
+      104,
+      386,
+      [
+       0.2276,
+       0.3158
+      ]
+     ],
+     "rejected": [
+      182,
+      777
+     ],
+     "reject_precision": [
+      178,
+      182,
+      [
+       0.9449,
+       0.9914
+      ]
+     ],
+     "goods_rejected": [
+      4,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      0,
+      2502,
+      [
+       0.0,
+       0.0015
+      ]
+     ],
+     "to_person": [
+      1365,
+      3253,
+      [
+       0.4028,
+       0.4367
+      ]
+     ],
+     "good_committed": [
+      0,
+      751,
+      [
+       0.0,
+       0.0051
+      ]
+     ],
+     "rejected": [
+      1888,
+      3253
+     ],
+     "reject_precision": [
+      1809,
+      1888,
+      [
+       0.9482,
+       0.9663
+      ]
+     ],
+     "goods_rejected": [
+      79,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      16,
+      564,
+      [
+       0.0175,
+       0.0456
+      ]
+     ],
+     "to_person": [
+      727,
+      1132,
+      [
+       0.6139,
+       0.6696
+      ]
+     ],
+     "good_committed": [
+      63,
+      568,
+      [
+       0.0877,
+       0.1394
+      ]
+     ],
+     "rejected": [
+      326,
+      1132
+     ],
+     "reject_precision": [
+      288,
+      326,
+      [
+       0.8441,
+       0.9139
+      ]
+     ],
+     "goods_rejected": [
+      38,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      14,
+      1425,
+      [
+       0.0059,
+       0.0164
+      ]
+     ],
+     "to_person": [
+      1315,
+      2185,
+      [
+       0.5811,
+       0.6222
+      ]
+     ],
+     "good_committed": [
+      142,
+      760,
+      [
+       0.1607,
+       0.2161
+      ]
+     ],
+     "rejected": [
+      714,
+      2185
+     ],
+     "reject_precision": [
+      680,
+      714,
+      [
+       0.9342,
+       0.9657
+      ]
+     ],
+     "goods_rejected": [
+      34,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      264,
+      365,
+      [
+       0.6752,
+       0.7667
+      ]
+     ],
+     "good_committed": [
+      4,
+      187,
+      [
+       0.0083,
+       0.0537
+      ]
+     ],
+     "rejected": [
+      96,
+      365
+     ],
+     "reject_precision": [
+      88,
+      96,
+      [
+       0.8441,
+       0.9572
+      ]
+     ],
+     "goods_rejected": [
+      8,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      139,
+      166,
+      [
+       0.7737,
+       0.8857
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      27,
+      166
+     ],
+     "reject_precision": [
+      27,
+      27,
+      [
+       0.8754,
+       1.0
+      ]
+     ],
+     "goods_rejected": [
+      0,
+      78
+     ]
+    }
+   },
+   "alphas_per_fold": {
+    "hsr": [
+     0.0,
+     0.0,
+     0.016,
+     0.0,
+     0.0
+    ],
+    "reassemble": [
+     0.048,
+     0.048,
+     0.048,
+     0.048,
+     0.048
+    ],
+    "droid:CLVR": [
+     0.016,
+     0.024,
+     0.032,
+     0.032,
+     0.032
+    ],
+    "droid:RAIL": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "droid:RPL": [
+     0.0,
+     0.016,
+     0.012,
+     0.008,
+     0.008
+    ],
+    "droid:TRI": [
+     0.016,
+     0.008,
+     0.004,
+     0.004,
+     0.008
+    ],
+    "droid:IRIS": [
+     0.0,
+     0.0,
+     0.0,
+     0.032,
+     0.008
+    ],
+    "droid:PennPAL": [
+     0.0,
+     0.0,
+     0.0,
+     0.008,
+     0.0
+    ]
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": "q_crop_bag",
+     "1": "q_gbm",
+     "2": "ftj_crop_lr",
+     "3": "q_gbm",
+     "4": "q_crop_bag"
+    },
+    "reassemble": {
+     "0": "rich_chr_gbm",
+     "1": "rich_bag",
+     "2": "inc",
+     "3": "rich_chr_gbm",
+     "4": "rich_bag"
+    },
+    "droid:CLVR": {
+     "0": "gbm_deep",
+     "1": "gbm_deep",
+     "2": "bag5",
+     "3": "gbm_deep",
+     "4": "gbm_deep"
+    },
+    "droid:RAIL": {
+     "0": "gbm_deep",
+     "1": "bag5",
+     "2": "gbm_deep",
+     "3": "gbm_deep",
+     "4": "gbm_deep"
+    },
+    "droid:RPL": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "bag5"
+    },
+    "droid:TRI": {
+     "0": "bag5",
+     "1": "gbm_deep",
+     "2": "bag5",
+     "3": "bag5",
+     "4": "bag5"
+    },
+    "droid:IRIS": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "gbm_deep"
+    },
+    "droid:PennPAL": {
+     "0": "gbm_deep",
+     "1": "gbm_deep",
+     "2": "bag5",
+     "3": "gbm_deep",
+     "4": "gbm_deep"
+    }
+   },
+   "meets_let_through": false,
+   "to_person_rate": 0.4373,
+   "gain": false
+  },
+  {
+   "round": "R9",
+   "desc": "R3 rule (one conformal let-through rate per dataset, alpha 0.8%; precision-95 fail) with REASSEMBLE temporal context and DROID camera streams added to the model pool",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     36,
+     5764,
+     [
+      0.0045,
+      0.0086
+     ]
+    ],
+    "to_person": [
+     6101,
+     11842,
+     [
+      0.5062,
+      0.5242
+     ]
+    ],
+    "good_committed": [
+     1762,
+     6078,
+     [
+      0.2786,
+      0.3014
+     ]
+    ],
+    "rejected": [
+     3943,
+     11842
+    ],
+    "reject_precision": [
+     3721,
+     3943,
+     [
+      0.9361,
+      0.9505
+     ]
+    ],
+    "goods_rejected": [
+     222,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      1,
+      261,
+      [
+       0.0007,
+       0.0214
+      ]
+     ],
+     "to_person": [
+      126,
+      356,
+      [
+       0.3061,
+       0.4049
+      ]
+     ],
+     "good_committed": [
+      14,
+      95,
+      [
+       0.0899,
+       0.2323
+      ]
+     ],
+     "rejected": [
+      215,
+      356
+     ],
+     "reject_precision": [
+      203,
+      215,
+      [
+       0.905,
+       0.9678
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      0,
+      355,
+      [
+       0.0,
+       0.0107
+      ]
+     ],
+     "to_person": [
+      1981,
+      3608,
+      [
+       0.5328,
+       0.5652
+      ]
+     ],
+     "good_committed": [
+      1352,
+      3253,
+      [
+       0.3988,
+       0.4326
+      ]
+     ],
+     "rejected": [
+      275,
+      3608
+     ],
+     "reject_precision": [
+      251,
+      275,
+      [
+       0.8734,
+       0.9407
+      ]
+     ],
+     "goods_rejected": [
+      24,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      0,
+      391,
+      [
+       0.0,
+       0.0097
+      ]
+     ],
+     "to_person": [
+      572,
+      777,
+      [
+       0.7041,
+       0.7659
+      ]
+     ],
+     "good_committed": [
+      21,
+      386,
+      [
+       0.0359,
+       0.0817
+      ]
+     ],
+     "rejected": [
+      184,
+      777
+     ],
+     "reject_precision": [
+      173,
+      184,
+      [
+       0.8961,
+       0.9663
+      ]
+     ],
+     "goods_rejected": [
+      11,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      17,
+      2502,
+      [
+       0.0042,
+       0.0109
+      ]
+     ],
+     "to_person": [
+      1003,
+      3253,
+      [
+       0.2927,
+       0.3244
+      ]
+     ],
+     "good_committed": [
+      182,
+      751,
+      [
+       0.2131,
+       0.2743
+      ]
+     ],
+     "rejected": [
+      2051,
+      3253
+     ],
+     "reject_precision": [
+      1960,
+      2051,
+      [
+       0.9458,
+       0.9637
+      ]
+     ],
+     "goods_rejected": [
+      91,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      7,
+      564,
+      [
+       0.006,
+       0.0254
+      ]
+     ],
+     "to_person": [
+      754,
+      1132,
+      [
+       0.6381,
+       0.6929
+      ]
+     ],
+     "good_committed": [
+      45,
+      568,
+      [
+       0.0597,
+       0.1044
+      ]
+     ],
+     "rejected": [
+      326,
+      1132
+     ],
+     "reject_precision": [
+      288,
+      326,
+      [
+       0.8441,
+       0.9139
+      ]
+     ],
+     "goods_rejected": [
+      38,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      10,
+      1425,
+      [
+       0.0038,
+       0.0129
+      ]
+     ],
+     "to_person": [
+      1267,
+      2185,
+      [
+       0.559,
+       0.6004
+      ]
+     ],
+     "good_committed": [
+      135,
+      760,
+      [
+       0.1521,
+       0.2064
+      ]
+     ],
+     "rejected": [
+      773,
+      2185
+     ],
+     "reject_precision": [
+      739,
+      773,
+      [
+       0.9392,
+       0.9684
+      ]
+     ],
+     "goods_rejected": [
+      34,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      247,
+      365,
+      [
+       0.6271,
+       0.7226
+      ]
+     ],
+     "good_committed": [
+      13,
+      187,
+      [
+       0.0411,
+       0.1153
+      ]
+     ],
+     "rejected": [
+      104,
+      365
+     ],
+     "reject_precision": [
+      93,
+      104,
+      [
+       0.8205,
+       0.9399
+      ]
+     ],
+     "goods_rejected": [
+      11,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      151,
+      166,
+      [
+       0.8563,
+       0.9445
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      15,
+      166
+     ],
+     "reject_precision": [
+      14,
+      15,
+      [
+       0.7018,
+       0.9881
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": "q_crop_bag",
+     "1": "q_gbm",
+     "2": "ftj_crop_lr",
+     "3": "q_gbm",
+     "4": "q_crop_bag"
+    },
+    "reassemble": {
+     "0": "prev_gbm",
+     "1": "prev_gbm",
+     "2": "prev_gbm",
+     "3": "rich_chr_gbm",
+     "4": "prev_rich_bag"
+    },
+    "droid:CLVR": {
+     "0": "gbm_deep",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam_lr"
+    },
+    "droid:RAIL": {
+     "0": "cam_bag",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam_bag"
+    },
+    "droid:RPL": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "bag5"
+    },
+    "droid:TRI": {
+     "0": "cam_bag",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam_bag"
+    },
+    "droid:IRIS": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "cam_lr",
+     "4": "gbm_deep"
+    },
+    "droid:PennPAL": {
+     "0": "gbm_deep",
+     "1": "cam_bag",
+     "2": "cam_lr",
+     "3": "cam_bag",
+     "4": "cam_bag"
+    }
+   },
+   "meets_let_through": true,
+   "to_person_rate": 0.5152,
+   "gain": true
+  },
+  {
+   "round": "R10",
+   "desc": "R9 ablation: temporal context only (no cameras)",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     34,
+     5764,
+     [
+      0.0042,
+      0.0082
+     ]
+    ],
+    "to_person": [
+     6414,
+     11842,
+     [
+      0.5326,
+      0.5506
+     ]
+    ],
+    "good_committed": [
+     1671,
+     6078,
+     [
+      0.2638,
+      0.2863
+     ]
+    ],
+    "rejected": [
+     3723,
+     11842
+    ],
+    "reject_precision": [
+     3524,
+     3723,
+     [
+      0.9389,
+      0.9533
+     ]
+    ],
+    "goods_rejected": [
+     199,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      1,
+      261,
+      [
+       0.0007,
+       0.0214
+      ]
+     ],
+     "to_person": [
+      126,
+      356,
+      [
+       0.3061,
+       0.4049
+      ]
+     ],
+     "good_committed": [
+      14,
+      95,
+      [
+       0.0899,
+       0.2323
+      ]
+     ],
+     "rejected": [
+      215,
+      356
+     ],
+     "reject_precision": [
+      203,
+      215,
+      [
+       0.905,
+       0.9678
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      0,
+      355,
+      [
+       0.0,
+       0.0107
+      ]
+     ],
+     "to_person": [
+      1981,
+      3608,
+      [
+       0.5328,
+       0.5652
+      ]
+     ],
+     "good_committed": [
+      1352,
+      3253,
+      [
+       0.3988,
+       0.4326
+      ]
+     ],
+     "rejected": [
+      275,
+      3608
+     ],
+     "reject_precision": [
+      251,
+      275,
+      [
+       0.8734,
+       0.9407
+      ]
+     ],
+     "goods_rejected": [
+      24,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      2,
+      391,
+      [
+       0.0014,
+       0.0185
+      ]
+     ],
+     "to_person": [
+      574,
+      777,
+      [
+       0.7067,
+       0.7684
+      ]
+     ],
+     "good_committed": [
+      19,
+      386,
+      [
+       0.0317,
+       0.0756
+      ]
+     ],
+     "rejected": [
+      182,
+      777
+     ],
+     "reject_precision": [
+      178,
+      182,
+      [
+       0.9449,
+       0.9914
+      ]
+     ],
+     "goods_rejected": [
+      4,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      10,
+      2502,
+      [
+       0.0022,
+       0.0073
+      ]
+     ],
+     "to_person": [
+      1264,
+      3253,
+      [
+       0.372,
+       0.4054
+      ]
+     ],
+     "good_committed": [
+      91,
+      751,
+      [
+       0.0997,
+       0.1465
+      ]
+     ],
+     "rejected": [
+      1888,
+      3253
+     ],
+     "reject_precision": [
+      1809,
+      1888,
+      [
+       0.9482,
+       0.9663
+      ]
+     ],
+     "goods_rejected": [
+      79,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      7,
+      564,
+      [
+       0.006,
+       0.0254
+      ]
+     ],
+     "to_person": [
+      754,
+      1132,
+      [
+       0.6381,
+       0.6929
+      ]
+     ],
+     "good_committed": [
+      45,
+      568,
+      [
+       0.0597,
+       0.1044
+      ]
+     ],
+     "rejected": [
+      326,
+      1132
+     ],
+     "reject_precision": [
+      288,
+      326,
+      [
+       0.8441,
+       0.9139
+      ]
+     ],
+     "goods_rejected": [
+      38,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      13,
+      1425,
+      [
+       0.0053,
+       0.0155
+      ]
+     ],
+     "to_person": [
+      1318,
+      2185,
+      [
+       0.5825,
+       0.6235
+      ]
+     ],
+     "good_committed": [
+      140,
+      760,
+      [
+       0.1583,
+       0.2133
+      ]
+     ],
+     "rejected": [
+      714,
+      2185
+     ],
+     "reject_precision": [
+      680,
+      714,
+      [
+       0.9342,
+       0.9657
+      ]
+     ],
+     "goods_rejected": [
+      34,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      258,
+      365,
+      [
+       0.6582,
+       0.7512
+      ]
+     ],
+     "good_committed": [
+      10,
+      187,
+      [
+       0.0293,
+       0.0956
+      ]
+     ],
+     "rejected": [
+      96,
+      365
+     ],
+     "reject_precision": [
+      88,
+      96,
+      [
+       0.8441,
+       0.9572
+      ]
+     ],
+     "goods_rejected": [
+      8,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      139,
+      166,
+      [
+       0.7737,
+       0.8857
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      27,
+      166
+     ],
+     "reject_precision": [
+      27,
+      27,
+      [
+       0.8754,
+       1.0
+      ]
+     ],
+     "goods_rejected": [
+      0,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": "q_crop_bag",
+     "1": "q_gbm",
+     "2": "ftj_crop_lr",
+     "3": "q_gbm",
+     "4": "q_crop_bag"
+    },
+    "reassemble": {
+     "0": "prev_gbm",
+     "1": "prev_gbm",
+     "2": "prev_gbm",
+     "3": "rich_chr_gbm",
+     "4": "prev_rich_bag"
+    },
+    "droid:CLVR": {
+     "0": "gbm_deep",
+     "1": "gbm_deep",
+     "2": "bag5",
+     "3": "gbm_deep",
+     "4": "gbm_deep"
+    },
+    "droid:RAIL": {
+     "0": "gbm_deep",
+     "1": "bag5",
+     "2": "gbm_deep",
+     "3": "gbm_deep",
+     "4": "gbm_deep"
+    },
+    "droid:RPL": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "bag5"
+    },
+    "droid:TRI": {
+     "0": "bag5",
+     "1": "gbm_deep",
+     "2": "bag5",
+     "3": "bag5",
+     "4": "bag5"
+    },
+    "droid:IRIS": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "gbm_deep"
+    },
+    "droid:PennPAL": {
+     "0": "gbm_deep",
+     "1": "gbm_deep",
+     "2": "bag5",
+     "3": "gbm_deep",
+     "4": "gbm_deep"
+    }
+   },
+   "meets_let_through": true,
+   "to_person_rate": 0.5416,
+   "gain": false
+  },
+  {
+   "round": "R11",
+   "desc": "R9 ablation: cameras only (no temporal context)",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     38,
+     5764,
+     [
+      0.0048,
+      0.009
+     ]
+    ],
+    "to_person": [
+     5917,
+     11842,
+     [
+      0.4907,
+      0.5087
+     ]
+    ],
+    "good_committed": [
+     1944,
+     6078,
+     [
+      0.3082,
+      0.3317
+     ]
+    ],
+    "rejected": [
+     3943,
+     11842
+    ],
+    "reject_precision": [
+     3720,
+     3943,
+     [
+      0.9358,
+      0.9502
+     ]
+    ],
+    "goods_rejected": [
+     223,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      1,
+      261,
+      [
+       0.0007,
+       0.0214
+      ]
+     ],
+     "to_person": [
+      126,
+      356,
+      [
+       0.3061,
+       0.4049
+      ]
+     ],
+     "good_committed": [
+      14,
+      95,
+      [
+       0.0899,
+       0.2323
+      ]
+     ],
+     "rejected": [
+      215,
+      356
+     ],
+     "reject_precision": [
+      203,
+      215,
+      [
+       0.905,
+       0.9678
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      1797,
+      3608,
+      [
+       0.4818,
+       0.5144
+      ]
+     ],
+     "good_committed": [
+      1534,
+      3253,
+      [
+       0.4545,
+       0.4887
+      ]
+     ],
+     "rejected": [
+      275,
+      3608
+     ],
+     "reject_precision": [
+      250,
+      275,
+      [
+       0.8692,
+       0.9377
+      ]
+     ],
+     "goods_rejected": [
+      25,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      0,
+      391,
+      [
+       0.0,
+       0.0097
+      ]
+     ],
+     "to_person": [
+      572,
+      777,
+      [
+       0.7041,
+       0.7659
+      ]
+     ],
+     "good_committed": [
+      21,
+      386,
+      [
+       0.0359,
+       0.0817
+      ]
+     ],
+     "rejected": [
+      184,
+      777
+     ],
+     "reject_precision": [
+      173,
+      184,
+      [
+       0.8961,
+       0.9663
+      ]
+     ],
+     "goods_rejected": [
+      11,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      17,
+      2502,
+      [
+       0.0042,
+       0.0109
+      ]
+     ],
+     "to_person": [
+      1003,
+      3253,
+      [
+       0.2927,
+       0.3244
+      ]
+     ],
+     "good_committed": [
+      182,
+      751,
+      [
+       0.2131,
+       0.2743
+      ]
+     ],
+     "rejected": [
+      2051,
+      3253
+     ],
+     "reject_precision": [
+      1960,
+      2051,
+      [
+       0.9458,
+       0.9637
+      ]
+     ],
+     "goods_rejected": [
+      91,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      7,
+      564,
+      [
+       0.006,
+       0.0254
+      ]
+     ],
+     "to_person": [
+      754,
+      1132,
+      [
+       0.6381,
+       0.6929
+      ]
+     ],
+     "good_committed": [
+      45,
+      568,
+      [
+       0.0597,
+       0.1044
+      ]
+     ],
+     "rejected": [
+      326,
+      1132
+     ],
+     "reject_precision": [
+      288,
+      326,
+      [
+       0.8441,
+       0.9139
+      ]
+     ],
+     "goods_rejected": [
+      38,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      10,
+      1425,
+      [
+       0.0038,
+       0.0129
+      ]
+     ],
+     "to_person": [
+      1267,
+      2185,
+      [
+       0.559,
+       0.6004
+      ]
+     ],
+     "good_committed": [
+      135,
+      760,
+      [
+       0.1521,
+       0.2064
+      ]
+     ],
+     "rejected": [
+      773,
+      2185
+     ],
+     "reject_precision": [
+      739,
+      773,
+      [
+       0.9392,
+       0.9684
+      ]
+     ],
+     "goods_rejected": [
+      34,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      247,
+      365,
+      [
+       0.6271,
+       0.7226
+      ]
+     ],
+     "good_committed": [
+      13,
+      187,
+      [
+       0.0411,
+       0.1153
+      ]
+     ],
+     "rejected": [
+      104,
+      365
+     ],
+     "reject_precision": [
+      93,
+      104,
+      [
+       0.8205,
+       0.9399
+      ]
+     ],
+     "goods_rejected": [
+      11,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      151,
+      166,
+      [
+       0.8563,
+       0.9445
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      15,
+      166
+     ],
+     "reject_precision": [
+      14,
+      15,
+      [
+       0.7018,
+       0.9881
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": "q_crop_bag",
+     "1": "q_gbm",
+     "2": "ftj_crop_lr",
+     "3": "q_gbm",
+     "4": "q_crop_bag"
+    },
+    "reassemble": {
+     "0": "rich_chr_gbm",
+     "1": "rich_bag",
+     "2": "inc",
+     "3": "rich_chr_gbm",
+     "4": "rich_bag"
+    },
+    "droid:CLVR": {
+     "0": "gbm_deep",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam_lr"
+    },
+    "droid:RAIL": {
+     "0": "cam_bag",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam_bag"
+    },
+    "droid:RPL": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "bag5"
+    },
+    "droid:TRI": {
+     "0": "cam_bag",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam_bag"
+    },
+    "droid:IRIS": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "cam_lr",
+     "4": "gbm_deep"
+    },
+    "droid:PennPAL": {
+     "0": "gbm_deep",
+     "1": "cam_bag",
+     "2": "cam_lr",
+     "3": "cam_bag",
+     "4": "cam_bag"
+    }
+   },
+   "meets_let_through": true,
+   "to_person_rate": 0.4997,
+   "gain": true
+  },
+  {
+   "round": "R12",
+   "desc": "R11 + DROID rank-average ensemble of the proprioception bag and the camera bag",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     39,
+     5764,
+     [
+      0.005,
+      0.0092
+     ]
+    ],
+    "to_person": [
+     6103,
+     11842,
+     [
+      0.5064,
+      0.5244
+     ]
+    ],
+    "good_committed": [
+     1948,
+     6078,
+     [
+      0.3089,
+      0.3323
+     ]
+    ],
+    "rejected": [
+     3752,
+     11842
+    ],
+    "reject_precision": [
+     3570,
+     3752,
+     [
+      0.9441,
+      0.9579
+     ]
+    ],
+    "goods_rejected": [
+     182,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      1,
+      261,
+      [
+       0.0007,
+       0.0214
+      ]
+     ],
+     "to_person": [
+      126,
+      356,
+      [
+       0.3061,
+       0.4049
+      ]
+     ],
+     "good_committed": [
+      14,
+      95,
+      [
+       0.0899,
+       0.2323
+      ]
+     ],
+     "rejected": [
+      215,
+      356
+     ],
+     "reject_precision": [
+      203,
+      215,
+      [
+       0.905,
+       0.9678
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      1797,
+      3608,
+      [
+       0.4818,
+       0.5144
+      ]
+     ],
+     "good_committed": [
+      1534,
+      3253,
+      [
+       0.4545,
+       0.4887
+      ]
+     ],
+     "rejected": [
+      275,
+      3608
+     ],
+     "reject_precision": [
+      250,
+      275,
+      [
+       0.8692,
+       0.9377
+      ]
+     ],
+     "goods_rejected": [
+      25,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      1,
+      391,
+      [
+       0.0005,
+       0.0143
+      ]
+     ],
+     "to_person": [
+      550,
+      777,
+      [
+       0.6749,
+       0.7387
+      ]
+     ],
+     "good_committed": [
+      37,
+      386,
+      [
+       0.0703,
+       0.1293
+      ]
+     ],
+     "rejected": [
+      189,
+      777
+     ],
+     "reject_precision": [
+      182,
+      189,
+      [
+       0.9255,
+       0.9819
+      ]
+     ],
+     "goods_rejected": [
+      7,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      16,
+      2502,
+      [
+       0.0039,
+       0.0104
+      ]
+     ],
+     "to_person": [
+      1084,
+      3253,
+      [
+       0.3172,
+       0.3496
+      ]
+     ],
+     "good_committed": [
+      154,
+      751,
+      [
+       0.1777,
+       0.2354
+      ]
+     ],
+     "rejected": [
+      1999,
+      3253
+     ],
+     "reject_precision": [
+      1917,
+      1999,
+      [
+       0.9494,
+       0.9668
+      ]
+     ],
+     "goods_rejected": [
+      82,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      9,
+      564,
+      [
+       0.0084,
+       0.03
+      ]
+     ],
+     "to_person": [
+      882,
+      1132,
+      [
+       0.7541,
+       0.8024
+      ]
+     ],
+     "good_committed": [
+      43,
+      568,
+      [
+       0.0567,
+       0.1004
+      ]
+     ],
+     "rejected": [
+      198,
+      1132
+     ],
+     "reject_precision": [
+      183,
+      198,
+      [
+       0.8788,
+       0.9536
+      ]
+     ],
+     "goods_rejected": [
+      15,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      10,
+      1425,
+      [
+       0.0038,
+       0.0129
+      ]
+     ],
+     "to_person": [
+      1243,
+      2185,
+      [
+       0.548,
+       0.5895
+      ]
+     ],
+     "good_committed": [
+      156,
+      760,
+      [
+       0.1781,
+       0.2354
+      ]
+     ],
+     "rejected": [
+      776,
+      2185
+     ],
+     "reject_precision": [
+      742,
+      776,
+      [
+       0.9394,
+       0.9685
+      ]
+     ],
+     "goods_rejected": [
+      34,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      0,
+      178,
+      [
+       0.0,
+       0.0211
+      ]
+     ],
+     "to_person": [
+      278,
+      365,
+      [
+       0.7153,
+       0.8025
+      ]
+     ],
+     "good_committed": [
+      10,
+      187,
+      [
+       0.0293,
+       0.0956
+      ]
+     ],
+     "rejected": [
+      77,
+      365
+     ],
+     "reject_precision": [
+      72,
+      77,
+      [
+       0.8568,
+       0.9719
+      ]
+     ],
+     "goods_rejected": [
+      5,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      143,
+      166,
+      [
+       0.8007,
+       0.9059
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      23,
+      166
+     ],
+     "reject_precision": [
+      21,
+      23,
+      [
+       0.732,
+       0.9758
+      ]
+     ],
+     "goods_rejected": [
+      2,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": "q_crop_bag",
+     "1": "q_gbm",
+     "2": "ftj_crop_lr",
+     "3": "q_gbm",
+     "4": "q_crop_bag"
+    },
+    "reassemble": {
+     "0": "rich_chr_gbm",
+     "1": "rich_bag",
+     "2": "inc",
+     "3": "rich_chr_gbm",
+     "4": "rich_bag"
+    },
+    "droid:CLVR": "rank-avg(bag5, cam_bag)",
+    "droid:RAIL": "rank-avg(bag5, cam_bag)",
+    "droid:RPL": "rank-avg(bag5, cam_bag)",
+    "droid:TRI": "rank-avg(bag5, cam_bag)",
+    "droid:IRIS": "rank-avg(bag5, cam_bag)",
+    "droid:PennPAL": "rank-avg(bag5, cam_bag)"
+   },
+   "meets_let_through": true,
+   "to_person_rate": 0.5154,
+   "gain": false
+  },
+  {
+   "round": "R13",
+   "desc": "R11 + a larger camera head (64 image PCs, 5-GBM bag) in the DROID model pool",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     41,
+     5764,
+     [
+      0.0052,
+      0.0096
+     ]
+    ],
+    "to_person": [
+     5896,
+     11842,
+     [
+      0.4889,
+      0.5069
+     ]
+    ],
+    "good_committed": [
+     1952,
+     6078,
+     [
+      0.3095,
+      0.333
+     ]
+    ],
+    "rejected": [
+     3953,
+     11842
+    ],
+    "reject_precision": [
+     3734,
+     3953,
+     [
+      0.937,
+      0.9513
+     ]
+    ],
+    "goods_rejected": [
+     219,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      1,
+      261,
+      [
+       0.0007,
+       0.0214
+      ]
+     ],
+     "to_person": [
+      126,
+      356,
+      [
+       0.3061,
+       0.4049
+      ]
+     ],
+     "good_committed": [
+      14,
+      95,
+      [
+       0.0899,
+       0.2323
+      ]
+     ],
+     "rejected": [
+      215,
+      356
+     ],
+     "reject_precision": [
+      203,
+      215,
+      [
+       0.905,
+       0.9678
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      1797,
+      3608,
+      [
+       0.4818,
+       0.5144
+      ]
+     ],
+     "good_committed": [
+      1534,
+      3253,
+      [
+       0.4545,
+       0.4887
+      ]
+     ],
+     "rejected": [
+      275,
+      3608
+     ],
+     "reject_precision": [
+      250,
+      275,
+      [
+       0.8692,
+       0.9377
+      ]
+     ],
+     "goods_rejected": [
+      25,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      0,
+      391,
+      [
+       0.0,
+       0.0097
+      ]
+     ],
+     "to_person": [
+      553,
+      777,
+      [
+       0.6789,
+       0.7425
+      ]
+     ],
+     "good_committed": [
+      25,
+      386,
+      [
+       0.0443,
+       0.0939
+      ]
+     ],
+     "rejected": [
+      199,
+      777
+     ],
+     "reject_precision": [
+      189,
+      199,
+      [
+       0.91,
+       0.9725
+      ]
+     ],
+     "goods_rejected": [
+      10,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      19,
+      2502,
+      [
+       0.0049,
+       0.0118
+      ]
+     ],
+     "to_person": [
+      1000,
+      3253,
+      [
+       0.2918,
+       0.3235
+      ]
+     ],
+     "good_committed": [
+      185,
+      751,
+      [
+       0.2169,
+       0.2784
+      ]
+     ],
+     "rejected": [
+      2049,
+      3253
+     ],
+     "reject_precision": [
+      1959,
+      2049,
+      [
+       0.9463,
+       0.9641
+      ]
+     ],
+     "goods_rejected": [
+      90,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      7,
+      564,
+      [
+       0.006,
+       0.0254
+      ]
+     ],
+     "to_person": [
+      754,
+      1132,
+      [
+       0.6381,
+       0.6929
+      ]
+     ],
+     "good_committed": [
+      45,
+      568,
+      [
+       0.0597,
+       0.1044
+      ]
+     ],
+     "rejected": [
+      326,
+      1132
+     ],
+     "reject_precision": [
+      288,
+      326,
+      [
+       0.8441,
+       0.9139
+      ]
+     ],
+     "goods_rejected": [
+      38,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      11,
+      1425,
+      [
+       0.0043,
+       0.0138
+      ]
+     ],
+     "to_person": [
+      1270,
+      2185,
+      [
+       0.5604,
+       0.6018
+      ]
+     ],
+     "good_committed": [
+      136,
+      760,
+      [
+       0.1533,
+       0.2078
+      ]
+     ],
+     "rejected": [
+      768,
+      2185
+     ],
+     "reject_precision": [
+      736,
+      768,
+      [
+       0.9418,
+       0.9703
+      ]
+     ],
+     "goods_rejected": [
+      32,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      247,
+      365,
+      [
+       0.6271,
+       0.7226
+      ]
+     ],
+     "good_committed": [
+      13,
+      187,
+      [
+       0.0411,
+       0.1153
+      ]
+     ],
+     "rejected": [
+      104,
+      365
+     ],
+     "reject_precision": [
+      93,
+      104,
+      [
+       0.8205,
+       0.9399
+      ]
+     ],
+     "goods_rejected": [
+      11,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      149,
+      166,
+      [
+       0.8421,
+       0.9351
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      17,
+      166
+     ],
+     "reject_precision": [
+      16,
+      17,
+      [
+       0.7302,
+       0.9895
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": "q_crop_bag",
+     "1": "q_gbm",
+     "2": "ftj_crop_lr",
+     "3": "q_gbm",
+     "4": "q_crop_bag"
+    },
+    "reassemble": {
+     "0": "rich_chr_gbm",
+     "1": "rich_bag",
+     "2": "inc",
+     "3": "rich_chr_gbm",
+     "4": "rich_bag"
+    },
+    "droid:CLVR": {
+     "0": "cam64_bag",
+     "1": "cam_bag",
+     "2": "cam64_bag",
+     "3": "cam64_bag",
+     "4": "cam_lr"
+    },
+    "droid:RAIL": {
+     "0": "cam64_bag",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam_bag"
+    },
+    "droid:RPL": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "bag5"
+    },
+    "droid:TRI": {
+     "0": "cam64_bag",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam64_bag",
+     "4": "cam_bag"
+    },
+    "droid:IRIS": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "cam_lr",
+     "4": "gbm_deep"
+    },
+    "droid:PennPAL": {
+     "0": "gbm_deep",
+     "1": "cam64_bag",
+     "2": "cam_lr",
+     "3": "cam_bag",
+     "4": "cam_bag"
+    }
+   },
+   "meets_let_through": true,
+   "to_person_rate": 0.4979,
+   "gain": true
+  },
+  {
+   "round": "R14",
+   "desc": "R13 pool; per fold a rank-average of the two configs with the highest inner AUC",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     45,
+     5764,
+     [
+      0.0058,
+      0.0104
+     ]
+    ],
+    "to_person": [
+     6074,
+     11842,
+     [
+      0.5039,
+      0.5219
+     ]
+    ],
+    "good_committed": [
+     1747,
+     6078,
+     [
+      0.2762,
+      0.2989
+     ]
+    ],
+    "rejected": [
+     3976,
+     11842
+    ],
+    "reject_precision": [
+     3771,
+     3976,
+     [
+      0.9411,
+      0.9549
+     ]
+    ],
+    "goods_rejected": [
+     205,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      2,
+      261,
+      [
+       0.0021,
+       0.0275
+      ]
+     ],
+     "to_person": [
+      131,
+      356,
+      [
+       0.3195,
+       0.4192
+      ]
+     ],
+     "good_committed": [
+      15,
+      95,
+      [
+       0.0981,
+       0.2443
+      ]
+     ],
+     "rejected": [
+      208,
+      356
+     ],
+     "reject_precision": [
+      198,
+      208,
+      [
+       0.9138,
+       0.9737
+      ]
+     ],
+     "goods_rejected": [
+      10,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      2001,
+      3608,
+      [
+       0.5383,
+       0.5708
+      ]
+     ],
+     "good_committed": [
+      1319,
+      3253,
+      [
+       0.3887,
+       0.4224
+      ]
+     ],
+     "rejected": [
+      286,
+      3608
+     ],
+     "reject_precision": [
+      259,
+      286,
+      [
+       0.8661,
+       0.9343
+      ]
+     ],
+     "goods_rejected": [
+      27,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      1,
+      391,
+      [
+       0.0005,
+       0.0143
+      ]
+     ],
+     "to_person": [
+      536,
+      777,
+      [
+       0.6564,
+       0.7214
+      ]
+     ],
+     "good_committed": [
+      31,
+      386,
+      [
+       0.0572,
+       0.1117
+      ]
+     ],
+     "rejected": [
+      209,
+      777
+     ],
+     "reject_precision": [
+      202,
+      209,
+      [
+       0.9325,
+       0.9837
+      ]
+     ],
+     "goods_rejected": [
+      7,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      18,
+      2502,
+      [
+       0.0046,
+       0.0113
+      ]
+     ],
+     "to_person": [
+      1002,
+      3253,
+      [
+       0.2924,
+       0.3241
+      ]
+     ],
+     "good_committed": [
+      184,
+      751,
+      [
+       0.2156,
+       0.277
+      ]
+     ],
+     "rejected": [
+      2049,
+      3253
+     ],
+     "reject_precision": [
+      1965,
+      2049,
+      [
+       0.9495,
+       0.9668
+      ]
+     ],
+     "goods_rejected": [
+      84,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      12,
+      564,
+      [
+       0.0122,
+       0.0368
+      ]
+     ],
+     "to_person": [
+      749,
+      1132,
+      [
+       0.6336,
+       0.6886
+      ]
+     ],
+     "good_committed": [
+      49,
+      568,
+      [
+       0.0659,
+       0.1122
+      ]
+     ],
+     "rejected": [
+      322,
+      1132
+     ],
+     "reject_precision": [
+      283,
+      322,
+      [
+       0.8387,
+       0.9101
+      ]
+     ],
+     "goods_rejected": [
+      39,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      9,
+      1425,
+      [
+       0.0033,
+       0.012
+      ]
+     ],
+     "to_person": [
+      1256,
+      2185,
+      [
+       0.554,
+       0.5954
+      ]
+     ],
+     "good_committed": [
+      143,
+      760,
+      [
+       0.162,
+       0.2175
+      ]
+     ],
+     "rejected": [
+      777,
+      2185
+     ],
+     "reject_precision": [
+      748,
+      777,
+      [
+       0.9469,
+       0.9739
+      ]
+     ],
+     "goods_rejected": [
+      29,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      253,
+      365,
+      [
+       0.644,
+       0.7382
+      ]
+     ],
+     "good_committed": [
+      6,
+      187,
+      [
+       0.0148,
+       0.0682
+      ]
+     ],
+     "rejected": [
+      105,
+      365
+     ],
+     "reject_precision": [
+      97,
+      105,
+      [
+       0.8568,
+       0.9609
+      ]
+     ],
+     "goods_rejected": [
+      8,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      146,
+      166,
+      [
+       0.8212,
+       0.9206
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      20,
+      166
+     ],
+     "reject_precision": [
+      19,
+      20,
+      [
+       0.7639,
+       0.9911
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": [
+      "q_crop_bag",
+      "q_gbm"
+     ],
+     "1": [
+      "q_gbm",
+      "q_crop_bag"
+     ],
+     "2": [
+      "ftj_crop_lr",
+      "inc"
+     ],
+     "3": [
+      "q_gbm",
+      "ftj_crop_lr"
+     ],
+     "4": [
+      "q_crop_bag",
+      "ftj_crop_lr"
+     ]
+    },
+    "reassemble": {
+     "0": [
+      "rich_chr_gbm",
+      "inc"
+     ],
+     "1": [
+      "rich_bag",
+      "inc"
+     ],
+     "2": [
+      "inc",
+      "rich_chr_gbm"
+     ],
+     "3": [
+      "rich_chr_gbm",
+      "inc"
+     ],
+     "4": [
+      "rich_bag",
+      "rich_chr_gbm"
+     ]
+    },
+    "droid:CLVR": {
+     "0": [
+      "cam64_bag",
+      "gbm_deep"
+     ],
+     "1": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "2": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "3": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "4": [
+      "cam_lr",
+      "gbm_deep"
+     ]
+    },
+    "droid:RAIL": {
+     "0": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "1": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "2": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "3": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "4": [
+      "cam_bag",
+      "cam64_bag"
+     ]
+    },
+    "droid:RPL": {
+     "0": [
+      "lr",
+      "cam_lr"
+     ],
+     "1": [
+      "lr",
+      "gbm_deep"
+     ],
+     "2": [
+      "lr",
+      "bag5"
+     ],
+     "3": [
+      "gbm_deep",
+      "bag5"
+     ],
+     "4": [
+      "bag5",
+      "gbm_deep"
+     ]
+    },
+    "droid:TRI": {
+     "0": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "1": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "2": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "3": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "4": [
+      "cam_bag",
+      "cam64_bag"
+     ]
+    },
+    "droid:IRIS": {
+     "0": [
+      "lr",
+      "gbm_deep"
+     ],
+     "1": [
+      "lr",
+      "cam_lr"
+     ],
+     "2": [
+      "lr",
+      "cam_lr"
+     ],
+     "3": [
+      "cam_lr",
+      "gbm_deep"
+     ],
+     "4": [
+      "gbm_deep",
+      "lr"
+     ]
+    },
+    "droid:PennPAL": {
+     "0": [
+      "gbm_deep",
+      "lr"
+     ],
+     "1": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "2": [
+      "cam_lr",
+      "cam_bag"
+     ],
+     "3": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "4": [
+      "cam_bag",
+      "cam64_bag"
+     ]
+    }
+   },
+   "meets_let_through": true,
+   "to_person_rate": 0.5129,
+   "gain": false
+  },
+  {
+   "round": "R15",
+   "desc": "R13 pool + camera head with 64 PCs and a deeper single GBM",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     42,
+     5764,
+     [
+      0.0054,
+      0.0098
+     ]
+    ],
+    "to_person": [
+     5855,
+     11842,
+     [
+      0.4854,
+      0.5034
+     ]
+    ],
+    "good_committed": [
+     1955,
+     6078,
+     [
+      0.31,
+      0.3335
+     ]
+    ],
+    "rejected": [
+     3990,
+     11842
+    ],
+    "reject_precision": [
+     3765,
+     3990,
+     [
+      0.936,
+      0.9503
+     ]
+    ],
+    "goods_rejected": [
+     225,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      1,
+      261,
+      [
+       0.0007,
+       0.0214
+      ]
+     ],
+     "to_person": [
+      126,
+      356,
+      [
+       0.3061,
+       0.4049
+      ]
+     ],
+     "good_committed": [
+      14,
+      95,
+      [
+       0.0899,
+       0.2323
+      ]
+     ],
+     "rejected": [
+      215,
+      356
+     ],
+     "reject_precision": [
+      203,
+      215,
+      [
+       0.905,
+       0.9678
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      1797,
+      3608,
+      [
+       0.4818,
+       0.5144
+      ]
+     ],
+     "good_committed": [
+      1534,
+      3253,
+      [
+       0.4545,
+       0.4887
+      ]
+     ],
+     "rejected": [
+      275,
+      3608
+     ],
+     "reject_precision": [
+      250,
+      275,
+      [
+       0.8692,
+       0.9377
+      ]
+     ],
+     "goods_rejected": [
+      25,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      0,
+      391,
+      [
+       0.0,
+       0.0097
+      ]
+     ],
+     "to_person": [
+      556,
+      777,
+      [
+       0.6829,
+       0.7462
+      ]
+     ],
+     "good_committed": [
+      19,
+      386,
+      [
+       0.0317,
+       0.0756
+      ]
+     ],
+     "rejected": [
+      202,
+      777
+     ],
+     "reject_precision": [
+      190,
+      202,
+      [
+       0.899,
+       0.9657
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      20,
+      2502,
+      [
+       0.0052,
+       0.0123
+      ]
+     ],
+     "to_person": [
+      967,
+      3253,
+      [
+       0.2818,
+       0.3132
+      ]
+     ],
+     "good_committed": [
+      194,
+      751,
+      [
+       0.2283,
+       0.2908
+      ]
+     ],
+     "rejected": [
+      2072,
+      3253
+     ],
+     "reject_precision": [
+      1978,
+      2072,
+      [
+       0.9448,
+       0.9628
+      ]
+     ],
+     "goods_rejected": [
+      94,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      7,
+      564,
+      [
+       0.006,
+       0.0254
+      ]
+     ],
+     "to_person": [
+      754,
+      1132,
+      [
+       0.6381,
+       0.6929
+      ]
+     ],
+     "good_committed": [
+      45,
+      568,
+      [
+       0.0597,
+       0.1044
+      ]
+     ],
+     "rejected": [
+      326,
+      1132
+     ],
+     "reject_precision": [
+      288,
+      326,
+      [
+       0.8441,
+       0.9139
+      ]
+     ],
+     "goods_rejected": [
+      38,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      11,
+      1425,
+      [
+       0.0043,
+       0.0138
+      ]
+     ],
+     "to_person": [
+      1270,
+      2185,
+      [
+       0.5604,
+       0.6018
+      ]
+     ],
+     "good_committed": [
+      136,
+      760,
+      [
+       0.1533,
+       0.2078
+      ]
+     ],
+     "rejected": [
+      768,
+      2185
+     ],
+     "reject_precision": [
+      736,
+      768,
+      [
+       0.9418,
+       0.9703
+      ]
+     ],
+     "goods_rejected": [
+      32,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      247,
+      365,
+      [
+       0.6271,
+       0.7226
+      ]
+     ],
+     "good_committed": [
+      13,
+      187,
+      [
+       0.0411,
+       0.1153
+      ]
+     ],
+     "rejected": [
+      104,
+      365
+     ],
+     "reject_precision": [
+      93,
+      104,
+      [
+       0.8205,
+       0.9399
+      ]
+     ],
+     "goods_rejected": [
+      11,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      138,
+      166,
+      [
+       0.767,
+       0.8806
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      28,
+      166
+     ],
+     "reject_precision": [
+      27,
+      28,
+      [
+       0.8229,
+       0.9937
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": "q_crop_bag",
+     "1": "q_gbm",
+     "2": "ftj_crop_lr",
+     "3": "q_gbm",
+     "4": "q_crop_bag"
+    },
+    "reassemble": {
+     "0": "rich_chr_gbm",
+     "1": "rich_bag",
+     "2": "inc",
+     "3": "rich_chr_gbm",
+     "4": "rich_bag"
+    },
+    "droid:CLVR": {
+     "0": "cam64_deep",
+     "1": "cam_bag",
+     "2": "cam64_bag",
+     "3": "cam64_deep",
+     "4": "cam_lr"
+    },
+    "droid:RAIL": {
+     "0": "cam64_deep",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam64_deep"
+    },
+    "droid:RPL": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "bag5"
+    },
+    "droid:TRI": {
+     "0": "cam64_bag",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam64_bag",
+     "4": "cam_bag"
+    },
+    "droid:IRIS": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "cam_lr",
+     "4": "gbm_deep"
+    },
+    "droid:PennPAL": {
+     "0": "cam64_deep",
+     "1": "cam64_bag",
+     "2": "cam64_deep",
+     "3": "cam64_deep",
+     "4": "cam_bag"
+    }
+   },
+   "meets_let_through": true,
+   "to_person_rate": 0.4944,
+   "gain": true
+  },
+  {
+   "round": "R16",
+   "desc": "R15 pool; per fold a rank-average of the two configs with the highest inner AUC",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     51,
+     5764,
+     [
+      0.0067,
+      0.0116
+     ]
+    ],
+    "to_person": [
+     6016,
+     11842,
+     [
+      0.499,
+      0.517
+     ]
+    ],
+    "good_committed": [
+     1761,
+     6078,
+     [
+      0.2785,
+      0.3013
+     ]
+    ],
+    "rejected": [
+     4014,
+     11842
+    ],
+    "reject_precision": [
+     3803,
+     4014,
+     [
+      0.9401,
+      0.9539
+     ]
+    ],
+    "goods_rejected": [
+     211,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      2,
+      261,
+      [
+       0.0021,
+       0.0275
+      ]
+     ],
+     "to_person": [
+      131,
+      356,
+      [
+       0.3195,
+       0.4192
+      ]
+     ],
+     "good_committed": [
+      15,
+      95,
+      [
+       0.0981,
+       0.2443
+      ]
+     ],
+     "rejected": [
+      208,
+      356
+     ],
+     "reject_precision": [
+      198,
+      208,
+      [
+       0.9138,
+       0.9737
+      ]
+     ],
+     "goods_rejected": [
+      10,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      2001,
+      3608,
+      [
+       0.5383,
+       0.5708
+      ]
+     ],
+     "good_committed": [
+      1319,
+      3253,
+      [
+       0.3887,
+       0.4224
+      ]
+     ],
+     "rejected": [
+      286,
+      3608
+     ],
+     "reject_precision": [
+      259,
+      286,
+      [
+       0.8661,
+       0.9343
+      ]
+     ],
+     "goods_rejected": [
+      27,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      1,
+      391,
+      [
+       0.0005,
+       0.0143
+      ]
+     ],
+     "to_person": [
+      539,
+      777,
+      [
+       0.6604,
+       0.7251
+      ]
+     ],
+     "good_committed": [
+      24,
+      386,
+      [
+       0.0421,
+       0.0908
+      ]
+     ],
+     "rejected": [
+      213,
+      777
+     ],
+     "reject_precision": [
+      205,
+      213,
+      [
+       0.9276,
+       0.9808
+      ]
+     ],
+     "goods_rejected": [
+      8,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      22,
+      2502,
+      [
+       0.0058,
+       0.0133
+      ]
+     ],
+     "to_person": [
+      978,
+      3253,
+      [
+       0.2851,
+       0.3166
+      ]
+     ],
+     "good_committed": [
+      198,
+      751,
+      [
+       0.2334,
+       0.2963
+      ]
+     ],
+     "rejected": [
+      2055,
+      3253
+     ],
+     "reject_precision": [
+      1964,
+      2055,
+      [
+       0.9459,
+       0.9638
+      ]
+     ],
+     "goods_rejected": [
+      91,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      12,
+      564,
+      [
+       0.0122,
+       0.0368
+      ]
+     ],
+     "to_person": [
+      749,
+      1132,
+      [
+       0.6336,
+       0.6886
+      ]
+     ],
+     "good_committed": [
+      49,
+      568,
+      [
+       0.0659,
+       0.1122
+      ]
+     ],
+     "rejected": [
+      322,
+      1132
+     ],
+     "reject_precision": [
+      283,
+      322,
+      [
+       0.8387,
+       0.9101
+      ]
+     ],
+     "goods_rejected": [
+      39,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      11,
+      1425,
+      [
+       0.0043,
+       0.0138
+      ]
+     ],
+     "to_person": [
+      1227,
+      2185,
+      [
+       0.5407,
+       0.5822
+      ]
+     ],
+     "good_committed": [
+      150,
+      760,
+      [
+       0.1706,
+       0.2272
+      ]
+     ],
+     "rejected": [
+      797,
+      2185
+     ],
+     "reject_precision": [
+      770,
+      797,
+      [
+       0.9512,
+       0.9766
+      ]
+     ],
+     "goods_rejected": [
+      27,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      253,
+      365,
+      [
+       0.644,
+       0.7382
+      ]
+     ],
+     "good_committed": [
+      6,
+      187,
+      [
+       0.0148,
+       0.0682
+      ]
+     ],
+     "rejected": [
+      105,
+      365
+     ],
+     "reject_precision": [
+      97,
+      105,
+      [
+       0.8568,
+       0.9609
+      ]
+     ],
+     "goods_rejected": [
+      8,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      138,
+      166,
+      [
+       0.767,
+       0.8806
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      28,
+      166
+     ],
+     "reject_precision": [
+      27,
+      28,
+      [
+       0.8229,
+       0.9937
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": [
+      "q_crop_bag",
+      "q_gbm"
+     ],
+     "1": [
+      "q_gbm",
+      "q_crop_bag"
+     ],
+     "2": [
+      "ftj_crop_lr",
+      "inc"
+     ],
+     "3": [
+      "q_gbm",
+      "ftj_crop_lr"
+     ],
+     "4": [
+      "q_crop_bag",
+      "ftj_crop_lr"
+     ]
+    },
+    "reassemble": {
+     "0": [
+      "rich_chr_gbm",
+      "inc"
+     ],
+     "1": [
+      "rich_bag",
+      "inc"
+     ],
+     "2": [
+      "inc",
+      "rich_chr_gbm"
+     ],
+     "3": [
+      "rich_chr_gbm",
+      "inc"
+     ],
+     "4": [
+      "rich_bag",
+      "rich_chr_gbm"
+     ]
+    },
+    "droid:CLVR": {
+     "0": [
+      "cam64_deep",
+      "cam64_bag"
+     ],
+     "1": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "2": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "3": [
+      "cam64_deep",
+      "cam64_bag"
+     ],
+     "4": [
+      "cam_lr",
+      "gbm_deep"
+     ]
+    },
+    "droid:RAIL": {
+     "0": [
+      "cam64_deep",
+      "cam64_bag"
+     ],
+     "1": [
+      "cam_bag",
+      "cam64_deep"
+     ],
+     "2": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "3": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "4": [
+      "cam64_deep",
+      "cam_bag"
+     ]
+    },
+    "droid:RPL": {
+     "0": [
+      "lr",
+      "cam_lr"
+     ],
+     "1": [
+      "lr",
+      "gbm_deep"
+     ],
+     "2": [
+      "lr",
+      "bag5"
+     ],
+     "3": [
+      "gbm_deep",
+      "bag5"
+     ],
+     "4": [
+      "bag5",
+      "gbm_deep"
+     ]
+    },
+    "droid:TRI": {
+     "0": [
+      "cam64_bag",
+      "cam64_deep"
+     ],
+     "1": [
+      "cam_bag",
+      "cam64_deep"
+     ],
+     "2": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "3": [
+      "cam64_bag",
+      "cam64_deep"
+     ],
+     "4": [
+      "cam_bag",
+      "cam64_bag"
+     ]
+    },
+    "droid:IRIS": {
+     "0": [
+      "lr",
+      "gbm_deep"
+     ],
+     "1": [
+      "lr",
+      "cam_lr"
+     ],
+     "2": [
+      "lr",
+      "cam_lr"
+     ],
+     "3": [
+      "cam_lr",
+      "gbm_deep"
+     ],
+     "4": [
+      "gbm_deep",
+      "lr"
+     ]
+    },
+    "droid:PennPAL": {
+     "0": [
+      "cam64_deep",
+      "gbm_deep"
+     ],
+     "1": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "2": [
+      "cam64_deep",
+      "cam_lr"
+     ],
+     "3": [
+      "cam64_deep",
+      "cam_bag"
+     ],
+     "4": [
+      "cam_bag",
+      "cam64_bag"
+     ]
+    }
+   },
+   "meets_let_through": false,
+   "to_person_rate": 0.508,
+   "gain": false
+  },
+  {
+   "round": "R17",
+   "desc": "R15 pool + camera head with 128 PCs and a deeper single GBM",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     42,
+     5764,
+     [
+      0.0054,
+      0.0098
+     ]
+    ],
+    "to_person": [
+     5825,
+     11842,
+     [
+      0.4829,
+      0.5009
+     ]
+    ],
+    "good_committed": [
+     1944,
+     6078,
+     [
+      0.3082,
+      0.3317
+     ]
+    ],
+    "rejected": [
+     4031,
+     11842
+    ],
+    "reject_precision": [
+     3803,
+     4031,
+     [
+      0.9359,
+      0.9502
+     ]
+    ],
+    "goods_rejected": [
+     228,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      1,
+      261,
+      [
+       0.0007,
+       0.0214
+      ]
+     ],
+     "to_person": [
+      126,
+      356,
+      [
+       0.3061,
+       0.4049
+      ]
+     ],
+     "good_committed": [
+      14,
+      95,
+      [
+       0.0899,
+       0.2323
+      ]
+     ],
+     "rejected": [
+      215,
+      356
+     ],
+     "reject_precision": [
+      203,
+      215,
+      [
+       0.905,
+       0.9678
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      1797,
+      3608,
+      [
+       0.4818,
+       0.5144
+      ]
+     ],
+     "good_committed": [
+      1534,
+      3253,
+      [
+       0.4545,
+       0.4887
+      ]
+     ],
+     "rejected": [
+      275,
+      3608
+     ],
+     "reject_precision": [
+      250,
+      275,
+      [
+       0.8692,
+       0.9377
+      ]
+     ],
+     "goods_rejected": [
+      25,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      0,
+      391,
+      [
+       0.0,
+       0.0097
+      ]
+     ],
+     "to_person": [
+      544,
+      777,
+      [
+       0.667,
+       0.7313
+      ]
+     ],
+     "good_committed": [
+      19,
+      386,
+      [
+       0.0317,
+       0.0756
+      ]
+     ],
+     "rejected": [
+      214,
+      777
+     ],
+     "reject_precision": [
+      205,
+      214,
+      [
+       0.922,
+       0.9777
+      ]
+     ],
+     "goods_rejected": [
+      9,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      21,
+      2502,
+      [
+       0.0055,
+       0.0128
+      ]
+     ],
+     "to_person": [
+      958,
+      3253,
+      [
+       0.2791,
+       0.3104
+      ]
+     ],
+     "good_committed": [
+      185,
+      751,
+      [
+       0.2169,
+       0.2784
+      ]
+     ],
+     "rejected": [
+      2089,
+      3253
+     ],
+     "reject_precision": [
+      1991,
+      2089,
+      [
+       0.9432,
+       0.9614
+      ]
+     ],
+     "goods_rejected": [
+      98,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      7,
+      564,
+      [
+       0.006,
+       0.0254
+      ]
+     ],
+     "to_person": [
+      754,
+      1132,
+      [
+       0.6381,
+       0.6929
+      ]
+     ],
+     "good_committed": [
+      45,
+      568,
+      [
+       0.0597,
+       0.1044
+      ]
+     ],
+     "rejected": [
+      326,
+      1132
+     ],
+     "reject_precision": [
+      288,
+      326,
+      [
+       0.8441,
+       0.9139
+      ]
+     ],
+     "goods_rejected": [
+      38,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      10,
+      1425,
+      [
+       0.0038,
+       0.0129
+      ]
+     ],
+     "to_person": [
+      1261,
+      2185,
+      [
+       0.5563,
+       0.5977
+      ]
+     ],
+     "good_committed": [
+      134,
+      760,
+      [
+       0.1509,
+       0.205
+      ]
+     ],
+     "rejected": [
+      780,
+      2185
+     ],
+     "reject_precision": [
+      746,
+      780,
+      [
+       0.9397,
+       0.9686
+      ]
+     ],
+     "goods_rejected": [
+      34,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      247,
+      365,
+      [
+       0.6271,
+       0.7226
+      ]
+     ],
+     "good_committed": [
+      13,
+      187,
+      [
+       0.0411,
+       0.1153
+      ]
+     ],
+     "rejected": [
+      104,
+      365
+     ],
+     "reject_precision": [
+      93,
+      104,
+      [
+       0.8205,
+       0.9399
+      ]
+     ],
+     "goods_rejected": [
+      11,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      138,
+      166,
+      [
+       0.767,
+       0.8806
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      28,
+      166
+     ],
+     "reject_precision": [
+      27,
+      28,
+      [
+       0.8229,
+       0.9937
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": "q_crop_bag",
+     "1": "q_gbm",
+     "2": "ftj_crop_lr",
+     "3": "q_gbm",
+     "4": "q_crop_bag"
+    },
+    "reassemble": {
+     "0": "rich_chr_gbm",
+     "1": "rich_bag",
+     "2": "inc",
+     "3": "rich_chr_gbm",
+     "4": "rich_bag"
+    },
+    "droid:CLVR": {
+     "0": "cam64_deep",
+     "1": "cam_bag",
+     "2": "cam64_bag",
+     "3": "cam64_deep",
+     "4": "cam128_deep"
+    },
+    "droid:RAIL": {
+     "0": "cam128_deep",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam128_deep"
+    },
+    "droid:RPL": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "bag5"
+    },
+    "droid:TRI": {
+     "0": "cam64_bag",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam128_deep",
+     "4": "cam_bag"
+    },
+    "droid:IRIS": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "cam_lr",
+     "4": "gbm_deep"
+    },
+    "droid:PennPAL": {
+     "0": "cam64_deep",
+     "1": "cam64_bag",
+     "2": "cam64_deep",
+     "3": "cam64_deep",
+     "4": "cam_bag"
+    }
+   },
+   "meets_let_through": true,
+   "to_person_rate": 0.4919,
+   "gain": true
+  },
+  {
+   "round": "R18",
+   "desc": "R17 pool; per fold a rank-average of the two configs with the highest inner AUC",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     51,
+     5764,
+     [
+      0.0067,
+      0.0116
+     ]
+    ],
+    "to_person": [
+     5986,
+     11842,
+     [
+      0.4965,
+      0.5145
+     ]
+    ],
+    "good_committed": [
+     1759,
+     6078,
+     [
+      0.2781,
+      0.3009
+     ]
+    ],
+    "rejected": [
+     4046,
+     11842
+    ],
+    "reject_precision": [
+     3827,
+     4046,
+     [
+      0.9385,
+      0.9524
+     ]
+    ],
+    "goods_rejected": [
+     219,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      2,
+      261,
+      [
+       0.0021,
+       0.0275
+      ]
+     ],
+     "to_person": [
+      131,
+      356,
+      [
+       0.3195,
+       0.4192
+      ]
+     ],
+     "good_committed": [
+      15,
+      95,
+      [
+       0.0981,
+       0.2443
+      ]
+     ],
+     "rejected": [
+      208,
+      356
+     ],
+     "reject_precision": [
+      198,
+      208,
+      [
+       0.9138,
+       0.9737
+      ]
+     ],
+     "goods_rejected": [
+      10,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      2001,
+      3608,
+      [
+       0.5383,
+       0.5708
+      ]
+     ],
+     "good_committed": [
+      1319,
+      3253,
+      [
+       0.3887,
+       0.4224
+      ]
+     ],
+     "rejected": [
+      286,
+      3608
+     ],
+     "reject_precision": [
+      259,
+      286,
+      [
+       0.8661,
+       0.9343
+      ]
+     ],
+     "goods_rejected": [
+      27,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      0,
+      391,
+      [
+       0.0,
+       0.0097
+      ]
+     ],
+     "to_person": [
+      541,
+      777,
+      [
+       0.663,
+       0.7276
+      ]
+     ],
+     "good_committed": [
+      24,
+      386,
+      [
+       0.0421,
+       0.0908
+      ]
+     ],
+     "rejected": [
+      212,
+      777
+     ],
+     "reject_precision": [
+      204,
+      212,
+      [
+       0.9273,
+       0.9808
+      ]
+     ],
+     "goods_rejected": [
+      8,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      23,
+      2502,
+      [
+       0.0061,
+       0.0138
+      ]
+     ],
+     "to_person": [
+      959,
+      3253,
+      [
+       0.2794,
+       0.3107
+      ]
+     ],
+     "good_committed": [
+      198,
+      751,
+      [
+       0.2334,
+       0.2963
+      ]
+     ],
+     "rejected": [
+      2073,
+      3253
+     ],
+     "reject_precision": [
+      1980,
+      2073,
+      [
+       0.9454,
+       0.9632
+      ]
+     ],
+     "goods_rejected": [
+      93,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      12,
+      564,
+      [
+       0.0122,
+       0.0368
+      ]
+     ],
+     "to_person": [
+      749,
+      1132,
+      [
+       0.6336,
+       0.6886
+      ]
+     ],
+     "good_committed": [
+      49,
+      568,
+      [
+       0.0659,
+       0.1122
+      ]
+     ],
+     "rejected": [
+      322,
+      1132
+     ],
+     "reject_precision": [
+      283,
+      322,
+      [
+       0.8387,
+       0.9101
+      ]
+     ],
+     "goods_rejected": [
+      39,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      11,
+      1425,
+      [
+       0.0043,
+       0.0138
+      ]
+     ],
+     "to_person": [
+      1207,
+      2185,
+      [
+       0.5315,
+       0.5731
+      ]
+     ],
+     "good_committed": [
+      148,
+      760,
+      [
+       0.1681,
+       0.2244
+      ]
+     ],
+     "rejected": [
+      819,
+      2185
+     ],
+     "reject_precision": [
+      786,
+      819,
+      [
+       0.944,
+       0.9712
+      ]
+     ],
+     "goods_rejected": [
+      33,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      253,
+      365,
+      [
+       0.644,
+       0.7382
+      ]
+     ],
+     "good_committed": [
+      6,
+      187,
+      [
+       0.0148,
+       0.0682
+      ]
+     ],
+     "rejected": [
+      105,
+      365
+     ],
+     "reject_precision": [
+      97,
+      105,
+      [
+       0.8568,
+       0.9609
+      ]
+     ],
+     "goods_rejected": [
+      8,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      145,
+      166,
+      [
+       0.8143,
+       0.9157
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      21,
+      166
+     ],
+     "reject_precision": [
+      20,
+      21,
+      [
+       0.7733,
+       0.9915
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": [
+      "q_crop_bag",
+      "q_gbm"
+     ],
+     "1": [
+      "q_gbm",
+      "q_crop_bag"
+     ],
+     "2": [
+      "ftj_crop_lr",
+      "inc"
+     ],
+     "3": [
+      "q_gbm",
+      "ftj_crop_lr"
+     ],
+     "4": [
+      "q_crop_bag",
+      "ftj_crop_lr"
+     ]
+    },
+    "reassemble": {
+     "0": [
+      "rich_chr_gbm",
+      "inc"
+     ],
+     "1": [
+      "rich_bag",
+      "inc"
+     ],
+     "2": [
+      "inc",
+      "rich_chr_gbm"
+     ],
+     "3": [
+      "rich_chr_gbm",
+      "inc"
+     ],
+     "4": [
+      "rich_bag",
+      "rich_chr_gbm"
+     ]
+    },
+    "droid:CLVR": {
+     "0": [
+      "cam64_deep",
+      "cam64_bag"
+     ],
+     "1": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "2": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "3": [
+      "cam64_deep",
+      "cam64_bag"
+     ],
+     "4": [
+      "cam128_deep",
+      "cam_lr"
+     ]
+    },
+    "droid:RAIL": {
+     "0": [
+      "cam128_deep",
+      "cam64_deep"
+     ],
+     "1": [
+      "cam_bag",
+      "cam64_deep"
+     ],
+     "2": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "3": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "4": [
+      "cam128_deep",
+      "cam64_deep"
+     ]
+    },
+    "droid:RPL": {
+     "0": [
+      "lr",
+      "cam_lr"
+     ],
+     "1": [
+      "lr",
+      "gbm_deep"
+     ],
+     "2": [
+      "lr",
+      "bag5"
+     ],
+     "3": [
+      "gbm_deep",
+      "bag5"
+     ],
+     "4": [
+      "bag5",
+      "gbm_deep"
+     ]
+    },
+    "droid:TRI": {
+     "0": [
+      "cam64_bag",
+      "cam64_deep"
+     ],
+     "1": [
+      "cam_bag",
+      "cam128_deep"
+     ],
+     "2": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "3": [
+      "cam128_deep",
+      "cam64_bag"
+     ],
+     "4": [
+      "cam_bag",
+      "cam128_deep"
+     ]
+    },
+    "droid:IRIS": {
+     "0": [
+      "lr",
+      "gbm_deep"
+     ],
+     "1": [
+      "lr",
+      "cam_lr"
+     ],
+     "2": [
+      "lr",
+      "cam_lr"
+     ],
+     "3": [
+      "cam_lr",
+      "gbm_deep"
+     ],
+     "4": [
+      "gbm_deep",
+      "lr"
+     ]
+    },
+    "droid:PennPAL": {
+     "0": [
+      "cam64_deep",
+      "gbm_deep"
+     ],
+     "1": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "2": [
+      "cam64_deep",
+      "cam_lr"
+     ],
+     "3": [
+      "cam64_deep",
+      "cam128_deep"
+     ],
+     "4": [
+      "cam_bag",
+      "cam64_bag"
+     ]
+    }
+   },
+   "meets_let_through": false,
+   "to_person_rate": 0.5055,
+   "gain": false
+  },
+  {
+   "round": "R19",
+   "desc": "R17 pool + camera head with 128 PCs and a 5-GBM bag",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     42,
+     5764,
+     [
+      0.0054,
+      0.0098
+     ]
+    ],
+    "to_person": [
+     5808,
+     11842,
+     [
+      0.4815,
+      0.4995
+     ]
+    ],
+    "good_committed": [
+     1952,
+     6078,
+     [
+      0.3095,
+      0.333
+     ]
+    ],
+    "rejected": [
+     4040,
+     11842
+    ],
+    "reject_precision": [
+     3811,
+     4040,
+     [
+      0.9358,
+      0.95
+     ]
+    ],
+    "goods_rejected": [
+     229,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      1,
+      261,
+      [
+       0.0007,
+       0.0214
+      ]
+     ],
+     "to_person": [
+      126,
+      356,
+      [
+       0.3061,
+       0.4049
+      ]
+     ],
+     "good_committed": [
+      14,
+      95,
+      [
+       0.0899,
+       0.2323
+      ]
+     ],
+     "rejected": [
+      215,
+      356
+     ],
+     "reject_precision": [
+      203,
+      215,
+      [
+       0.905,
+       0.9678
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      1797,
+      3608,
+      [
+       0.4818,
+       0.5144
+      ]
+     ],
+     "good_committed": [
+      1534,
+      3253,
+      [
+       0.4545,
+       0.4887
+      ]
+     ],
+     "rejected": [
+      275,
+      3608
+     ],
+     "reject_precision": [
+      250,
+      275,
+      [
+       0.8692,
+       0.9377
+      ]
+     ],
+     "goods_rejected": [
+      25,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      0,
+      391,
+      [
+       0.0,
+       0.0097
+      ]
+     ],
+     "to_person": [
+      544,
+      777,
+      [
+       0.667,
+       0.7313
+      ]
+     ],
+     "good_committed": [
+      19,
+      386,
+      [
+       0.0317,
+       0.0756
+      ]
+     ],
+     "rejected": [
+      214,
+      777
+     ],
+     "reject_precision": [
+      205,
+      214,
+      [
+       0.922,
+       0.9777
+      ]
+     ],
+     "goods_rejected": [
+      9,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      21,
+      2502,
+      [
+       0.0055,
+       0.0128
+      ]
+     ],
+     "to_person": [
+      958,
+      3253,
+      [
+       0.2791,
+       0.3104
+      ]
+     ],
+     "good_committed": [
+      185,
+      751,
+      [
+       0.2169,
+       0.2784
+      ]
+     ],
+     "rejected": [
+      2089,
+      3253
+     ],
+     "reject_precision": [
+      1991,
+      2089,
+      [
+       0.9432,
+       0.9614
+      ]
+     ],
+     "goods_rejected": [
+      98,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      7,
+      564,
+      [
+       0.006,
+       0.0254
+      ]
+     ],
+     "to_person": [
+      754,
+      1132,
+      [
+       0.6381,
+       0.6929
+      ]
+     ],
+     "good_committed": [
+      45,
+      568,
+      [
+       0.0597,
+       0.1044
+      ]
+     ],
+     "rejected": [
+      326,
+      1132
+     ],
+     "reject_precision": [
+      288,
+      326,
+      [
+       0.8441,
+       0.9139
+      ]
+     ],
+     "goods_rejected": [
+      38,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      10,
+      1425,
+      [
+       0.0038,
+       0.0129
+      ]
+     ],
+     "to_person": [
+      1244,
+      2185,
+      [
+       0.5485,
+       0.59
+      ]
+     ],
+     "good_committed": [
+      142,
+      760,
+      [
+       0.1607,
+       0.2161
+      ]
+     ],
+     "rejected": [
+      789,
+      2185
+     ],
+     "reject_precision": [
+      754,
+      789,
+      [
+       0.9389,
+       0.9679
+      ]
+     ],
+     "goods_rejected": [
+      35,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      247,
+      365,
+      [
+       0.6271,
+       0.7226
+      ]
+     ],
+     "good_committed": [
+      13,
+      187,
+      [
+       0.0411,
+       0.1153
+      ]
+     ],
+     "rejected": [
+      104,
+      365
+     ],
+     "reject_precision": [
+      93,
+      104,
+      [
+       0.8205,
+       0.9399
+      ]
+     ],
+     "goods_rejected": [
+      11,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      138,
+      166,
+      [
+       0.767,
+       0.8806
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      28,
+      166
+     ],
+     "reject_precision": [
+      27,
+      28,
+      [
+       0.8229,
+       0.9937
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": "q_crop_bag",
+     "1": "q_gbm",
+     "2": "ftj_crop_lr",
+     "3": "q_gbm",
+     "4": "q_crop_bag"
+    },
+    "reassemble": {
+     "0": "rich_chr_gbm",
+     "1": "rich_bag",
+     "2": "inc",
+     "3": "rich_chr_gbm",
+     "4": "rich_bag"
+    },
+    "droid:CLVR": {
+     "0": "cam64_deep",
+     "1": "cam_bag",
+     "2": "cam64_bag",
+     "3": "cam64_deep",
+     "4": "cam128_deep"
+    },
+    "droid:RAIL": {
+     "0": "cam128_deep",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam128_deep"
+    },
+    "droid:RPL": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "bag5"
+    },
+    "droid:TRI": {
+     "0": "cam64_bag",
+     "1": "cam128_bag",
+     "2": "cam_bag",
+     "3": "cam128_deep",
+     "4": "cam_bag"
+    },
+    "droid:IRIS": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "cam_lr",
+     "4": "gbm_deep"
+    },
+    "droid:PennPAL": {
+     "0": "cam64_deep",
+     "1": "cam64_bag",
+     "2": "cam64_deep",
+     "3": "cam64_deep",
+     "4": "cam_bag"
+    }
+   },
+   "meets_let_through": true,
+   "to_person_rate": 0.4905,
+   "gain": true
+  },
+  {
+   "round": "R20",
+   "desc": "R19 pool; per fold a rank-average of the two configs with the highest inner AUC",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     52,
+     5764,
+     [
+      0.0069,
+      0.0118
+     ]
+    ],
+    "to_person": [
+     5986,
+     11842,
+     [
+      0.4965,
+      0.5145
+     ]
+    ],
+    "good_committed": [
+     1764,
+     6078,
+     [
+      0.279,
+      0.3018
+     ]
+    ],
+    "rejected": [
+     4040,
+     11842
+    ],
+    "reject_precision": [
+     3825,
+     4040,
+     [
+      0.9394,
+      0.9533
+     ]
+    ],
+    "goods_rejected": [
+     215,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      2,
+      261,
+      [
+       0.0021,
+       0.0275
+      ]
+     ],
+     "to_person": [
+      131,
+      356,
+      [
+       0.3195,
+       0.4192
+      ]
+     ],
+     "good_committed": [
+      15,
+      95,
+      [
+       0.0981,
+       0.2443
+      ]
+     ],
+     "rejected": [
+      208,
+      356
+     ],
+     "reject_precision": [
+      198,
+      208,
+      [
+       0.9138,
+       0.9737
+      ]
+     ],
+     "goods_rejected": [
+      10,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      2001,
+      3608,
+      [
+       0.5383,
+       0.5708
+      ]
+     ],
+     "good_committed": [
+      1319,
+      3253,
+      [
+       0.3887,
+       0.4224
+      ]
+     ],
+     "rejected": [
+      286,
+      3608
+     ],
+     "reject_precision": [
+      259,
+      286,
+      [
+       0.8661,
+       0.9343
+      ]
+     ],
+     "goods_rejected": [
+      27,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      0,
+      391,
+      [
+       0.0,
+       0.0097
+      ]
+     ],
+     "to_person": [
+      538,
+      777,
+      [
+       0.6591,
+       0.7238
+      ]
+     ],
+     "good_committed": [
+      29,
+      386,
+      [
+       0.0528,
+       0.1058
+      ]
+     ],
+     "rejected": [
+      210,
+      777
+     ],
+     "reject_precision": [
+      203,
+      210,
+      [
+       0.9328,
+       0.9838
+      ]
+     ],
+     "goods_rejected": [
+      7,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      24,
+      2502,
+      [
+       0.0065,
+       0.0142
+      ]
+     ],
+     "to_person": [
+      955,
+      3253,
+      [
+       0.2782,
+       0.3095
+      ]
+     ],
+     "good_committed": [
+      199,
+      751,
+      [
+       0.2347,
+       0.2977
+      ]
+     ],
+     "rejected": [
+      2075,
+      3253
+     ],
+     "reject_precision": [
+      1983,
+      2075,
+      [
+       0.9459,
+       0.9637
+      ]
+     ],
+     "goods_rejected": [
+      92,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      12,
+      564,
+      [
+       0.0122,
+       0.0368
+      ]
+     ],
+     "to_person": [
+      749,
+      1132,
+      [
+       0.6336,
+       0.6886
+      ]
+     ],
+     "good_committed": [
+      49,
+      568,
+      [
+       0.0659,
+       0.1122
+      ]
+     ],
+     "rejected": [
+      322,
+      1132
+     ],
+     "reject_precision": [
+      283,
+      322,
+      [
+       0.8387,
+       0.9101
+      ]
+     ],
+     "goods_rejected": [
+      39,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      11,
+      1425,
+      [
+       0.0043,
+       0.0138
+      ]
+     ],
+     "to_person": [
+      1214,
+      2185,
+      [
+       0.5347,
+       0.5763
+      ]
+     ],
+     "good_committed": [
+      147,
+      760,
+      [
+       0.1669,
+       0.223
+      ]
+     ],
+     "rejected": [
+      813,
+      2185
+     ],
+     "reject_precision": [
+      782,
+      813,
+      [
+       0.9464,
+       0.973
+      ]
+     ],
+     "goods_rejected": [
+      31,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      253,
+      365,
+      [
+       0.644,
+       0.7382
+      ]
+     ],
+     "good_committed": [
+      6,
+      187,
+      [
+       0.0148,
+       0.0682
+      ]
+     ],
+     "rejected": [
+      105,
+      365
+     ],
+     "reject_precision": [
+      97,
+      105,
+      [
+       0.8568,
+       0.9609
+      ]
+     ],
+     "goods_rejected": [
+      8,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      145,
+      166,
+      [
+       0.8143,
+       0.9157
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      21,
+      166
+     ],
+     "reject_precision": [
+      20,
+      21,
+      [
+       0.7733,
+       0.9915
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": [
+      "q_crop_bag",
+      "q_gbm"
+     ],
+     "1": [
+      "q_gbm",
+      "q_crop_bag"
+     ],
+     "2": [
+      "ftj_crop_lr",
+      "inc"
+     ],
+     "3": [
+      "q_gbm",
+      "ftj_crop_lr"
+     ],
+     "4": [
+      "q_crop_bag",
+      "ftj_crop_lr"
+     ]
+    },
+    "reassemble": {
+     "0": [
+      "rich_chr_gbm",
+      "inc"
+     ],
+     "1": [
+      "rich_bag",
+      "inc"
+     ],
+     "2": [
+      "inc",
+      "rich_chr_gbm"
+     ],
+     "3": [
+      "rich_chr_gbm",
+      "inc"
+     ],
+     "4": [
+      "rich_bag",
+      "rich_chr_gbm"
+     ]
+    },
+    "droid:CLVR": {
+     "0": [
+      "cam64_deep",
+      "cam64_bag"
+     ],
+     "1": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "2": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "3": [
+      "cam64_deep",
+      "cam128_bag"
+     ],
+     "4": [
+      "cam128_deep",
+      "cam_lr"
+     ]
+    },
+    "droid:RAIL": {
+     "0": [
+      "cam128_deep",
+      "cam64_deep"
+     ],
+     "1": [
+      "cam_bag",
+      "cam64_deep"
+     ],
+     "2": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "3": [
+      "cam_bag",
+      "cam128_bag"
+     ],
+     "4": [
+      "cam128_deep",
+      "cam128_bag"
+     ]
+    },
+    "droid:RPL": {
+     "0": [
+      "lr",
+      "cam_lr"
+     ],
+     "1": [
+      "lr",
+      "gbm_deep"
+     ],
+     "2": [
+      "lr",
+      "bag5"
+     ],
+     "3": [
+      "gbm_deep",
+      "bag5"
+     ],
+     "4": [
+      "bag5",
+      "gbm_deep"
+     ]
+    },
+    "droid:TRI": {
+     "0": [
+      "cam64_bag",
+      "cam64_deep"
+     ],
+     "1": [
+      "cam128_bag",
+      "cam_bag"
+     ],
+     "2": [
+      "cam_bag",
+      "cam64_bag"
+     ],
+     "3": [
+      "cam128_deep",
+      "cam64_bag"
+     ],
+     "4": [
+      "cam_bag",
+      "cam128_bag"
+     ]
+    },
+    "droid:IRIS": {
+     "0": [
+      "lr",
+      "gbm_deep"
+     ],
+     "1": [
+      "lr",
+      "cam_lr"
+     ],
+     "2": [
+      "lr",
+      "cam_lr"
+     ],
+     "3": [
+      "cam_lr",
+      "gbm_deep"
+     ],
+     "4": [
+      "gbm_deep",
+      "lr"
+     ]
+    },
+    "droid:PennPAL": {
+     "0": [
+      "cam64_deep",
+      "gbm_deep"
+     ],
+     "1": [
+      "cam64_bag",
+      "cam_bag"
+     ],
+     "2": [
+      "cam64_deep",
+      "cam_lr"
+     ],
+     "3": [
+      "cam64_deep",
+      "cam128_deep"
+     ],
+     "4": [
+      "cam_bag",
+      "cam64_bag"
+     ]
+    }
+   },
+   "meets_let_through": false,
+   "to_person_rate": 0.5055,
+   "gain": false
+  },
+  {
+   "round": "R21",
+   "desc": "R19 pool + camera head with 128 PCs and logistic regression",
+   "pooled": {
+    "steps": 11842,
+    "failures": 5764,
+    "good": 6078,
+    "let_through": [
+     42,
+     5764,
+     [
+      0.0054,
+      0.0098
+     ]
+    ],
+    "to_person": [
+     5808,
+     11842,
+     [
+      0.4815,
+      0.4995
+     ]
+    ],
+    "good_committed": [
+     1952,
+     6078,
+     [
+      0.3095,
+      0.333
+     ]
+    ],
+    "rejected": [
+     4040,
+     11842
+    ],
+    "reject_precision": [
+     3811,
+     4040,
+     [
+      0.9358,
+      0.95
+     ]
+    ],
+    "goods_rejected": [
+     229,
+     6078
+    ]
+   },
+   "per_dataset": {
+    "hsr": {
+     "steps": 356,
+     "failures": 261,
+     "good": 95,
+     "let_through": [
+      1,
+      261,
+      [
+       0.0007,
+       0.0214
+      ]
+     ],
+     "to_person": [
+      126,
+      356,
+      [
+       0.3061,
+       0.4049
+      ]
+     ],
+     "good_committed": [
+      14,
+      95,
+      [
+       0.0899,
+       0.2323
+      ]
+     ],
+     "rejected": [
+      215,
+      356
+     ],
+     "reject_precision": [
+      203,
+      215,
+      [
+       0.905,
+       0.9678
+      ]
+     ],
+     "goods_rejected": [
+      12,
+      95
+     ]
+    },
+    "reassemble": {
+     "steps": 3608,
+     "failures": 355,
+     "good": 3253,
+     "let_through": [
+      2,
+      355,
+      [
+       0.0015,
+       0.0203
+      ]
+     ],
+     "to_person": [
+      1797,
+      3608,
+      [
+       0.4818,
+       0.5144
+      ]
+     ],
+     "good_committed": [
+      1534,
+      3253,
+      [
+       0.4545,
+       0.4887
+      ]
+     ],
+     "rejected": [
+      275,
+      3608
+     ],
+     "reject_precision": [
+      250,
+      275,
+      [
+       0.8692,
+       0.9377
+      ]
+     ],
+     "goods_rejected": [
+      25,
+      3253
+     ]
+    },
+    "droid:CLVR": {
+     "steps": 777,
+     "failures": 391,
+     "good": 386,
+     "let_through": [
+      0,
+      391,
+      [
+       0.0,
+       0.0097
+      ]
+     ],
+     "to_person": [
+      544,
+      777,
+      [
+       0.667,
+       0.7313
+      ]
+     ],
+     "good_committed": [
+      19,
+      386,
+      [
+       0.0317,
+       0.0756
+      ]
+     ],
+     "rejected": [
+      214,
+      777
+     ],
+     "reject_precision": [
+      205,
+      214,
+      [
+       0.922,
+       0.9777
+      ]
+     ],
+     "goods_rejected": [
+      9,
+      386
+     ]
+    },
+    "droid:RAIL": {
+     "steps": 3253,
+     "failures": 2502,
+     "good": 751,
+     "let_through": [
+      21,
+      2502,
+      [
+       0.0055,
+       0.0128
+      ]
+     ],
+     "to_person": [
+      958,
+      3253,
+      [
+       0.2791,
+       0.3104
+      ]
+     ],
+     "good_committed": [
+      185,
+      751,
+      [
+       0.2169,
+       0.2784
+      ]
+     ],
+     "rejected": [
+      2089,
+      3253
+     ],
+     "reject_precision": [
+      1991,
+      2089,
+      [
+       0.9432,
+       0.9614
+      ]
+     ],
+     "goods_rejected": [
+      98,
+      751
+     ]
+    },
+    "droid:RPL": {
+     "steps": 1132,
+     "failures": 564,
+     "good": 568,
+     "let_through": [
+      7,
+      564,
+      [
+       0.006,
+       0.0254
+      ]
+     ],
+     "to_person": [
+      754,
+      1132,
+      [
+       0.6381,
+       0.6929
+      ]
+     ],
+     "good_committed": [
+      45,
+      568,
+      [
+       0.0597,
+       0.1044
+      ]
+     ],
+     "rejected": [
+      326,
+      1132
+     ],
+     "reject_precision": [
+      288,
+      326,
+      [
+       0.8441,
+       0.9139
+      ]
+     ],
+     "goods_rejected": [
+      38,
+      568
+     ]
+    },
+    "droid:TRI": {
+     "steps": 2185,
+     "failures": 1425,
+     "good": 760,
+     "let_through": [
+      10,
+      1425,
+      [
+       0.0038,
+       0.0129
+      ]
+     ],
+     "to_person": [
+      1244,
+      2185,
+      [
+       0.5485,
+       0.59
+      ]
+     ],
+     "good_committed": [
+      142,
+      760,
+      [
+       0.1607,
+       0.2161
+      ]
+     ],
+     "rejected": [
+      789,
+      2185
+     ],
+     "reject_precision": [
+      754,
+      789,
+      [
+       0.9389,
+       0.9679
+      ]
+     ],
+     "goods_rejected": [
+      35,
+      760
+     ]
+    },
+    "droid:IRIS": {
+     "steps": 365,
+     "failures": 178,
+     "good": 187,
+     "let_through": [
+      1,
+      178,
+      [
+       0.001,
+       0.0311
+      ]
+     ],
+     "to_person": [
+      247,
+      365,
+      [
+       0.6271,
+       0.7226
+      ]
+     ],
+     "good_committed": [
+      13,
+      187,
+      [
+       0.0411,
+       0.1153
+      ]
+     ],
+     "rejected": [
+      104,
+      365
+     ],
+     "reject_precision": [
+      93,
+      104,
+      [
+       0.8205,
+       0.9399
+      ]
+     ],
+     "goods_rejected": [
+      11,
+      187
+     ]
+    },
+    "droid:PennPAL": {
+     "steps": 166,
+     "failures": 88,
+     "good": 78,
+     "let_through": [
+      0,
+      88,
+      [
+       0.0,
+       0.0418
+      ]
+     ],
+     "to_person": [
+      138,
+      166,
+      [
+       0.767,
+       0.8806
+      ]
+     ],
+     "good_committed": [
+      0,
+      78,
+      [
+       0.0,
+       0.0469
+      ]
+     ],
+     "rejected": [
+      28,
+      166
+     ],
+     "reject_precision": [
+      27,
+      28,
+      [
+       0.8229,
+       0.9937
+      ]
+     ],
+     "goods_rejected": [
+      1,
+      78
+     ]
+    }
+   },
+   "models_per_fold": {
+    "hsr": {
+     "0": "q_crop_bag",
+     "1": "q_gbm",
+     "2": "ftj_crop_lr",
+     "3": "q_gbm",
+     "4": "q_crop_bag"
+    },
+    "reassemble": {
+     "0": "rich_chr_gbm",
+     "1": "rich_bag",
+     "2": "inc",
+     "3": "rich_chr_gbm",
+     "4": "rich_bag"
+    },
+    "droid:CLVR": {
+     "0": "cam64_deep",
+     "1": "cam_bag",
+     "2": "cam64_bag",
+     "3": "cam64_deep",
+     "4": "cam128_deep"
+    },
+    "droid:RAIL": {
+     "0": "cam128_deep",
+     "1": "cam_bag",
+     "2": "cam_bag",
+     "3": "cam_bag",
+     "4": "cam128_deep"
+    },
+    "droid:RPL": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "gbm_deep",
+     "4": "bag5"
+    },
+    "droid:TRI": {
+     "0": "cam64_bag",
+     "1": "cam128_bag",
+     "2": "cam_bag",
+     "3": "cam128_deep",
+     "4": "cam_bag"
+    },
+    "droid:IRIS": {
+     "0": "lr",
+     "1": "lr",
+     "2": "lr",
+     "3": "cam_lr",
+     "4": "gbm_deep"
+    },
+    "droid:PennPAL": {
+     "0": "cam64_deep",
+     "1": "cam64_bag",
+     "2": "cam64_deep",
+     "3": "cam64_deep",
+     "4": "cam_bag"
+    }
+   },
+   "meets_let_through": true,
+   "to_person_rate": 0.4905,
+   "gain": false
+  }
+ ]
+}

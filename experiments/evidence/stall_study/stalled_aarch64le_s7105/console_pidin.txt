@@ -1,0 +1,157 @@
+
+# echo SNAP-BEGIN; pidin -F "%a %b %N %p %J %B" ; echo SNAP-END
+SNAP-BEGIN
+     pid tid name               prio STATE          Blocked                     
+       1   1 procnto-smp-instr    0f RUNNING                                    
+       1   2 procnto-smp-instr    0f READY                                      
+       1   3 procnto-smp-instr  255i INTR                                       
+       1   4 procnto-smp-instr  255i INTR                                       
+       1   5 procnto-smp-instr  254i INTR                                       
+       1   6 procnto-smp-instr  254i INTR                                       
+       1   7 procnto-smp-instr    1f NANOSLEEP                                  
+       1   8 procnto-smp-instr   10r ???                                        
+       1   9 procnto-smp-instr   10r RECEIVE        1                           
+       1  10 procnto-smp-instr   10r RECEIVE        1                           
+       1  11 procnto-smp-instr   10r RUNNING                                    
+       1  12 procnto-smp-instr   10r RECEIVE        1                           
+       1  13 procnto-smp-instr   10r RECEIVE        1                           
+       1  14 procnto-smp-instr   10r RECEIVE        1                           
+       1  15 procnto-smp-instr   10r RUNNING                                    
+       1  16 procnto-smp-instr   10r RECEIVE        1                           
+       3   1 slogger2            10r RECEIVE        1                           
+   12292   1 devc-serpl011       10r RECEIVE        1                           
+   12292   2 devc-serpl011      254i INTR                                       
+   20486   1 ksh                 10r SIGSUSPEND                                 
+   24581   1 fsevmgr             10r SIGWAITINFO                                
+   24581   2 fsevmgr             10r RECEIVE        1                           
+   24581   3 fsevmgr             10r RECEIVE        2                           
+   24581   4 fsevmgr             10r RECEIVE        1                           
+   28679   1 devb-virtio         10r SIGWAITINFO                                
+   28679   2 devb-virtio         21r RECEIVE        1                           
+   28679   3 devb-virtio        254i INTR                                       
+   28679   4 devb-virtio         21r RECEIVE        4                           
+   28679   5 devb-virtio         10r RECEIVE        5                           
+   28679   6 devb-virtio         10r RECEIVE        6                           
+   28679   7 devb-virtio         10r MUTEX          (0x4cf85de1b0) 28679-10 #0  
+   28679   8 devb-virtio         10r MUTEX          (0x4cf85de1b0) 28679-10 #0  
+   28679   9 devb-virtio         10r MUTEX          (0x4cf85de1b0) 28679-10 #0  
+   28679  10 devb-virtio         10r MUTEX          (0x4cf85c47a0) 28679-14 #1  
+   28679  11 devb-virtio         21r MUTEX          (0x4cf8623e00) 0-00 #0      
+   28679  12 devb-virtio         21r MUTEX          (0x4cf85c4a70) 28679-11 #1  
+   28679  13 devb-virtio         21r MUTEX          (0x4cf85e0a10) 28679-12 #1  
+   28679  14 devb-virtio         10r MUTEX          (0x4cf85c4980) 28679-12 #1  
+   94216   1 random              10r SIGWAITINFO                                
+   94216   2 random              10r NANOSLEEP                                  
+   94216   3 random              10r NANOSLEEP                                  
+   94216   4 random              10r RECEIVE        1                           
+   94216   5 random              10r SEND           28679                       
+  106505   1 pipe                10r SIGWAITINFO                                
+  106505   3 pipe                10r RECEIVE        1                           
+  106505   4 pipe                10r RECEIVE        1                           
+  106505   5 pipe                10r RECEIVE        1                           
+  106505   6 pipe                10r RECEIVE        1                           
+  118794   1 devc-pty            10r RECEIVE        1                           
+  122891   1 dumper              10r RECEIVE        1                           
+  122891   2 dumper              10r RECEIVE        2                           
+  126988   1 io-sock             21r SIGWAITINFO                                
+  126988   2 io-sock             21r SIGWAITINFO                                
+  126988   3 io-sock             21r SEM            32e01b0bd8                  
+  126988   4 io-sock             21r SEM            32e01b0a58                  
+  126988   5 io-sock             21r SEM            32e01b08d8                  
+  126988   6 io-sock             21r SEM            32e01b0758                  
+  126988   7 io-sock             21r SEM            32e01b05d8                  
+  126988   8 io-sock             21r SEM            32e01b0458                  
+  126988   9 io-sock             21r SEM            32e01b02d8                  
+  126988  10 io-sock             21r SEM            32e01b0158                  
+  126988  11 io-sock             21r SEM            32e01afed8                  
+  126988  12 io-sock             21r RECEIVE        3                           
+  126988  13 io-sock             21r RECEIVE        4                           
+  126988  14 io-sock             21r RECEIVE        5                           
+  126988  15 io-sock             21r RECEIVE        6                           
+  126988  16 io-sock             21r RECEIVE        7                           
+  126988  17 io-sock             21r SEM            32e01af8d8                  
+  126988  18 io-sock             21r SEM            32e01aebd8                  
+  126988  19 io-sock             21r CONDVAR        (0x32e017f34c)              
+  126988  20 io-sock             21r CONDVAR        (0x32e017f3cc)              
+  126988  21 io-sock             21r RECEIVE        8                           
+  126988  22 io-sock             21r RECEIVE        9                           
+  126988  23 io-sock             21r CONDVAR        (0x32e017f54c)              
+  126988  24 io-sock             21r RECEIVE        10                          
+  126988  25 io-sock             21r RECEIVE        1                           
+  126988  26 io-sock             21r CONDVAR        (0x32e017eecc)              
+  126988  27 io-sock             21r RECEIVE        1                           
+  126988  28 io-sock             21r RECEIVE        2                           
+  126988  29 io-sock             21r RECEIVE        2                           
+  126988  30 io-sock             21r SEM            32e0fadbd8                  
+  126988  31 io-sock             21r SEM            32e0fada58                  
+  126988  32 io-sock             21r SEM            32e0f6d8d8                  
+  126988  33 io-sock             21r SEM            32e0f6d458                  
+  126988  34 io-sock             21r RECEIVE        2                           
+  126988  35 io-sock             21r INTR                                       
+  126988  36 io-sock             21r SEM            32e0fad458                  
+  126988  37 io-sock             21r SEM            32e0fad2d8                  
+  126988  38 io-sock             21r RECEIVE        1                           
+  126988  39 io-sock             21r RECEIVE        1                           
+  126988  40 io-sock             21r RECEIVE        1                           
+  126988  41 io-sock             21r CONDVAR        (0x32e017ec4c)              
+  126988  42 io-sock             21r CONDVAR        (0x32e017eccc)              
+  126988  43 io-sock             21r RECEIVE        2                           
+  126988  44 io-sock             21r CONDVAR        (0x32e017edcc)              
+  126988  45 io-sock             21r RECEIVE        2                           
+  126988  46 io-sock             21r RECEIVE        1                           
+  188432   1 dhcpcd              10r SEND           28679                       
+  213006   1 sshd                10r SIGWAITINFO                                
+  217101   1 qconn               10r SIGWAITINFO                                
+  217101   2 qconn               10r RECEIVE        1                           
+  221199   1 mqueue              10r RECEIVE        1                           
+  245778   1 io-usb-otg          10r SIGWAITINFO                                
+  245778   2 io-usb-otg          10r CONDVAR        (0x49c5d098a0)              
+  245778   3 io-usb-otg          10r CONDVAR        (0x49c5d0a3c0)              
+  245778   4 io-usb-otg          10r CONDVAR        (0x49c5d0aee0)              
+  245778   5 io-usb-otg          21r RECEIVE        1                           
+  245778   6 io-usb-otg          10r RECEIVE        2                           
+  245778   7 io-usb-otg          21r RECEIVE        1                           
+  245778   8 io-usb-otg          21r RECEIVE        1                           
+11390997   1 sh                  10r SIGSUSPEND                                 
+11575298   1 plc-sim             21r RECEIVE        1                           
+11591697   1 takt-mgr            21r RECEIVE        1                           
+11591697   2 takt-mgr            10r RECEIVE        2                           
+11608083   1 takt-bridge         10r REPLY          126988                      
+11608086   1 plc-sim             10r RECEIVE        1                           
+11632660   1 takt-mgr            21r RECEIVE        1                           
+11632660   2 takt-mgr            10r RECEIVE        2                           
+11649047   1 takt-bridge         10r REPLY          126988                      
+11649049   1 plc-sim             21r RECEIVE        1                           
+11673624   1 takt-mgr            21r RECEIVE        1                           
+11673624   2 takt-mgr            10r RECEIVE        2                           
+11690010   1 takt-bridge         10r REPLY          126988                      
+11690011   1 plc-sim             10r RECEIVE        1                           
+11714588   1 takt-mgr            21r RECEIVE        1                           
+11714588   2 takt-mgr            10r RECEIVE        2                           
+11730973   1 takt-bridge         10r REPLY          126988                      
+11763742   1 takt-faults         10r REPLY          1                           
+11763743   1 takt-faults         10r REPLY          28679                       
+11763745   1 takt-faults         10r REPLY          1                           
+11763746   1 takt-faults         10r REPLY          28679                       
+19882021   1 takt-faults         10r REPLY          28679                       
+19886116   1 takt-faults         10r REPLY          28679                       
+19894304   1 sshd-session        10r REPLY          28679                       
+19898403   1 sshd-session        10r REPLY          28679                       
+19902502   1 sshd-session        10r REPLY          28679                       
+19906599   1 sshd                10r REPLY          1                           
+19906600   1 (Loading)           10r SEND           28679                       
+19906601   1 sshd                10r REPLY          1                           
+19906602   1 (Loading)           10r SEND           28679                       
+19906603   1 sshd                10r REPLY          1                           
+19906604   1 (Loading)           10r SEND           28679                       
+19906605   1 sshd                10r REPLY          1                           
+19906606   1 (Loading)           10r SEND           28679                       
+19906607   1 sshd                10r REPLY          1                           
+19906608   1 (Loading)           10r SEND           28679                       
+19906609   1 sshd                10r REPLY          1                           
+19906610   1 (Loading)           10r SEND           28679                       
+19906611   1 sshd                10r REPLY          1                           
+19906612   1 (Loading)           10r SEND           28679                       
+19906613   1 pidin               10r REPLY          1                           
+SNAP-END
+# 

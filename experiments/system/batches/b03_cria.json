@@ -1,0 +1,6 @@
+{"name": "b03_cria", "procs": 3, "validate_top": 3,
+ "note": "CRIA (Joringell/CRIA, CC BY 4.0) insertion: insert_ni, insert_plug_2, insert_plug_3, insert_typec. Real Franka FR3, wrist F/T. One row = one episode. 'end' = last 15% of the episode (robot's own sensors at the end of the step).",
+ "datasets": ["cria"],
+ "baseline": {"cria": {"features": ["ft"], "model": "gbm", "cut": "global"}},
+ "grid": {"cria": {"features": [["ft"], ["ft", "pose"], ["ft", "contact"], ["ft", "end"], ["ft", "pose", "q"], ["ft", "contact", "end", "pose"], ["ft", "contact", "end", "pose", "q"], ["end"], ["pose", "q"]],
+                   "models": ["gbm", "logreg", "goodonly", "bag5"], "cuts": ["global", "per_type"]}}}

@@ -1,0 +1,53 @@
+{
+ "dataset": "droid:TRI",
+ "config_sha": "2d637e13c274a004",
+ "config": {
+  "features": [
+   "x"
+  ],
+  "model": "bag5",
+  "cut": "global"
+ },
+ "t_pass": 0.012321807483351117,
+ "t_fail": 0.9995220025403379,
+ "q": 0.01,
+ "sealed_sha256": "5f303b471f3b6b56b36a88d5ae33600c83ebcc32553be9bf01c62027b12c83e4",
+ "sealed_rows": 571,
+ "sealed_failures": 331,
+ "sealed_good": 240,
+ "failures_let_through_as_good": [
+  2,
+  331,
+  [
+   0.0017,
+   0.0218
+  ]
+ ],
+ "decided": [
+  125,
+  571,
+  [
+   0.1869,
+   0.2546
+  ]
+ ],
+ "correct_among_decided": [
+  121,
+  125,
+  [
+   0.9206,
+   0.9875
+  ]
+ ],
+ "goods_rejected": [
+  2,
+  240
+ ],
+ "sent_to_person": 446,
+ "validation_scores_reproduced": true,
+ "git": [
+  "9e71c3e1d0e15a554426e72fa18b0bbceda3d128",
+  true
+ ],
+ "t": "Thu Dec 10 21:56:12 2026"
+}

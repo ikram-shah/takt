@@ -1,0 +1,36 @@
+{
+ "round": "R12",
+ "change": "GBM -> small 1D-CNN on the raw 64x15 window",
+ "why": "learn the force/gripper shape directly instead of hand stats",
+ "cfg": {
+  "model": "cnn",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ],
+  "inner_fa": 0.03,
+  "dur": true
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.04013377926421405,
+  "lo": 0.020066889632107024,
+  "hi": 0.06354515050167224,
+  "fa": 0.024003097173828883,
+  "auroc": 0.5847339887636812
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.07692307692307693,
+  "lo": 0.05016722408026756,
+  "hi": 0.11036789297658862,
+  "fa": 0.024777390631049168,
+  "auroc": 0.6100448391010428
+ },
+ "latency_ms": 0.2793984995150822,
+ "kept": false,
+ "vs": "R9",
+ "base": "R9",
+ "note": null
+}

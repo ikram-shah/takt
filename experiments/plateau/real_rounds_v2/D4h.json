@@ -1,0 +1,1 @@
+{"cells": ["H"], "per_type_cut": true, "H": {"crop": true}, "hypothesis": "D4h: D1h + head-camera crop around the part after release (frozen DINOv2 PCA16 + lower-half motion stats); drops are a few pixels in the full frame (C3), so crop the evidence region first"}

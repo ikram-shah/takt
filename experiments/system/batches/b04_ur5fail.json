@@ -1,0 +1,6 @@
+{"name": "b04_ur5fail", "procs": 2, "validate_top": 3,
+ "note": "UR5-Fail (Pacaud et al. 2026, Apache 2.0): 140 subtasks, BEFORE/AFTER images x 3 views, frozen DINOv2. Tests whether an after-step image check closes the gap the sensor lab predicts. 'before' alone is the control (no after-step evidence).",
+ "datasets": ["ur5fail"],
+ "baseline": {"ur5fail": {"features": ["before", "subtask"], "model": "logreg", "cut": "global"}},
+ "grid": {"ur5fail": {"features": [["before", "subtask"], ["after", "subtask"], ["change", "subtask"], ["before", "after", "change", "subtask"], ["after", "change"]],
+                      "models": ["logreg", "gbm", "goodonly"], "cuts": ["global"]}}}

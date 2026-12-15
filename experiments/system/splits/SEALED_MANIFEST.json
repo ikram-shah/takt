@@ -1,0 +1,88 @@
+{
+ "reassemble": {
+  "file": "runs/system/sealed/reassemble.npz",
+  "sha256": "62ae9a01f210a06746ffbf38296f4952027a94c2a528c134cbf00e2e764a6d1e",
+  "rows": 978,
+  "failures": 119
+ },
+ "hsr": {
+  "file": "runs/system/sealed/hsr.npz",
+  "sha256": "c675e138c443422a30d2d37b782dcecd2b1a55726f642d6fc7e02bed2f7713f9",
+  "rows": 89,
+  "failures": 65
+ },
+ "droid:CLVR": {
+  "file": "runs/system/sealed/droid_CLVR.npz",
+  "sha256": "bb977179428c75b709b140131484cd3cde9888a6a50461c03785ef5af2f7eeb0",
+  "rows": 89,
+  "failures": 42
+ },
+ "droid:GuptaLab": {
+  "file": "runs/system/sealed/droid_GuptaLab.npz",
+  "sha256": "277fedd3ac129d607ffa90fbca2962f087871b111872281f7b0b429e62c20460",
+  "rows": 19,
+  "failures": 11
+ },
+ "droid:IRIS": {
+  "file": "runs/system/sealed/droid_IRIS.npz",
+  "sha256": "84cb1e90fe7c4dca6863e9c7bd8b4159eaf92de2c086159bf133a7946ea39583",
+  "rows": 68,
+  "failures": 39
+ },
+ "droid:PennPAL": {
+  "file": "runs/system/sealed/droid_PennPAL.npz",
+  "sha256": "e2950e40bfb3add4d639e1412df34bd1a31d37d522837d5632e4b004a4d0c0e3",
+  "rows": 40,
+  "failures": 15
+ },
+ "droid:RAIL": {
+  "file": "runs/system/sealed/droid_RAIL.npz",
+  "sha256": "3659e7bdcbdee1ecbccb8e7b014dea63bf4314d9ac70cd2e38e244128bf0643e",
+  "rows": 708,
+  "failures": 457
+ },
+ "droid:RPL": {
+  "file": "runs/system/sealed/droid_RPL.npz",
+  "sha256": "21d3c2166d8a62d4fd7718db590892e6fc82f9c89b99f427d737a4e0263a97db",
+  "rows": 44,
+  "failures": 17
+ },
+ "droid:TRI": {
+  "file": "runs/system/sealed/droid_TRI.npz",
+  "sha256": "5f303b471f3b6b56b36a88d5ae33600c83ebcc32553be9bf01c62027b12c83e4",
+  "rows": 571,
+  "failures": 331
+ },
+ "sim": {
+  "file": "runs/system/sealed/sim.npz",
+  "sha256": "13ba169acf6fcd331d075febd6ebadeeca7bacf0561da63af9ef8d60a554de6a",
+  "rows": 4800,
+  "failures": 1488,
+  "label": "SIMULATION"
+ },
+ "cria": {
+  "file": "runs/system/sealed/cria.npz",
+  "sha256": "75f501fea67a4edd4cfb32cb222bcb19acc3dbc99468caa45b962e93859b5ae8",
+  "rows": 120,
+  "failures": 65
+ },
+ "ur5fail": {
+  "file": "runs/system/sealed/ur5fail.npz",
+  "sha256": "0acc65a2cd4ba122c600d00f6ca1b66bfe33527c4b694442f1263e8322ea5d65",
+  "rows": 25,
+  "failures": 14
+ },
+ "sim_fresh": {
+  "file": "runs/system/sealed/sim_fresh.npz",
+  "sha256": "55e10151665251ed5c51697a33fe7076078e5a91693f46ab892d4150d6e9398a",
+  "rows": 8400,
+  "failures": 2400,
+  "label": "SIMULATION, fresh seed 47110"
+ },
+ "cria_lto": {
+  "file": "runs/system/sealed/cria_lto.npz",
+  "sha256": "575466e7f3c7b78120077db875d87183c672cd0126f04174f968ffe482996391",
+  "rows": 150,
+  "failures": 85
+ }
+}

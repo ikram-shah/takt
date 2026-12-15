@@ -1,0 +1,18 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "core/testcore.wasm"],
+    "cleanUrls": true,
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          { "key": "X-Content-Type-Options", "value": "nosniff" },
+          { "key": "Referrer-Policy", "value": "no-referrer" },
+          { "key": "Content-Security-Policy", "value": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-hashes' 'sha256-ewD/bHWdwq2ZlvLP/COduqOyJjuajowfpFfFDrfhN3w=' 'sha256-nBttWp93h46HYlyKBqffALfIjkLlYMMFx2Z6dE5YKy4=' 'sha256-QvE1ZatzkgsW9/F0Wu3zmZDmxKQDIxQCXvLPh7fNrIM=' 'sha256-B0ZZaxp5X0gXQ1Q2jCBVVEvT55CcZ0U4a9HPZt0vpKI=' 'sha256-yRYNKkvK/Xi7IPCBktg+a3gdjcFoLtwDvGTZ3SFoWmo=' 'sha256-65yIn2/Momc6Yks+ALhyqUZv1MssJHKTfDKzmkKExek=' 'sha256-t6oewASd7J1vBg5mQtX4hl8bg8FeegYFM3scKLIhYUc=' 'sha256-g7TjfyQeK41uaP4TMhNgOd8QBpUCXofUCBgm12yYSkA=' 'sha256-gibpkiWCVSiNJ7Fz4Qf/2YTkof/BpoB00QsZns4cKr8=' 'sha256-1T058i1OjgoiXNdnUdgB3RHiCV8ZzKNczvleC60aozU='; font-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'" }
+        ]
+      },
+      { "source": "**/*.wasm", "headers": [ { "key": "Content-Type", "value": "application/wasm" } ] }
+    ]
+  }
+}

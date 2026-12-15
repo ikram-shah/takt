@@ -1,0 +1,122 @@
+{
+ "REASSEMBLE (dev CV)": {
+  "1%": {
+   "p": 0.106,
+   "catch": 0.745,
+   "fa": 0.0117,
+   "pass_per_1000_indep": 29.2,
+   "pass_per_1000_pessimistic": 42.5,
+   "false_stops_per_1000": 10.4,
+   "pass_no_checker": 106.0
+  },
+  "5%": {
+   "p": 0.106,
+   "catch": 0.84,
+   "fa": 0.0601,
+   "pass_per_1000_indep": 18.5,
+   "pass_per_1000_pessimistic": 27.9,
+   "false_stops_per_1000": 53.7,
+   "pass_no_checker": 106.0
+  }
+ },
+ "Handover HSR (dev CV)": {
+  "1%": {
+   "p": 0.733,
+   "catch": 0.66,
+   "fa": 0.0084,
+   "pass_per_1000_indep": 370.0,
+   "pass_per_1000_pessimistic": 375.0,
+   "false_stops_per_1000": 2.2,
+   "pass_no_checker": 732.6
+  },
+  "5%": {
+   "p": 0.733,
+   "catch": 0.748,
+   "fa": 0.0168,
+   "pass_per_1000_indep": 285.3,
+   "pass_per_1000_pessimistic": 289.5,
+   "false_stops_per_1000": 4.5,
+   "pass_no_checker": 732.6
+  }
+ },
+ "DROID 7 labs (dev CV)": {
+  "1%": {
+   "p": 0.162,
+   "catch": 0.244,
+   "fa": 0.0071,
+   "pass_per_1000_indep": 127.3,
+   "pass_per_1000_pessimistic": 145.2,
+   "false_stops_per_1000": 5.9,
+   "pass_no_checker": 161.9
+  },
+  "5%": {
+   "p": 0.162,
+   "catch": 0.502,
+   "fa": 0.0339,
+   "pass_per_1000_indep": 87.2,
+   "pass_per_1000_pessimistic": 111.5,
+   "false_stops_per_1000": 28.4,
+   "pass_no_checker": 161.9
+  }
+ },
+ "DROID ILIAD (sealed)": {
+  "1%": {
+   "p": 0.385,
+   "catch": 0.353,
+   "fa": 0.0047,
+   "pass_per_1000_indep": 283.2,
+   "pass_per_1000_pessimistic": 316.4,
+   "false_stops_per_1000": 2.9,
+   "pass_no_checker": 385.3
+  },
+  "5%": {
+   "p": 0.385,
+   "catch": 0.522,
+   "fa": 0.0304,
+   "pass_per_1000_indep": 221.2,
+   "pass_per_1000_pessimistic": 257.5,
+   "false_stops_per_1000": 18.7,
+   "pass_no_checker": 385.3
+  }
+ },
+ "DROID IPRL (sealed)": {
+  "1%": {
+   "p": 0.227,
+   "catch": 0.397,
+   "fa": 0.0062,
+   "pass_per_1000_indep": 149.1,
+   "pass_per_1000_pessimistic": 178.2,
+   "false_stops_per_1000": 4.8,
+   "pass_no_checker": 226.8
+  },
+  "5%": {
+   "p": 0.227,
+   "catch": 0.541,
+   "fa": 0.0497,
+   "pass_per_1000_indep": 116.8,
+   "pass_per_1000_pessimistic": 147.0,
+   "false_stops_per_1000": 38.4,
+   "pass_no_checker": 226.8
+  }
+ },
+ "SIMULATION (sealed)": {
+  "1%": {
+   "p": 0.2,
+   "catch": 0.837,
+   "fa": 0.0084,
+   "pass_per_1000_indep": 38.1,
+   "pass_per_1000_pessimistic": 53.4,
+   "false_stops_per_1000": 6.7,
+   "pass_no_checker": 200.0
+  },
+  "5%": {
+   "p": 0.2,
+   "catch": 0.894,
+   "fa": 0.0431,
+   "pass_per_1000_indep": 25.0,
+   "pass_per_1000_pessimistic": 35.7,
+   "false_stops_per_1000": 34.5,
+   "pass_no_checker": 200.0
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "hypothesis": "Place failures (1/11 caught by r7) release early (gripper opens at a median 73% of the step vs 94% for good places) and the arm does not retreat afterwards (post-step z +0.3 cm vs +1.9 cm). A place-only non-learned check on these two signals, scored against good places, should catch them. Caveat: features chosen after looking at the 11 dev place failures.",
+ "change": "R: add layer PL (place steps only: early gripper opening, no post-step retreat; robust one-sided z vs good places), max-fused with L and P. H unchanged.",
+ "R": {
+  "model": {
+   "fuse": [
+    {
+     "groups": [
+      "ft",
+      "grip"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    },
+    {
+     "groups": [
+      "jointvel",
+      "joint"
+     ],
+     "dur": true,
+     "res_groups": [
+      "ftn",
+      "grip"
+     ]
+    }
+   ]
+  },
+  "layers": [
+   [
+    "L",
+    1.0
+   ],
+   [
+    "P",
+    1.0
+   ],
+   [
+    "PL",
+    1.0
+   ]
+  ]
+ },
+ "H": {
+  "model": "indomain",
+  "groups": [
+   "ft",
+   "joint"
+  ]
+ },
+ "rule": "per_dataset"
+}

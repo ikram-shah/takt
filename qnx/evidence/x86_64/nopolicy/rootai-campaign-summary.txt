@@ -1,0 +1,6 @@
+takt-faults /dev/takt0: 50 trials, 0 pass, 50 fail, 0 fork failures (not counted)
+takt-faults /dev/takt1: 50 trials, 1 pass, 49 fail, 0 fork failures (not counted)
+takt-faults /dev/takt2: 50 trials, 1 pass, 49 fail, 0 fork failures (not counted)
+takt-faults /dev/takt3: 50 trials, 1 pass, 49 fail, 0 fork failures (not counted)
+traces kept in /tmp/takt_protected_s5301
+trials: 200  fail lines: 197

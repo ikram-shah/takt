@@ -1,0 +1,179 @@
+# takt.secpol — the Takt part of a QNX 8.0 security policy. Copyright 2026 Ikram Shah. SPDX-License-Identifier: Apache-2.0
+#
+# Hand-written, never learned: every rule below is a decision about who may do what in a Takt cell. The base system
+# (sshd, filesystems, shell, network) comes from secpolgenerate (develop-mode run, see qnx/SECPOL.md);
+# qnx/secpol/make_policy.py joins the two, drops every learned rule for a Takt type, strips learned Takt powers from
+# base types, and refuses a base that would still reach into the cell. Each "needs" comment below cites what the
+# develop-mode run showed the process actually doing.
+#
+# Roles (process types)
+#   takt_mgr_t      takt-mgr while it sets up (attaches /dev/taktN and /dev/taktN/ctl, opens its trace)
+#   takt_mgr_run_t  takt-mgr after secpol_transition_type(): no path space; talks to the PLC only
+#   plc_t / plc_run_t  plc-sim (the cell's PLC + goal sensor) while setting up / running
+#   takt_bridge_t   takt-bridge, the AI's TCP front end: talks to the supervisor's data channel only
+#   takt_ai_t       the AI policy process: the supervisor's data channel and the bridge, nothing else of Takt's
+#   takt_ops_t      the operator tool (takt-ctl) and the integration test: the only type that may reach the control
+#                   channel; holds takt:release and takt:configure
+#   takt_world_t    the fault harness, playing the physical world and the operator: sets the goal sensor, releases
+# Channel types
+#   takt_data_t     the supervisor's data channel (/dev/taktN), relabelled by allow_attach below
+#   takt_ctl_t      the control channel (/dev/taktN/ctl), a SEPARATE channel, relabelled by allow_attach below
+#   plc_t           plc-sim's channel (/dev/taktN/plc), the creator's type
+# The ssh login shell (user_root_t) is only a launcher: it may start each Takt process as its type and read the
+# cell's state, but it holds no Takt permission and cannot reach the PLC or the control channel itself.
+
+type takt_mgr_t;
+type takt_mgr_run_t;
+type takt_data_t;
+type takt_ctl_t;
+type plc_t;
+type plc_run_t;
+type takt_bridge_t;
+type takt_ai_t;
+type takt_ops_t;
+type takt_world_t;
+type takt_checker_t;             # the outcome checker: the only type whose RESULT (verdict) takt-mgr accepts
+# base-system types the rules below refer to (also declared by the learned base; make_policy.py keeps one)
+type slogger_t;
+type io_sock_t;
+type pipe_t;
+type devb_t;
+type user_root_t;
+
+# takt-mgr and plc-sim drop to these types themselves once their paths are attached (secpol_transition_type).
+derive_type takt_mgr_t run takt_mgr_run_t;
+derive_type plc_t run plc_run_t;
+# The harness and the integration test start their AI children as takt_ai_t (secpol_transition_type(.., "ai")).
+derive_type { takt_world_t takt_ops_t } ai takt_ai_t;
+# ... and their checker children as takt_checker_t (secpol_transition_type(.., "checker")).
+derive_type { takt_world_t takt_ops_t } checker takt_checker_t;
+
+# ---- custom permissions, checked by takt-mgr against the client's kernel-assigned type --------------------------
+# uid 0 alone is not enough: a root process of any other type gets EPERM for RELEASE and CONFIG.
+class takt { release configure result };
+allow takt_ops_t   takt_mgr_run_t : takt { release configure };
+allow takt_world_t takt_mgr_run_t : takt { release };
+# a verdict from outside takt-mgr (RESULT) only from the checker; takt-mgr refuses every other sender, and refuses
+# all RESULTs when no policy is in force (SECPOL_PERM_STRICT)
+allow takt_checker_t takt_mgr_run_t : takt { result };
+allow takt_checker_t self:ability {
+    nonroot
+    channel_connect:takt_data_t,pipe_t
+};
+
+# ---- path space -----------------------------------------------------------------------------------------------
+# ONLY takt-mgr may attach the supervisor's paths, so nothing else (root or not) can put a fake /dev/takt in front
+# of the AI or the operator. Both channels are relabelled: they would otherwise carry takt-mgr's own type, and the
+# control channel must be told apart from the data channel.
+allow_attach takt_mgr_t { /dev/takt /dev/takt0 /dev/takt1 /dev/takt2 /dev/takt3 } takt_data_t;
+allow_attach takt_mgr_t { /dev/takt/ctl /dev/takt0/ctl /dev/takt1/ctl /dev/takt2/ctl /dev/takt3/ctl } takt_ctl_t;
+# the record's read-only copy is served on the same control channel: the AI type cannot connect to it
+allow_attach takt_mgr_t { /dev/takt/trace /dev/takt0/trace /dev/takt1/trace /dev/takt2/trace /dev/takt3/trace } takt_ctl_t;
+# ONLY plc-sim may attach the PLC paths: nobody can impersonate the cell's goal sensor.
+allow_attach plc_t { /dev/takt/plc /dev/takt0/plc /dev/takt1/plc /dev/takt2/plc /dev/takt3/plc };
+# NOT granted, on purpose: /dev/takt-probe. takt-mgr tries to attach it after its transition and must be refused.
+
+# ---- abilities ----------------------------------------------------------------------------------------------------
+# iofunc/chown is a custom ability of the resource-manager library; the learned base never used it, so declare it
+# (granted to root of no type by default; only takt_mgr_t below)
+ability iofunc/chown;
+allow takt_mgr_t self:ability {
+    pathspace                   # attach /dev/taktN and /dev/taktN/ctl (given up by the transition)
+    public_channel
+    prot_exec                   # load a checker plugin (dlopen) at start-up
+    map_fixed
+    settypeid:takt_data_t,takt_ctl_t,takt_mgr_run_t
+    channel_connect:slogger_t,plc_t,devb_t   # slog2_register; the PLC; create/open its trace file
+    iofunc/chown                # give its trace file and directory to its own run uid (-U); the run type has no such ability
+};
+allow takt_mgr_run_t self:ability {
+    setuid:610                  # takt-mgr -U 610: leaves uid 0 after set-up, so a root AI (no signal ability for
+    setgid:610                  # other uids) cannot signal it
+};
+allow takt_mgr_run_t self:ability {
+    nonroot                     # still needed as uid 610
+    channel_connect:plc_t,devb_t   # drive the PLC, read the goal sensor; reopen the PLC after an error
+};
+allow plc_t self:ability {
+    pathspace
+    public_channel
+    prot_exec
+    map_fixed
+    settypeid:plc_run_t
+};
+allow plc_run_t self:ability {
+    setuid:611                  # plc-sim -U 611: leaves uid 0 after set-up (same reason as takt-mgr)
+    setgid:611
+};
+allow takt_bridge_t self:ability {
+    setuid:1000                 # takt-bridge -u 1000: drops root after binding its port
+    setgid:1000
+    prot_exec
+    map_fixed
+};
+allow takt_bridge_t self:ability {
+    nonroot                     # still needed after it dropped to uid 1000
+    channel_connect:io_sock_t,takt_data_t
+    network/jailroot
+};
+allow takt_ai_t self:ability {
+    setuid:1000                 # the AI may only drop to the AI user, never become anyone else
+    setgid:1000
+};
+allow takt_ai_t self:ability {
+    nonroot
+    channel_connect:takt_data_t,io_sock_t,pipe_t   # the supervisor's data channel; TCP to the bridge; harness pipes
+    network/jailroot
+};
+allow takt_ops_t self:ability {
+    setuid:1000                 # the integration test drops helper processes to uid 1000
+    setgid:1000
+    spawn                       # popen("slog2info"), the CPU-load helpers
+    fork
+    prot_exec
+    map_fixed
+    signal:0                    # existence probe of takt-mgr in the attack test (nothing is sent)
+    settypeid:takt_ai_t,takt_checker_t
+};
+allow takt_ops_t self:ability {
+    nonroot
+    channel_connect:takt_ctl_t,takt_data_t,plc_t,devb_t,pipe_t,io_sock_t,slogger_t
+    network/jailroot
+};
+allow takt_world_t self:ability {
+    fork                        # one AI child per trial
+    signal:9                    # end a frozen AI child
+    setuid:1000
+    setgid:1000
+    prot_exec
+    map_fixed
+    settypeid:takt_ai_t
+};
+allow takt_world_t self:ability {
+    nonroot
+    channel_connect:takt_data_t,plc_t,io_sock_t,pipe_t,devb_t
+    network/jailroot
+};
+
+# ---- who may read the record ----------------------------------------------------------------------------------
+# With -U, takt-mgr's trace is 0600 in a 0700 directory owned by uid 610. A root process overrides those modes only
+# with these abilities (iofunc/exec: enter the directory; iofunc/read: read the file). The operator tool, the harness
+# and the launcher get them; takt_ai_t never does, so a root AI cannot reach the record even through a filesystem
+# connection it inherited.
+allow { takt_ops_t takt_world_t user_root_t } self:ability {
+    iofunc/exec
+    iofunc/read
+};
+
+# ---- the launcher: the ssh login shell -------------------------------------------------------------------------
+# May start each Takt process as its type (on -T) and read the cell's state (cat /dev/takt, takt-trace-verify -c).
+# It gets no Takt permission and no channel to the PLC or the control channel: operator actions go through
+# `on -T takt_ops_t takt-ctl ...`. gain_priv lists what starting those processes hands over (secpolcompile checks it).
+allow user_root_t self:ability {
+    settypeid:takt_mgr_t,plc_t,takt_bridge_t,takt_ops_t,takt_world_t
+    channel_connect:takt_data_t
+    # what starting those processes hands over (secpolcompile requires it to be stated): path space for takt-mgr
+    # and plc-sim, the operator's and the harness's Takt permissions
+    gain_priv:pathspace
+    gain_priv:takt:release:takt_mgr_run_t,takt:configure:takt_mgr_run_t
+};

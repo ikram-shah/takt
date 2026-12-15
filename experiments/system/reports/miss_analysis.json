@@ -1,0 +1,498 @@
+{
+ "reassemble": {
+  "batch": "b01r",
+  "note": "",
+  "search_failures": 273,
+  "search_good": 2439,
+  "best_config": {
+   "sha": "bf61a68e7027d087",
+   "config": {
+    "features": [
+     "stat",
+     "rich",
+     "post",
+     "chronos"
+    ],
+    "model": "gbm",
+    "cut": "global"
+   },
+   "caught": 192,
+   "flagged": 19,
+   "catch_ci": [
+    0.6466,
+    0.7544
+   ]
+  },
+  "misses": 81,
+  "learnable_from_recorded": 31,
+  "needs_signal_not_recorded": 50,
+  "needs_by_signal": {
+   "post-step part state (verify tap / part camera); only the operator's retry shows it": 37,
+   "unknown: no recorded or named signal separates it": 12,
+   "post-release state of the placed part (fixture camera / part-present sensor)": 1
+  },
+  "ceiling_union": {
+   "caught": 223,
+   "flagged": 197,
+   "n_good": 2439,
+   "n_configs": 42
+  },
+  "ceiling_budgeted_1pct": {
+   "caught": 197,
+   "flagged": 24,
+   "n_good": 2439,
+   "n_configs": 2,
+   "catch_ci": [
+    0.6656,
+    0.7714
+   ]
+  },
+  "incumbent_validation": {
+   "sha": "387fb47d252c143b",
+   "caught": 63,
+   "n_fail": 82,
+   "flagged": 9,
+   "n_good": 814,
+   "misses_by_signal": {
+    "post-step part state (verify tap / part camera); only the operator's retry shows it": 14,
+    "unknown: no recorded or named signal separates it": 3,
+    "post-release state of the placed part (fixture camera / part-present sensor)": 2
+   }
+  }
+ },
+ "hsr": {
+  "batch": "b01r",
+  "note": "",
+  "search_failures": 196,
+  "search_good": 71,
+  "best_config": {
+   "sha": "9a41431e4566b088",
+   "config": {
+    "features": [
+     "quarters"
+    ],
+    "model": "gbm",
+    "cut": "global"
+   },
+   "caught": 137,
+   "flagged": 1,
+   "catch_ci": [
+    0.6314,
+    0.7589
+   ]
+  },
+  "misses": 59,
+  "learnable_from_recorded": 21,
+  "needs_signal_not_recorded": 38,
+  "needs_by_signal": {
+   "finger contact / grip force in the robot hand": 19,
+   "scene camera on the handover zone (drop after the robot let go)": 19
+  },
+  "ceiling_union": {
+   "caught": 158,
+   "flagged": 10,
+   "n_good": 71,
+   "n_configs": 32
+  },
+  "ceiling_budgeted_1pct": {
+   "caught": 0,
+   "flagged": 0,
+   "n_good": 71,
+   "n_configs": 0,
+   "catch_ci": [
+    0.0,
+    0.0192
+   ]
+  },
+  "incumbent_validation": {
+   "sha": "77c4786f503d09f7",
+   "caught": 39,
+   "n_fail": 65,
+   "flagged": 1,
+   "n_good": 24,
+   "misses_by_signal": {
+    "scene camera on the handover zone (drop after the robot let go)": 16,
+    "finger contact / grip force in the robot hand": 10
+   }
+  }
+ },
+ "droid:CLVR": {
+  "batch": "b01r",
+  "note": "",
+  "search_failures": 278,
+  "search_good": 268,
+  "best_config": {
+   "sha": "2d637e13c274a004",
+   "config": {
+    "features": [
+     "x"
+    ],
+    "model": "bag5",
+    "cut": "global"
+   },
+   "caught": 70,
+   "flagged": 1,
+   "catch_ci": [
+    0.2044,
+    0.306
+   ]
+  },
+  "misses": 208,
+  "learnable_from_recorded": 23,
+  "needs_signal_not_recorded": 185,
+  "needs_by_signal": {
+   "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 185
+  },
+  "ceiling_union": {
+   "caught": 93,
+   "flagged": 8,
+   "n_good": 268,
+   "n_configs": 4
+  },
+  "ceiling_budgeted_1pct": {
+   "caught": 88,
+   "flagged": 2,
+   "n_good": 268,
+   "n_configs": 3,
+   "catch_ci": [
+    0.2647,
+    0.3734
+   ]
+  },
+  "incumbent_validation": {
+   "sha": "9b1800cac3d1303d",
+   "caught": 36,
+   "n_fail": 113,
+   "flagged": 3,
+   "n_good": 118,
+   "misses_by_signal": {
+    "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 77
+   }
+  }
+ },
+ "droid:RAIL": {
+  "batch": "b01r",
+  "note": "",
+  "search_failures": 1733,
+  "search_good": 565,
+  "best_config": {
+   "sha": "2d637e13c274a004",
+   "config": {
+    "features": [
+     "x"
+    ],
+    "model": "bag5",
+    "cut": "global"
+   },
+   "caught": 645,
+   "flagged": 5,
+   "catch_ci": [
+    0.3497,
+    0.3952
+   ]
+  },
+  "misses": 1088,
+  "learnable_from_recorded": 113,
+  "needs_signal_not_recorded": 975,
+  "needs_by_signal": {
+   "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 975
+  },
+  "ceiling_union": {
+   "caught": 758,
+   "flagged": 18,
+   "n_good": 565,
+   "n_configs": 4
+  },
+  "ceiling_budgeted_1pct": {
+   "caught": 645,
+   "flagged": 5,
+   "n_good": 565,
+   "n_configs": 1,
+   "catch_ci": [
+    0.3497,
+    0.3952
+   ]
+  },
+  "incumbent_validation": {
+   "sha": "9b1800cac3d1303d",
+   "caught": 105,
+   "n_fail": 769,
+   "flagged": 0,
+   "n_good": 186,
+   "misses_by_signal": {
+    "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 664
+   }
+  }
+ },
+ "droid:RPL": {
+  "batch": "b01r",
+  "note": "",
+  "search_failures": 524,
+  "search_good": 493,
+  "best_config": {
+   "sha": "d437c7b616d2534c",
+   "config": {
+    "features": [
+     "x"
+    ],
+    "model": "logreg",
+    "cut": "global"
+   },
+   "caught": 136,
+   "flagged": 4,
+   "catch_ci": [
+    0.2239,
+    0.2987
+   ]
+  },
+  "misses": 388,
+  "learnable_from_recorded": 61,
+  "needs_signal_not_recorded": 327,
+  "needs_by_signal": {
+   "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 327
+  },
+  "ceiling_union": {
+   "caught": 197,
+   "flagged": 17,
+   "n_good": 493,
+   "n_configs": 4
+  },
+  "ceiling_budgeted_1pct": {
+   "caught": 136,
+   "flagged": 4,
+   "n_good": 493,
+   "n_configs": 1,
+   "catch_ci": [
+    0.2239,
+    0.2987
+   ]
+  },
+  "incumbent_validation": {
+   "sha": "9b1800cac3d1303d",
+   "caught": 4,
+   "n_fail": 40,
+   "flagged": 0,
+   "n_good": 75,
+   "misses_by_signal": {
+    "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 36
+   }
+  }
+ },
+ "droid:TRI": {
+  "batch": "b01r",
+  "note": "",
+  "search_failures": 1111,
+  "search_good": 585,
+  "best_config": {
+   "sha": "2d637e13c274a004",
+   "config": {
+    "features": [
+     "x"
+    ],
+    "model": "bag5",
+    "cut": "global"
+   },
+   "caught": 260,
+   "flagged": 4,
+   "catch_ci": [
+    0.2101,
+    0.2598
+   ]
+  },
+  "misses": 851,
+  "learnable_from_recorded": 43,
+  "needs_signal_not_recorded": 808,
+  "needs_by_signal": {
+   "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 808
+  },
+  "ceiling_union": {
+   "caught": 303,
+   "flagged": 12,
+   "n_good": 585,
+   "n_configs": 4
+  },
+  "ceiling_budgeted_1pct": {
+   "caught": 289,
+   "flagged": 5,
+   "n_good": 585,
+   "n_configs": 2,
+   "catch_ci": [
+    0.2352,
+    0.2867
+   ]
+  },
+  "incumbent_validation": {
+   "sha": "9b1800cac3d1303d",
+   "caught": 72,
+   "n_fail": 314,
+   "flagged": 0,
+   "n_good": 175,
+   "misses_by_signal": {
+    "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 242
+   }
+  }
+ },
+ "droid:IRIS": {
+  "batch": "b01r",
+  "note": "excluded: outcome near-determined by collector",
+  "search_failures": 137,
+  "search_good": 105,
+  "best_config": {
+   "sha": "d437c7b616d2534c",
+   "config": {
+    "features": [
+     "x"
+    ],
+    "model": "logreg",
+    "cut": "global"
+   },
+   "caught": 43,
+   "flagged": 1,
+   "catch_ci": [
+    0.2421,
+    0.3958
+   ]
+  },
+  "misses": 94,
+  "learnable_from_recorded": 9,
+  "needs_signal_not_recorded": 85,
+  "needs_by_signal": {
+   "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 85
+  },
+  "ceiling_union": {
+   "caught": 52,
+   "flagged": 2,
+   "n_good": 105,
+   "n_configs": 4
+  },
+  "ceiling_budgeted_1pct": {
+   "caught": 49,
+   "flagged": 1,
+   "n_good": 105,
+   "n_configs": 2,
+   "catch_ci": [
+    0.2823,
+    0.4408
+   ]
+  },
+  "incumbent_validation": {
+   "sha": "9b1800cac3d1303d",
+   "caught": 9,
+   "n_fail": 41,
+   "flagged": 0,
+   "n_good": 82,
+   "misses_by_signal": {
+    "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 32
+   }
+  }
+ },
+ "droid:PennPAL": {
+  "batch": "b01r",
+  "note": "3 validation failures: undecidable",
+  "search_failures": 85,
+  "search_good": 63,
+  "best_config": {
+   "sha": "9b1800cac3d1303d",
+   "config": {
+    "features": [
+     "x"
+    ],
+    "model": "gbm",
+    "cut": "global"
+   },
+   "caught": 9,
+   "flagged": 9,
+   "catch_ci": [
+    0.0567,
+    0.1891
+   ]
+  },
+  "misses": 76,
+  "learnable_from_recorded": 7,
+  "needs_signal_not_recorded": 69,
+  "needs_by_signal": {
+   "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 69
+  },
+  "ceiling_union": {
+   "caught": 16,
+   "flagged": 10,
+   "n_good": 63,
+   "n_configs": 4
+  },
+  "ceiling_budgeted_1pct": {
+   "caught": 0,
+   "flagged": 0,
+   "n_good": 63,
+   "n_configs": 0,
+   "catch_ci": [
+    0.0,
+    0.0432
+   ]
+  },
+  "incumbent_validation": {
+   "sha": "9b1800cac3d1303d",
+   "caught": 0,
+   "n_fail": 3,
+   "flagged": 0,
+   "n_good": 15,
+   "misses_by_signal": {
+    "wrist force/torque or a task-aware camera check (DROID is proprioception only)": 3
+   }
+  }
+ },
+ "cria_lto": {
+  "batch": "b05_cria_lto",
+  "note": "CRIA leave-task-out; labels confounded with collection session; the best signal is a depth reading of the final plug height",
+  "search_failures": 174,
+  "search_good": 126,
+  "best_config": {
+   "sha": "bc0f535eedc73e58",
+   "config": {
+    "features": [
+     "ft",
+     "end"
+    ],
+    "model": "gbm",
+    "cut": "per_type"
+   },
+   "caught": 111,
+   "flagged": 2,
+   "catch_ci": [
+    0.5643,
+    0.7056
+   ]
+  },
+  "misses": 63,
+  "learnable_from_recorded": 21,
+  "needs_signal_not_recorded": 42,
+  "needs_by_signal": {
+   "post-step check (verify pull/tap or a part camera); CRIA records the insertion itself only": 42
+  },
+  "ceiling_union": {
+   "caught": 132,
+   "flagged": 78,
+   "n_good": 126,
+   "n_configs": 72
+  },
+  "ceiling_budgeted_1pct": {
+   "caught": 108,
+   "flagged": 1,
+   "n_good": 126,
+   "n_configs": 8,
+   "catch_ci": [
+    0.5467,
+    0.6894
+   ]
+  },
+  "incumbent_validation": {
+   "sha": "e627e3d81a75f39f",
+   "caught": 49,
+   "n_fail": 85,
+   "flagged": 0,
+   "n_good": 65,
+   "misses_by_signal": {
+    "post-step check (verify pull/tap or a part camera); CRIA records the insertion itself only": 36
+   }
+  }
+ }
+}

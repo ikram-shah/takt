@@ -1,0 +1,21 @@
+{
+  "cmd": [
+    ".venv/bin/python",
+    "-m",
+    "takt.sim.recovery",
+    "--task",
+    "transfer_cube",
+    "--episodes",
+    "150",
+    "--seed0",
+    "5000",
+    "--budgets",
+    "runs/budgets.json",
+    "--out",
+    "runs/rec_transfer_cube"
+  ],
+  "returncode": 0,
+  "wall_s": 310.211030960083,
+  "peak_tree_rss_mb": 957.40625,
+  "procs_at_peak": 1
+}

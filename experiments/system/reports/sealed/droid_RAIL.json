@@ -1,0 +1,61 @@
+{
+ "dataset": "droid:RAIL",
+ "label": "REAL (held out from this system; earlier project rounds saw these recordings)",
+ "config": {
+  "features": [
+   "x"
+  ],
+  "model": "bag5",
+  "cut": "global"
+ },
+ "config_sha": "2d637e13c274a004",
+ "sealed_key": "droid:RAIL",
+ "sealed_sha": "3659e7bdcbdee1ecbccb8e7b014dea63bf4314d9ac70cd2e38e244128bf0643e",
+ "trained_rows": 3253,
+ "heldout_rows_excluded": 0,
+ "git": [
+  "4d2a6db36f144662be5e317d853a6a81feeabfd5",
+  true
+ ],
+ "approval": "runs/system/approvals/b01r__droid_RAIL__2d637e13c274a004.json",
+ "1%": {
+  "caught": 133,
+  "n_fail": 457,
+  "flagged": 0,
+  "n_good": 251,
+  "catch_ci": [
+   0.2513,
+   0.3343
+  ],
+  "fa_ci": [
+   0.0,
+   0.0151
+  ],
+  "by_type": {
+   "none": [
+    133,
+    457
+   ]
+  }
+ },
+ "5%": {
+  "caught": 227,
+  "n_fail": 457,
+  "flagged": 4,
+  "n_good": 251,
+  "catch_ci": [
+   0.4511,
+   0.5424
+  ],
+  "fa_ci": [
+   0.0062,
+   0.0403
+  ],
+  "by_type": {
+   "none": [
+    227,
+    457
+   ]
+  }
+ }
+}

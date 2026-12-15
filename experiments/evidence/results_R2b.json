@@ -1,0 +1,34 @@
+{
+ "round": "R2b",
+ "change": "+ joint stats on top of R1",
+ "why": "stalls and blocked insertions load the joints",
+ "cfg": {
+  "model": "logit",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ]
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.431438127090301,
+  "lo": 0.3744983277591973,
+  "hi": 0.4882943143812709,
+  "fa": 0.04878048780487805,
+  "auroc": 0.7923145547747881
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.11036789297658862,
+  "lo": 0.07692307692307693,
+  "hi": 0.14715719063545152,
+  "fa": 0.03484320557491289,
+  "auroc": 0.6738916791939061
+ },
+ "latency_ms": 0.7084710005074157,
+ "kept": true,
+ "vs": "R1",
+ "base": null,
+ "note": null
+}

@@ -1,0 +1,6 @@
+dr-xr-xr-x  2 610 610 1 2026-12-07 22:11 /proc/9895958
+     pid name                                                                             type             
+dr-xr-xr-x  2 611 611 1 2026-12-07 22:11 /proc/9875477
+     pid name                                                                             type             
+dr-xr-xr-x  2 root root 1 2026-12-07 22:11 /proc/9916439
+ 9916439 ./takt-bridge                                                                    takt_bridge_t    

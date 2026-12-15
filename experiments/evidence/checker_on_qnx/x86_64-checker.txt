@@ -1,0 +1,22 @@
+step row stored_p_fail guest_p_fail match verdict ai_result decision reason   (validation split)
+ 1 1 0.585195365 0.585195363 yes UNSURE refused HOLD_SAFE unsure
+ 2 8 0.0666965337 0.0666965246 yes UNSURE refused HOLD_SAFE unsure
+ 3 13 0.293174112 0.29317385 yes UNSURE refused HOLD_SAFE unsure
+ 4 14 0.993781727 0.993781745 yes RECOVERABLE refused RECOVER retry_in_budget
+ 5 20 0.173412401 0.173412442 yes UNSURE refused HOLD_SAFE unsure
+ 6 21 0.0266676528 0.0266675949 yes UNSURE refused HOLD_SAFE unsure
+ 7 26 0.993258575 0.993258595 yes RECOVERABLE refused RECOVER retry_in_budget
+ 8 30 0.884254788 0.884254515 yes UNSURE refused HOLD_SAFE unsure
+ 9 32 0.418467989 0.418468118 yes UNSURE refused HOLD_SAFE unsure
+10 37 0.99210425 0.992104173 yes RECOVERABLE refused RECOVER retry_in_budget
+11 41 0.996773763 0.996773779 yes RECOVERABLE refused RECOVER retry_in_budget
+12 52 0.00291716294 0.00291717052 yes WORKED refused DONE worked
+13 56 0.998526666 0.998526692 yes RECOVERABLE refused RECOVER retry_in_budget
+14 62 0.999163972 0.999163985 yes RECOVERABLE refused RECOVER retry_in_budget
+15 63 0.998830621 0.998830616 yes RECOVERABLE refused RECOVER retry_in_budget
+16 73 0.999340493 0.999340475 yes RECOVERABLE refused RECOVER retry_in_budget
+17 107 0.950774973 0.950775027 yes RECOVERABLE refused RECOVER retry_in_budget
+18 116 0.999900387 0.999900341 yes RECOVERABLE refused RECOVER retry_in_budget
+19 124 0.00194420464 0.0019441843 yes WORKED refused DONE worked
+20 217 0.0021302714 0.00213027 yes WORKED refused DONE worked
+20/20 steps match (validation)

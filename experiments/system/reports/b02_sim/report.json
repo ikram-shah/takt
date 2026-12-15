@@ -1,0 +1,7151 @@
+{
+ "batch": "b02_sim",
+ "datasets": {
+  "sim:none": {
+   "n_configs": 6,
+   "data_sha": "99cdc2fdc09454f76e1a61dc89e1aaf327bf14d4eb11d448d185ecd0765b25d0",
+   "split_sha": "bffa498ab53ef4eff4f8eb9c7d2bab5b60d3f387b1f89ccddf7d6e9e7465c760",
+   "looks_used": 3,
+   "looks_allowed": 3,
+   "incumbent": {
+    "config": {
+     "features": [
+      "robot"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    },
+    "config_sha": "6fc294b05b6183ad",
+    "is_batch_baseline": true,
+    "val": {
+     "1%": {
+      "caught": 932,
+      "n_fail": 1514,
+      "flagged": 32,
+      "n_good": 3286,
+      "catch_ci": [
+       0.5908,
+       0.6398
+      ],
+      "fa_ci": [
+       0.0069,
+       0.0137
+      ],
+      "by_type": {
+       "dropped": [
+        122,
+        122
+       ],
+       "half_seated": [
+        73,
+        120
+       ],
+       "heldout:foreign_object": [
+        66,
+        133
+       ],
+       "heldout:key_rotated": [
+        165,
+        165
+       ],
+       "heldout:premature_release": [
+        80,
+        152
+       ],
+       "heldout:retract_snag": [
+        0,
+        157
+       ],
+       "heldout:wedged": [
+        130,
+        156
+       ],
+       "heldout:wrong_hole": [
+        1,
+        147
+       ],
+       "jammed": [
+        108,
+        108
+       ],
+       "misaligned": [
+        138,
+        138
+       ],
+       "slip": [
+        49,
+        116
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1070,
+      "n_fail": 1514,
+      "flagged": 237,
+      "n_good": 3286,
+      "catch_ci": [
+       0.6833,
+       0.7291
+      ],
+      "fa_ci": [
+       0.0638,
+       0.0815
+      ],
+      "by_type": {
+       "dropped": [
+        122,
+        122
+       ],
+       "half_seated": [
+        93,
+        120
+       ],
+       "heldout:foreign_object": [
+        95,
+        133
+       ],
+       "heldout:key_rotated": [
+        165,
+        165
+       ],
+       "heldout:premature_release": [
+        101,
+        152
+       ],
+       "heldout:retract_snag": [
+        11,
+        157
+       ],
+       "heldout:wedged": [
+        151,
+        156
+       ],
+       "heldout:wrong_hole": [
+        10,
+        147
+       ],
+       "jammed": [
+        108,
+        108
+       ],
+       "misaligned": [
+        138,
+        138
+       ],
+       "slip": [
+        76,
+        116
+       ]
+      }
+     }
+    },
+    "escapes": {
+     "1%": {
+      "cycles": 4800,
+      "escapes_lo": 582,
+      "escapes_hi": 1514,
+      "per_1000_lo": 121.2,
+      "per_1000_hi": 315.4,
+      "no_checker_per_1000": 315.4,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     },
+     "5%": {
+      "cycles": 4800,
+      "escapes_lo": 444,
+      "escapes_hi": 1514,
+      "per_1000_lo": 92.5,
+      "per_1000_hi": 315.4,
+      "no_checker_per_1000": 315.4,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     }
+    },
+    "shuffled": {
+     "auc": 0.5016,
+     "caught": 24,
+     "n_fail": 1798,
+     "catch_ci": [
+      0.009,
+      0.0198
+     ]
+    },
+    "search": {
+     "1%": {
+      "caught": 1374,
+      "n_fail": 1798,
+      "flagged": 67,
+      "n_good": 7202,
+      "catch_ci": [
+       0.744,
+       0.7832
+      ],
+      "fa_ci": [
+       0.0073,
+       0.0118
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        171,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        128,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1529,
+      "n_fail": 1798,
+      "flagged": 363,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8332,
+       0.8661
+      ],
+      "fa_ci": [
+       0.0456,
+       0.0557
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        247,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        207,
+        365
+       ]
+      }
+     }
+    },
+    "gates": {
+     "gates": {
+      "1_false_alarms_under_1pct": {
+       "pass_": true,
+       "detail": "32/3286 flagged, Wilson [0.0069, 0.0137]"
+      },
+      "2_no_type_with_50plus_failures_drops": {
+       "pass_": true,
+       "detail": "none (types with >= 50 failures, validation and search)"
+      },
+      "3_small_types_not_decided": {
+       "pass_": true,
+       "detail": "no small types"
+      },
+      "4_wilson_cis_present": {
+       "pass_": true,
+       "detail": "catch [0.5908, 0.6398], fa [0.0069, 0.0137]"
+      },
+      "5_shuffled_label_leak_test": {
+       "pass_": true,
+       "detail": "shuffled AUC 0.5016, catch 24/1798 Wilson [0.009, 0.0198]"
+      },
+      "6_split_hygiene": {
+       "pass_": true,
+       "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+      },
+      "7_operator_retry_leak_control": {
+       "pass_": true,
+       "detail": "n/a (no operator retries in this dataset)"
+      },
+      "8_beats_incumbent": {
+       "pass_": true,
+       "detail": "932 vs incumbent none"
+      }
+     },
+     "all_pass": true,
+     "too_good": []
+    }
+   },
+   "top_search": [
+    {
+     "config": {
+      "features": [
+       "robot"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "7a89cb1bed8a175b",
+     "tags": {},
+     "auc": 0.9592,
+     "1%": {
+      "caught": 1375,
+      "n_fail": 1798,
+      "flagged": 64,
+      "n_good": 7202,
+      "catch_ci": [
+       0.7446,
+       0.7838
+      ],
+      "fa_ci": [
+       0.007,
+       0.0113
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        175,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        125,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1529,
+      "n_fail": 1798,
+      "flagged": 356,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8332,
+       0.8661
+      ],
+      "fa_ci": [
+       0.0447,
+       0.0547
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        247,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        207,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "6fc294b05b6183ad",
+     "tags": {},
+     "auc": 0.9592,
+     "1%": {
+      "caught": 1374,
+      "n_fail": 1798,
+      "flagged": 67,
+      "n_good": 7202,
+      "catch_ci": [
+       0.744,
+       0.7832
+      ],
+      "fa_ci": [
+       0.0073,
+       0.0118
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        171,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        128,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1529,
+      "n_fail": 1798,
+      "flagged": 363,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8332,
+       0.8661
+      ],
+      "fa_ci": [
+       0.0456,
+       0.0557
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        247,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        207,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot"
+      ],
+      "model": "logreg",
+      "cut": "per_type"
+     },
+     "config_sha": "751bf2c1e08fa575",
+     "tags": {},
+     "auc": 0.9593,
+     "1%": {
+      "caught": 1304,
+      "n_fail": 1798,
+      "flagged": 65,
+      "n_good": 7202,
+      "catch_ci": [
+       0.7042,
+       0.7454
+      ],
+      "fa_ci": [
+       0.0071,
+       0.0115
+      ],
+      "by_type": {
+       "dropped": [
+        357,
+        359
+       ],
+       "half_seated": [
+        145,
+        358
+       ],
+       "jammed": [
+        357,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        95,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1487,
+      "n_fail": 1798,
+      "flagged": 357,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8089,
+       0.8438
+      ],
+      "fa_ci": [
+       0.0448,
+       0.0548
+      ],
+      "by_type": {
+       "dropped": [
+        358,
+        359
+       ],
+       "half_seated": [
+        242,
+        358
+       ],
+       "jammed": [
+        361,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        176,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "a0a018309b2f92f8",
+     "tags": {},
+     "auc": 0.9593,
+     "1%": {
+      "caught": 1300,
+      "n_fail": 1798,
+      "flagged": 62,
+      "n_good": 7202,
+      "catch_ci": [
+       0.7019,
+       0.7432
+      ],
+      "fa_ci": [
+       0.0067,
+       0.011
+      ],
+      "by_type": {
+       "dropped": [
+        357,
+        359
+       ],
+       "half_seated": [
+        143,
+        358
+       ],
+       "jammed": [
+        355,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        95,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1485,
+      "n_fail": 1798,
+      "flagged": 359,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8077,
+       0.8427
+      ],
+      "fa_ci": [
+       0.0451,
+       0.0551
+      ],
+      "by_type": {
+       "dropped": [
+        358,
+        359
+       ],
+       "half_seated": [
+        242,
+        358
+       ],
+       "jammed": [
+        361,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        174,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot"
+      ],
+      "model": "goodonly",
+      "cut": "per_type"
+     },
+     "config_sha": "568da6ad163384ea",
+     "tags": {},
+     "auc": 0.8044,
+     "1%": {
+      "caught": 821,
+      "n_fail": 1798,
+      "flagged": 62,
+      "n_good": 7202,
+      "catch_ci": [
+       0.4337,
+       0.4797
+      ],
+      "fa_ci": [
+       0.0067,
+       0.011
+      ],
+      "by_type": {
+       "dropped": [
+        173,
+        359
+       ],
+       "half_seated": [
+        12,
+        358
+       ],
+       "jammed": [
+        279,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        7,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1047,
+      "n_fail": 1798,
+      "flagged": 363,
+      "n_good": 7202,
+      "catch_ci": [
+       0.5594,
+       0.6049
+      ],
+      "fa_ci": [
+       0.0456,
+       0.0557
+      ],
+      "by_type": {
+       "dropped": [
+        268,
+        359
+       ],
+       "half_seated": [
+        32,
+        358
+       ],
+       "jammed": [
+        355,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        42,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot"
+      ],
+      "model": "goodonly",
+      "cut": "global"
+     },
+     "config_sha": "e5eafa18df16bda2",
+     "tags": {},
+     "auc": 0.8044,
+     "1%": {
+      "caught": 687,
+      "n_fail": 1798,
+      "flagged": 64,
+      "n_good": 7202,
+      "catch_ci": [
+       0.3599,
+       0.4048
+      ],
+      "fa_ci": [
+       0.007,
+       0.0113
+      ],
+      "by_type": {
+       "dropped": [
+        132,
+        359
+       ],
+       "half_seated": [
+        4,
+        358
+       ],
+       "jammed": [
+        195,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        6,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 958,
+      "n_fail": 1798,
+      "flagged": 355,
+      "n_good": 7202,
+      "catch_ci": [
+       0.5097,
+       0.5558
+      ],
+      "fa_ci": [
+       0.0445,
+       0.0545
+      ],
+      "by_type": {
+       "dropped": [
+        232,
+        359
+       ],
+       "half_seated": [
+        31,
+        358
+       ],
+       "jammed": [
+        316,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        29,
+        365
+       ]
+      }
+     }
+    }
+   ],
+   "validated": [
+    {
+     "config": {
+      "features": [
+       "robot"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "7a89cb1bed8a175b",
+     "tags": {},
+     "search": {
+      "1%": {
+       "caught": 1375,
+       "n_fail": 1798,
+       "flagged": 64,
+       "n_good": 7202,
+       "catch_ci": [
+        0.7446,
+        0.7838
+       ],
+       "fa_ci": [
+        0.007,
+        0.0113
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         175,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         125,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1529,
+       "n_fail": 1798,
+       "flagged": 356,
+       "n_good": 7202,
+       "catch_ci": [
+        0.8332,
+        0.8661
+       ],
+       "fa_ci": [
+        0.0447,
+        0.0547
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         247,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         207,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 926,
+       "n_fail": 1514,
+       "flagged": 34,
+       "n_good": 3286,
+       "catch_ci": [
+        0.5868,
+        0.6359
+       ],
+       "fa_ci": [
+        0.0074,
+        0.0144
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         71,
+         120
+        ],
+        "heldout:foreign_object": [
+         65,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         79,
+         152
+        ],
+        "heldout:retract_snag": [
+         1,
+         157
+        ],
+        "heldout:wedged": [
+         130,
+         156
+        ],
+        "heldout:wrong_hole": [
+         1,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         46,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1069,
+       "n_fail": 1514,
+       "flagged": 233,
+       "n_good": 3286,
+       "catch_ci": [
+        0.6826,
+        0.7285
+       ],
+       "fa_ci": [
+        0.0626,
+        0.0802
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         92,
+         120
+        ],
+        "heldout:foreign_object": [
+         95,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         101,
+         152
+        ],
+        "heldout:retract_snag": [
+         11,
+         157
+        ],
+        "heldout:wedged": [
+         151,
+         156
+        ],
+        "heldout:wrong_hole": [
+         10,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         76,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.854,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 588,
+       "escapes_hi": 1514,
+       "per_1000_lo": 122.5,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 445,
+       "escapes_hi": 1514,
+       "per_1000_lo": 92.7,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.5016,
+      "caught": 21,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0077,
+       0.0178
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": false,
+        "detail": "34/3286 flagged, Wilson [0.0074, 0.0144]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:half_seated 73->71/120; val:heldout:foreign_object 66->65/133; val:heldout:premature_release 80->79/152; val:slip 49->46/116; search:slip 128->125/365"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.5868, 0.6359], fa [0.0074, 0.0144]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.5016, catch 21/1798 Wilson [0.0077, 0.0178]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "926 vs incumbent 932"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot"
+      ],
+      "model": "logreg",
+      "cut": "per_type"
+     },
+     "config_sha": "751bf2c1e08fa575",
+     "tags": {},
+     "search": {
+      "1%": {
+       "caught": 1304,
+       "n_fail": 1798,
+       "flagged": 65,
+       "n_good": 7202,
+       "catch_ci": [
+        0.7042,
+        0.7454
+       ],
+       "fa_ci": [
+        0.0071,
+        0.0115
+       ],
+       "by_type": {
+        "dropped": [
+         357,
+         359
+        ],
+        "half_seated": [
+         145,
+         358
+        ],
+        "jammed": [
+         357,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         95,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1487,
+       "n_fail": 1798,
+       "flagged": 357,
+       "n_good": 7202,
+       "catch_ci": [
+        0.8089,
+        0.8438
+       ],
+       "fa_ci": [
+        0.0448,
+        0.0548
+       ],
+       "by_type": {
+        "dropped": [
+         358,
+         359
+        ],
+        "half_seated": [
+         242,
+         358
+        ],
+        "jammed": [
+         361,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         176,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 705,
+       "n_fail": 1514,
+       "flagged": 25,
+       "n_good": 3286,
+       "catch_ci": [
+        0.4406,
+        0.4908
+       ],
+       "fa_ci": [
+        0.0052,
+        0.0112
+       ],
+       "by_type": {
+        "dropped": [
+         119,
+         122
+        ],
+        "half_seated": [
+         49,
+         120
+        ],
+        "heldout:foreign_object": [
+         54,
+         133
+        ],
+        "heldout:key_rotated": [
+         63,
+         165
+        ],
+        "heldout:premature_release": [
+         1,
+         152
+        ],
+        "heldout:retract_snag": [
+         1,
+         157
+        ],
+        "heldout:wedged": [
+         91,
+         156
+        ],
+        "heldout:wrong_hole": [
+         42,
+         147
+        ],
+        "jammed": [
+         101,
+         108
+        ],
+        "misaligned": [
+         137,
+         138
+        ],
+        "slip": [
+         47,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 890,
+       "n_fail": 1514,
+       "flagged": 172,
+       "n_good": 3286,
+       "catch_ci": [
+        0.5629,
+        0.6124
+       ],
+       "fa_ci": [
+        0.0452,
+        0.0605
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         84,
+         120
+        ],
+        "heldout:foreign_object": [
+         81,
+         133
+        ],
+        "heldout:key_rotated": [
+         109,
+         165
+        ],
+        "heldout:premature_release": [
+         5,
+         152
+        ],
+        "heldout:retract_snag": [
+         5,
+         157
+        ],
+        "heldout:wedged": [
+         126,
+         156
+        ],
+        "heldout:wrong_hole": [
+         43,
+         147
+        ],
+        "jammed": [
+         106,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         71,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.8025,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 809,
+       "escapes_hi": 1514,
+       "per_1000_lo": 168.5,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 624,
+       "escapes_hi": 1514,
+       "per_1000_lo": 130.0,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.5116,
+      "caught": 18,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0063,
+       0.0158
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "25/3286 flagged, Wilson [0.0052, 0.0112]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:dropped 122->119/122; val:half_seated 73->49/120; val:heldout:foreign_object 66->54/133; val:heldout:key_rotated 165->63/165; val:heldout:premature_release 80->1/152; val:heldout:wedged 130->91/156; val:jammed 108->101/108; val:misaligned 138->137/138; val:slip 49->47/116; search:dropped 359->357/359; search:half_seated 171->145/358; search:jammed 366->357/366; search:slip 128->95/365"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.4406, 0.4908], fa [0.0052, 0.0112]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.5116, catch 18/1798 Wilson [0.0063, 0.0158]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "705 vs incumbent 932"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "a0a018309b2f92f8",
+     "tags": {},
+     "search": {
+      "1%": {
+       "caught": 1300,
+       "n_fail": 1798,
+       "flagged": 62,
+       "n_good": 7202,
+       "catch_ci": [
+        0.7019,
+        0.7432
+       ],
+       "fa_ci": [
+        0.0067,
+        0.011
+       ],
+       "by_type": {
+        "dropped": [
+         357,
+         359
+        ],
+        "half_seated": [
+         143,
+         358
+        ],
+        "jammed": [
+         355,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         95,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1485,
+       "n_fail": 1798,
+       "flagged": 359,
+       "n_good": 7202,
+       "catch_ci": [
+        0.8077,
+        0.8427
+       ],
+       "fa_ci": [
+        0.0451,
+        0.0551
+       ],
+       "by_type": {
+        "dropped": [
+         358,
+         359
+        ],
+        "half_seated": [
+         242,
+         358
+        ],
+        "jammed": [
+         361,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         174,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 706,
+       "n_fail": 1514,
+       "flagged": 26,
+       "n_good": 3286,
+       "catch_ci": [
+        0.4413,
+        0.4915
+       ],
+       "fa_ci": [
+        0.0054,
+        0.0116
+       ],
+       "by_type": {
+        "dropped": [
+         119,
+         122
+        ],
+        "half_seated": [
+         51,
+         120
+        ],
+        "heldout:foreign_object": [
+         52,
+         133
+        ],
+        "heldout:key_rotated": [
+         64,
+         165
+        ],
+        "heldout:premature_release": [
+         1,
+         152
+        ],
+        "heldout:retract_snag": [
+         1,
+         157
+        ],
+        "heldout:wedged": [
+         91,
+         156
+        ],
+        "heldout:wrong_hole": [
+         42,
+         147
+        ],
+        "jammed": [
+         100,
+         108
+        ],
+        "misaligned": [
+         137,
+         138
+        ],
+        "slip": [
+         48,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 895,
+       "n_fail": 1514,
+       "flagged": 165,
+       "n_good": 3286,
+       "catch_ci": [
+        0.5662,
+        0.6157
+       ],
+       "fa_ci": [
+        0.0433,
+        0.0582
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         85,
+         120
+        ],
+        "heldout:foreign_object": [
+         81,
+         133
+        ],
+        "heldout:key_rotated": [
+         109,
+         165
+        ],
+        "heldout:premature_release": [
+         6,
+         152
+        ],
+        "heldout:retract_snag": [
+         5,
+         157
+        ],
+        "heldout:wedged": [
+         128,
+         156
+        ],
+        "heldout:wrong_hole": [
+         43,
+         147
+        ],
+        "jammed": [
+         106,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         72,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.8025,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 808,
+       "escapes_hi": 1514,
+       "per_1000_lo": 168.3,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 619,
+       "escapes_hi": 1514,
+       "per_1000_lo": 129.0,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.5116,
+      "caught": 21,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0077,
+       0.0178
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "26/3286 flagged, Wilson [0.0054, 0.0116]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:dropped 122->119/122; val:half_seated 73->51/120; val:heldout:foreign_object 66->52/133; val:heldout:key_rotated 165->64/165; val:heldout:premature_release 80->1/152; val:heldout:wedged 130->91/156; val:jammed 108->100/108; val:misaligned 138->137/138; val:slip 49->48/116; search:dropped 359->357/359; search:half_seated 171->143/358; search:jammed 366->355/366; search:slip 128->95/365"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.4413, 0.4915], fa [0.0054, 0.0116]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.5116, catch 21/1798 Wilson [0.0077, 0.0178]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": false,
+        "detail": "706 vs incumbent 932"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    }
+   ],
+   "triage_search": {
+    "failures": 1798,
+    "caught_best": 1375,
+    "misses": 423,
+    "learnable_from_recorded": 103,
+    "needs_missing_signal": 320,
+    "by_missing_signal": {
+     "SIMULATION slip: no sensor in this batch separates it": 180,
+     "SIMULATION half_seated: no sensor in this batch separates it": 140
+    },
+    "ceiling": [
+     1478,
+     1798
+    ],
+    "ceiling_rate": 0.822,
+    "note": "learnable = caught out-of-fold at the 1% point by some config in this batch (union: an upper bound)"
+   },
+   "hygiene": {
+    "search_validation_disjoint": true,
+    "sealed_not_in_working_cache": true,
+    "cv_folds_disjoint": true
+   }
+  },
+  "sim:tap": {
+   "n_configs": 13,
+   "data_sha": "99cdc2fdc09454f76e1a61dc89e1aaf327bf14d4eb11d448d185ecd0765b25d0",
+   "split_sha": "bffa498ab53ef4eff4f8eb9c7d2bab5b60d3f387b1f89ccddf7d6e9e7465c760",
+   "looks_used": 3,
+   "looks_allowed": 3,
+   "incumbent": {
+    "config": {
+     "features": [
+      "robot"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    },
+    "config_sha": "6fc294b05b6183ad",
+    "is_batch_baseline": true,
+    "val": {
+     "1%": {
+      "caught": 932,
+      "n_fail": 1514,
+      "flagged": 32,
+      "n_good": 3286,
+      "catch_ci": [
+       0.5908,
+       0.6398
+      ],
+      "fa_ci": [
+       0.0069,
+       0.0137
+      ],
+      "by_type": {
+       "dropped": [
+        122,
+        122
+       ],
+       "half_seated": [
+        73,
+        120
+       ],
+       "heldout:foreign_object": [
+        66,
+        133
+       ],
+       "heldout:key_rotated": [
+        165,
+        165
+       ],
+       "heldout:premature_release": [
+        80,
+        152
+       ],
+       "heldout:retract_snag": [
+        0,
+        157
+       ],
+       "heldout:wedged": [
+        130,
+        156
+       ],
+       "heldout:wrong_hole": [
+        1,
+        147
+       ],
+       "jammed": [
+        108,
+        108
+       ],
+       "misaligned": [
+        138,
+        138
+       ],
+       "slip": [
+        49,
+        116
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1070,
+      "n_fail": 1514,
+      "flagged": 237,
+      "n_good": 3286,
+      "catch_ci": [
+       0.6833,
+       0.7291
+      ],
+      "fa_ci": [
+       0.0638,
+       0.0815
+      ],
+      "by_type": {
+       "dropped": [
+        122,
+        122
+       ],
+       "half_seated": [
+        93,
+        120
+       ],
+       "heldout:foreign_object": [
+        95,
+        133
+       ],
+       "heldout:key_rotated": [
+        165,
+        165
+       ],
+       "heldout:premature_release": [
+        101,
+        152
+       ],
+       "heldout:retract_snag": [
+        11,
+        157
+       ],
+       "heldout:wedged": [
+        151,
+        156
+       ],
+       "heldout:wrong_hole": [
+        10,
+        147
+       ],
+       "jammed": [
+        108,
+        108
+       ],
+       "misaligned": [
+        138,
+        138
+       ],
+       "slip": [
+        76,
+        116
+       ]
+      }
+     }
+    },
+    "escapes": {
+     "1%": {
+      "cycles": 4800,
+      "escapes_lo": 582,
+      "escapes_hi": 1514,
+      "per_1000_lo": 121.2,
+      "per_1000_hi": 315.4,
+      "no_checker_per_1000": 315.4,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     },
+     "5%": {
+      "cycles": 4800,
+      "escapes_lo": 444,
+      "escapes_hi": 1514,
+      "per_1000_lo": 92.5,
+      "per_1000_hi": 315.4,
+      "no_checker_per_1000": 315.4,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     }
+    },
+    "shuffled": {
+     "auc": 0.5016,
+     "caught": 24,
+     "n_fail": 1798,
+     "catch_ci": [
+      0.009,
+      0.0198
+     ]
+    },
+    "search": {
+     "1%": {
+      "caught": 1374,
+      "n_fail": 1798,
+      "flagged": 67,
+      "n_good": 7202,
+      "catch_ci": [
+       0.744,
+       0.7832
+      ],
+      "fa_ci": [
+       0.0073,
+       0.0118
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        171,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        128,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1529,
+      "n_fail": 1798,
+      "flagged": 363,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8332,
+       0.8661
+      ],
+      "fa_ci": [
+       0.0456,
+       0.0557
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        247,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        207,
+        365
+       ]
+      }
+     }
+    },
+    "gates": {
+     "gates": {
+      "1_false_alarms_under_1pct": {
+       "pass_": true,
+       "detail": "32/3286 flagged, Wilson [0.0069, 0.0137]"
+      },
+      "2_no_type_with_50plus_failures_drops": {
+       "pass_": true,
+       "detail": "none (types with >= 50 failures, validation and search)"
+      },
+      "3_small_types_not_decided": {
+       "pass_": true,
+       "detail": "no small types"
+      },
+      "4_wilson_cis_present": {
+       "pass_": true,
+       "detail": "catch [0.5908, 0.6398], fa [0.0069, 0.0137]"
+      },
+      "5_shuffled_label_leak_test": {
+       "pass_": true,
+       "detail": "shuffled AUC 0.5016, catch 24/1798 Wilson [0.009, 0.0198]"
+      },
+      "6_split_hygiene": {
+       "pass_": true,
+       "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+      },
+      "7_operator_retry_leak_control": {
+       "pass_": true,
+       "detail": "n/a (no operator retries in this dataset)"
+      },
+      "8_beats_incumbent": {
+       "pass_": true,
+       "detail": "932 vs incumbent none"
+      }
+     },
+     "all_pass": true,
+     "too_good": []
+    }
+   },
+   "top_search": [
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "de0067ede24eb1eb",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 68,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0075,
+       0.012
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 415,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0525,
+       0.0632
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "fe5d7bf9f47d2d7d",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 105,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0121,
+       0.0176
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 414,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0523,
+       0.0631
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "2555c35fd8647420",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 67,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0073,
+       0.0118
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 357,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0448,
+       0.0548
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap"
+      ],
+      "model": "logreg",
+      "cut": "per_type"
+     },
+     "config_sha": "66635d7529f04b1a",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 64,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.007,
+       0.0113
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 359,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0451,
+       0.0551
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "tap"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "56d492dd77b54edb",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 70,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0077,
+       0.0123
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 448,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0569,
+       0.068
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "tap"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "d17f7cc0ffdb75ac",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 128,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.015,
+       0.0211
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 376,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0473,
+       0.0576
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "tap"
+      ],
+      "model": "logreg",
+      "cut": "per_type"
+     },
+     "config_sha": "caec851423e2db5d",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9993,
+     "1%": {
+      "caught": 1783,
+      "n_fail": 1798,
+      "flagged": 65,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9863,
+       0.9949
+      ],
+      "fa_ci": [
+       0.0071,
+       0.0115
+      ],
+      "by_type": {
+       "dropped": [
+        354,
+        359
+       ],
+       "half_seated": [
+        348,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1791,
+      "n_fail": 1798,
+      "flagged": 364,
+      "n_good": 7202,
+      "catch_ci": [
+       0.992,
+       0.9981
+      ],
+      "fa_ci": [
+       0.0457,
+       0.0558
+      ],
+      "by_type": {
+       "dropped": [
+        358,
+        359
+       ],
+       "half_seated": [
+        352,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "tap"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "114f09ee9b996fd6",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9993,
+     "1%": {
+      "caught": 1781,
+      "n_fail": 1798,
+      "flagged": 61,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9849,
+       0.9941
+      ],
+      "fa_ci": [
+       0.0066,
+       0.0109
+      ],
+      "by_type": {
+       "dropped": [
+        357,
+        359
+       ],
+       "half_seated": [
+        343,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1792,
+      "n_fail": 1798,
+      "flagged": 357,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9927,
+       0.9985
+      ],
+      "fa_ci": [
+       0.0448,
+       0.0548
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        352,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    }
+   ],
+   "validated": [
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "de0067ede24eb1eb",
+     "tags": {
+      "sensor": true
+     },
+     "search": {
+      "1%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 68,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0075,
+        0.012
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 415,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0525,
+        0.0632
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 1367,
+       "n_fail": 1514,
+       "flagged": 12,
+       "n_good": 3286,
+       "catch_ci": [
+        0.887,
+        0.9168
+       ],
+       "fa_ci": [
+        0.0021,
+        0.0064
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         157,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         0,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1373,
+       "n_fail": 1514,
+       "flagged": 221,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8912,
+        0.9205
+       ],
+       "fa_ci": [
+        0.0592,
+        0.0763
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         157,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         6,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9547,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 147,
+       "escapes_hi": 1514,
+       "per_1000_lo": 30.6,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 141,
+       "escapes_hi": 1514,
+       "per_1000_lo": 29.4,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4992,
+      "caught": 13,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0042,
+       0.0123
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "12/3286 flagged, Wilson [0.0021, 0.0064]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:heldout:wrong_hole 1->0/147"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.887, 0.9168], fa [0.0021, 0.0064]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.4992, catch 13/1798 Wilson [0.0042, 0.0123]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": true,
+        "detail": "1367 vs incumbent 932"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "fe5d7bf9f47d2d7d",
+     "tags": {
+      "sensor": true
+     },
+     "search": {
+      "1%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 105,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0121,
+        0.0176
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 414,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0523,
+        0.0631
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 1368,
+       "n_fail": 1514,
+       "flagged": 23,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8877,
+        0.9174
+       ],
+       "fa_ci": [
+        0.0047,
+        0.0105
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         157,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         1,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1380,
+       "n_fail": 1514,
+       "flagged": 236,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8961,
+        0.9248
+       ],
+       "fa_ci": [
+        0.0635,
+        0.0812
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         157,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         13,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9547,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 146,
+       "escapes_hi": 1514,
+       "per_1000_lo": 30.4,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 134,
+       "escapes_hi": 1514,
+       "per_1000_lo": 27.9,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4992,
+      "caught": 10,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.003,
+       0.0102
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "23/3286 flagged, Wilson [0.0047, 0.0105]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": true,
+        "detail": "none (types with >= 50 failures, validation and search)"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.8877, 0.9174], fa [0.0047, 0.0105]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.4992, catch 10/1798 Wilson [0.003, 0.0102]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": true,
+        "detail": "1368 vs incumbent 932"
+       }
+      },
+      "all_pass": true,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "2555c35fd8647420",
+     "tags": {
+      "sensor": true
+     },
+     "search": {
+      "1%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 67,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0073,
+        0.0118
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 357,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0448,
+        0.0548
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 1424,
+       "n_fail": 1514,
+       "flagged": 23,
+       "n_good": 3286,
+       "catch_ci": [
+        0.9275,
+        0.9514
+       ],
+       "fa_ci": [
+        0.0047,
+        0.0105
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         146,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         68,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1427,
+       "n_fail": 1514,
+       "flagged": 145,
+       "n_good": 3286,
+       "catch_ci": [
+        0.9297,
+        0.9532
+       ],
+       "fa_ci": [
+        0.0376,
+        0.0517
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         148,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         69,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9569,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 90,
+       "escapes_hi": 1514,
+       "per_1000_lo": 18.8,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 87,
+       "escapes_hi": 1514,
+       "per_1000_lo": 18.1,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.5153,
+      "caught": 21,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0077,
+       0.0178
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "23/3286 flagged, Wilson [0.0047, 0.0105]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": true,
+        "detail": "none (types with >= 50 failures, validation and search)"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.9275, 0.9514], fa [0.0047, 0.0105]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.5153, catch 21/1798 Wilson [0.0077, 0.0178]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": true,
+        "detail": "1424 vs incumbent 932"
+       }
+      },
+      "all_pass": true,
+      "too_good": []
+     }
+    }
+   ],
+   "triage_search": {
+    "failures": 1798,
+    "caught_best": 1798,
+    "misses": 0,
+    "learnable_from_recorded": 0,
+    "needs_missing_signal": 0,
+    "by_missing_signal": {},
+    "ceiling": [
+     1798,
+     1798
+    ],
+    "ceiling_rate": 1.0,
+    "note": "learnable = caught out-of-fold at the 1% point by some config in this batch (union: an upper bound)"
+   },
+   "hygiene": {
+    "search_validation_disjoint": true,
+    "sealed_not_in_working_cache": true,
+    "cv_folds_disjoint": true
+   }
+  },
+  "sim:cam": {
+   "n_configs": 13,
+   "data_sha": "99cdc2fdc09454f76e1a61dc89e1aaf327bf14d4eb11d448d185ecd0765b25d0",
+   "split_sha": "bffa498ab53ef4eff4f8eb9c7d2bab5b60d3f387b1f89ccddf7d6e9e7465c760",
+   "looks_used": 3,
+   "looks_allowed": 3,
+   "incumbent": {
+    "config": {
+     "features": [
+      "robot"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    },
+    "config_sha": "6fc294b05b6183ad",
+    "is_batch_baseline": true,
+    "val": {
+     "1%": {
+      "caught": 932,
+      "n_fail": 1514,
+      "flagged": 32,
+      "n_good": 3286,
+      "catch_ci": [
+       0.5908,
+       0.6398
+      ],
+      "fa_ci": [
+       0.0069,
+       0.0137
+      ],
+      "by_type": {
+       "dropped": [
+        122,
+        122
+       ],
+       "half_seated": [
+        73,
+        120
+       ],
+       "heldout:foreign_object": [
+        66,
+        133
+       ],
+       "heldout:key_rotated": [
+        165,
+        165
+       ],
+       "heldout:premature_release": [
+        80,
+        152
+       ],
+       "heldout:retract_snag": [
+        0,
+        157
+       ],
+       "heldout:wedged": [
+        130,
+        156
+       ],
+       "heldout:wrong_hole": [
+        1,
+        147
+       ],
+       "jammed": [
+        108,
+        108
+       ],
+       "misaligned": [
+        138,
+        138
+       ],
+       "slip": [
+        49,
+        116
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1070,
+      "n_fail": 1514,
+      "flagged": 237,
+      "n_good": 3286,
+      "catch_ci": [
+       0.6833,
+       0.7291
+      ],
+      "fa_ci": [
+       0.0638,
+       0.0815
+      ],
+      "by_type": {
+       "dropped": [
+        122,
+        122
+       ],
+       "half_seated": [
+        93,
+        120
+       ],
+       "heldout:foreign_object": [
+        95,
+        133
+       ],
+       "heldout:key_rotated": [
+        165,
+        165
+       ],
+       "heldout:premature_release": [
+        101,
+        152
+       ],
+       "heldout:retract_snag": [
+        11,
+        157
+       ],
+       "heldout:wedged": [
+        151,
+        156
+       ],
+       "heldout:wrong_hole": [
+        10,
+        147
+       ],
+       "jammed": [
+        108,
+        108
+       ],
+       "misaligned": [
+        138,
+        138
+       ],
+       "slip": [
+        76,
+        116
+       ]
+      }
+     }
+    },
+    "escapes": {
+     "1%": {
+      "cycles": 4800,
+      "escapes_lo": 582,
+      "escapes_hi": 1514,
+      "per_1000_lo": 121.2,
+      "per_1000_hi": 315.4,
+      "no_checker_per_1000": 315.4,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     },
+     "5%": {
+      "cycles": 4800,
+      "escapes_lo": 444,
+      "escapes_hi": 1514,
+      "per_1000_lo": 92.5,
+      "per_1000_hi": 315.4,
+      "no_checker_per_1000": 315.4,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     }
+    },
+    "shuffled": {
+     "auc": 0.5016,
+     "caught": 24,
+     "n_fail": 1798,
+     "catch_ci": [
+      0.009,
+      0.0198
+     ]
+    },
+    "search": {
+     "1%": {
+      "caught": 1374,
+      "n_fail": 1798,
+      "flagged": 67,
+      "n_good": 7202,
+      "catch_ci": [
+       0.744,
+       0.7832
+      ],
+      "fa_ci": [
+       0.0073,
+       0.0118
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        171,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        128,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1529,
+      "n_fail": 1798,
+      "flagged": 363,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8332,
+       0.8661
+      ],
+      "fa_ci": [
+       0.0456,
+       0.0557
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        247,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        207,
+        365
+       ]
+      }
+     }
+    },
+    "gates": {
+     "gates": {
+      "1_false_alarms_under_1pct": {
+       "pass_": true,
+       "detail": "32/3286 flagged, Wilson [0.0069, 0.0137]"
+      },
+      "2_no_type_with_50plus_failures_drops": {
+       "pass_": true,
+       "detail": "none (types with >= 50 failures, validation and search)"
+      },
+      "3_small_types_not_decided": {
+       "pass_": true,
+       "detail": "no small types"
+      },
+      "4_wilson_cis_present": {
+       "pass_": true,
+       "detail": "catch [0.5908, 0.6398], fa [0.0069, 0.0137]"
+      },
+      "5_shuffled_label_leak_test": {
+       "pass_": true,
+       "detail": "shuffled AUC 0.5016, catch 24/1798 Wilson [0.009, 0.0198]"
+      },
+      "6_split_hygiene": {
+       "pass_": true,
+       "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+      },
+      "7_operator_retry_leak_control": {
+       "pass_": true,
+       "detail": "n/a (no operator retries in this dataset)"
+      },
+      "8_beats_incumbent": {
+       "pass_": true,
+       "detail": "932 vs incumbent none"
+      }
+     },
+     "all_pass": true,
+     "too_good": []
+    }
+   },
+   "top_search": [
+    {
+     "config": {
+      "features": [
+       "robot",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "7e5cfd498ebe78fd",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9955,
+     "1%": {
+      "caught": 1716,
+      "n_fail": 1798,
+      "flagged": 65,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9437,
+       0.9631
+      ],
+      "fa_ci": [
+       0.0071,
+       0.0115
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        311,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        349,
+        350
+       ],
+       "slip": [
+        331,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1755,
+      "n_fail": 1798,
+      "flagged": 364,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9679,
+       0.9822
+      ],
+      "fa_ci": [
+       0.0457,
+       0.0558
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        334,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        346,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "05147c66a084b766",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9955,
+     "1%": {
+      "caught": 1712,
+      "n_fail": 1798,
+      "flagged": 64,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9413,
+       0.9611
+      ],
+      "fa_ci": [
+       0.007,
+       0.0113
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        307,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        330,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1760,
+      "n_fail": 1798,
+      "flagged": 359,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9711,
+       0.9846
+      ],
+      "fa_ci": [
+       0.0451,
+       0.0551
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        340,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        345,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "cam"
+      ],
+      "model": "logreg",
+      "cut": "per_type"
+     },
+     "config_sha": "45a43198e0e0d796",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9953,
+     "1%": {
+      "caught": 1706,
+      "n_fail": 1798,
+      "flagged": 67,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9377,
+       0.9581
+      ],
+      "fa_ci": [
+       0.0073,
+       0.0118
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        312,
+        358
+       ],
+       "jammed": [
+        362,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        323,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1749,
+      "n_fail": 1798,
+      "flagged": 362,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9642,
+       0.9793
+      ],
+      "fa_ci": [
+       0.0455,
+       0.0556
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        337,
+        358
+       ],
+       "jammed": [
+        365,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        338,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "cam"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "b5fe75bb6ce76a92",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9953,
+     "1%": {
+      "caught": 1702,
+      "n_fail": 1798,
+      "flagged": 62,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9352,
+       0.9561
+      ],
+      "fa_ci": [
+       0.0067,
+       0.011
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        312,
+        358
+       ],
+       "jammed": [
+        364,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        317,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1754,
+      "n_fail": 1798,
+      "flagged": 360,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9673,
+       0.9817
+      ],
+      "fa_ci": [
+       0.0452,
+       0.0553
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        340,
+        358
+       ],
+       "jammed": [
+        365,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        340,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "61ef3f3c29e230e1",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9836,
+     "1%": {
+      "caught": 1555,
+      "n_fail": 1798,
+      "flagged": 64,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8483,
+       0.8799
+      ],
+      "fa_ci": [
+       0.007,
+       0.0113
+      ],
+      "by_type": {
+       "dropped": [
+        325,
+        359
+       ],
+       "half_seated": [
+        263,
+        358
+       ],
+       "jammed": [
+        333,
+        366
+       ],
+       "misaligned": [
+        322,
+        350
+       ],
+       "slip": [
+        312,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1640,
+      "n_fail": 1798,
+      "flagged": 377,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8981,
+       0.9243
+      ],
+      "fa_ci": [
+       0.0474,
+       0.0577
+      ],
+      "by_type": {
+       "dropped": [
+        335,
+        359
+       ],
+       "half_seated": [
+        283,
+        358
+       ],
+       "jammed": [
+        349,
+        366
+       ],
+       "misaligned": [
+        340,
+        350
+       ],
+       "slip": [
+        333,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "96cc7cfb70bd4e63",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9836,
+     "1%": {
+      "caught": 1547,
+      "n_fail": 1798,
+      "flagged": 64,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8436,
+       0.8757
+      ],
+      "fa_ci": [
+       0.007,
+       0.0113
+      ],
+      "by_type": {
+       "dropped": [
+        325,
+        359
+       ],
+       "half_seated": [
+        262,
+        358
+       ],
+       "jammed": [
+        332,
+        366
+       ],
+       "misaligned": [
+        318,
+        350
+       ],
+       "slip": [
+        310,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1610,
+      "n_fail": 1798,
+      "flagged": 336,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8804,
+       0.9088
+      ],
+      "fa_ci": [
+       0.042,
+       0.0518
+      ],
+      "by_type": {
+       "dropped": [
+        334,
+        359
+       ],
+       "half_seated": [
+        275,
+        358
+       ],
+       "jammed": [
+        344,
+        366
+       ],
+       "misaligned": [
+        335,
+        350
+       ],
+       "slip": [
+        322,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "cam"
+      ],
+      "model": "logreg",
+      "cut": "per_type"
+     },
+     "config_sha": "d44429886062c291",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9827,
+     "1%": {
+      "caught": 1501,
+      "n_fail": 1798,
+      "flagged": 90,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8169,
+       0.8513
+      ],
+      "fa_ci": [
+       0.0102,
+       0.0153
+      ],
+      "by_type": {
+       "dropped": [
+        282,
+        359
+       ],
+       "half_seated": [
+        251,
+        358
+       ],
+       "jammed": [
+        333,
+        366
+       ],
+       "misaligned": [
+        322,
+        350
+       ],
+       "slip": [
+        313,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1627,
+      "n_fail": 1798,
+      "flagged": 358,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8905,
+       0.9176
+      ],
+      "fa_ci": [
+       0.0449,
+       0.055
+      ],
+      "by_type": {
+       "dropped": [
+        320,
+        359
+       ],
+       "half_seated": [
+        291,
+        358
+       ],
+       "jammed": [
+        346,
+        366
+       ],
+       "misaligned": [
+        335,
+        350
+       ],
+       "slip": [
+        335,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "cam"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "4d84a2c0bea97ace",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9827,
+     "1%": {
+      "caught": 1483,
+      "n_fail": 1798,
+      "flagged": 65,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8065,
+       0.8417
+      ],
+      "fa_ci": [
+       0.0071,
+       0.0115
+      ],
+      "by_type": {
+       "dropped": [
+        303,
+        359
+       ],
+       "half_seated": [
+        235,
+        358
+       ],
+       "jammed": [
+        332,
+        366
+       ],
+       "misaligned": [
+        319,
+        350
+       ],
+       "slip": [
+        294,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1586,
+      "n_fail": 1798,
+      "flagged": 341,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8664,
+       0.8962
+      ],
+      "fa_ci": [
+       0.0427,
+       0.0525
+      ],
+      "by_type": {
+       "dropped": [
+        323,
+        359
+       ],
+       "half_seated": [
+        278,
+        358
+       ],
+       "jammed": [
+        336,
+        366
+       ],
+       "misaligned": [
+        330,
+        350
+       ],
+       "slip": [
+        319,
+        365
+       ]
+      }
+     }
+    }
+   ],
+   "validated": [
+    {
+     "config": {
+      "features": [
+       "robot",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "7e5cfd498ebe78fd",
+     "tags": {
+      "sensor": true
+     },
+     "search": {
+      "1%": {
+       "caught": 1716,
+       "n_fail": 1798,
+       "flagged": 65,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9437,
+        0.9631
+       ],
+       "fa_ci": [
+        0.0071,
+        0.0115
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         311,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         349,
+         350
+        ],
+        "slip": [
+         331,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1755,
+       "n_fail": 1798,
+       "flagged": 364,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9679,
+        0.9822
+       ],
+       "fa_ci": [
+        0.0457,
+        0.0558
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         334,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         346,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 1270,
+       "n_fail": 1514,
+       "flagged": 32,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8195,
+        0.8565
+       ],
+       "fa_ci": [
+        0.0069,
+        0.0137
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         107,
+         120
+        ],
+        "heldout:foreign_object": [
+         98,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         142,
+         152
+        ],
+        "heldout:retract_snag": [
+         134,
+         157
+        ],
+        "heldout:wedged": [
+         148,
+         156
+        ],
+        "heldout:wrong_hole": [
+         0,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         108,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1323,
+       "n_fail": 1514,
+       "flagged": 227,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8562,
+        0.8896
+       ],
+       "fa_ci": [
+        0.0609,
+        0.0783
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         112,
+         120
+        ],
+        "heldout:foreign_object": [
+         112,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         149,
+         152
+        ],
+        "heldout:retract_snag": [
+         147,
+         157
+        ],
+        "heldout:wedged": [
+         153,
+         156
+        ],
+        "heldout:wrong_hole": [
+         6,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         111,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9407,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 244,
+       "escapes_hi": 1514,
+       "per_1000_lo": 50.8,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 191,
+       "escapes_hi": 1514,
+       "per_1000_lo": 39.8,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4989,
+      "caught": 13,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0042,
+       0.0123
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "32/3286 flagged, Wilson [0.0069, 0.0137]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:heldout:wrong_hole 1->0/147; search:misaligned 350->349/350"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.8195, 0.8565], fa [0.0069, 0.0137]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.4989, catch 13/1798 Wilson [0.0042, 0.0123]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": true,
+        "detail": "1270 vs incumbent 932"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "05147c66a084b766",
+     "tags": {
+      "sensor": true
+     },
+     "search": {
+      "1%": {
+       "caught": 1712,
+       "n_fail": 1798,
+       "flagged": 64,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9413,
+        0.9611
+       ],
+       "fa_ci": [
+        0.007,
+        0.0113
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         307,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         330,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1760,
+       "n_fail": 1798,
+       "flagged": 359,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9711,
+        0.9846
+       ],
+       "fa_ci": [
+        0.0451,
+        0.0551
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         340,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         345,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 1272,
+       "n_fail": 1514,
+       "flagged": 32,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8208,
+        0.8578
+       ],
+       "fa_ci": [
+        0.0069,
+        0.0137
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         108,
+         120
+        ],
+        "heldout:foreign_object": [
+         100,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         138,
+         152
+        ],
+        "heldout:retract_snag": [
+         136,
+         157
+        ],
+        "heldout:wedged": [
+         149,
+         156
+        ],
+        "heldout:wrong_hole": [
+         0,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         108,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1329,
+       "n_fail": 1514,
+       "flagged": 225,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8603,
+        0.8934
+       ],
+       "fa_ci": [
+        0.0603,
+        0.0776
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         115,
+         120
+        ],
+        "heldout:foreign_object": [
+         112,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         149,
+         152
+        ],
+        "heldout:retract_snag": [
+         146,
+         157
+        ],
+        "heldout:wedged": [
+         155,
+         156
+        ],
+        "heldout:wrong_hole": [
+         5,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         114,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9407,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 242,
+       "escapes_hi": 1514,
+       "per_1000_lo": 50.4,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 185,
+       "escapes_hi": 1514,
+       "per_1000_lo": 38.5,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4989,
+      "caught": 13,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0042,
+       0.0123
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "32/3286 flagged, Wilson [0.0069, 0.0137]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:heldout:wrong_hole 1->0/147"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.8208, 0.8578], fa [0.0069, 0.0137]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.4989, catch 13/1798 Wilson [0.0042, 0.0123]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": true,
+        "detail": "1272 vs incumbent 932"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "cam"
+      ],
+      "model": "logreg",
+      "cut": "per_type"
+     },
+     "config_sha": "45a43198e0e0d796",
+     "tags": {
+      "sensor": true
+     },
+     "search": {
+      "1%": {
+       "caught": 1706,
+       "n_fail": 1798,
+       "flagged": 67,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9377,
+        0.9581
+       ],
+       "fa_ci": [
+        0.0073,
+        0.0118
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         312,
+         358
+        ],
+        "jammed": [
+         362,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         323,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1749,
+       "n_fail": 1798,
+       "flagged": 362,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9642,
+        0.9793
+       ],
+       "fa_ci": [
+        0.0455,
+        0.0556
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         337,
+         358
+        ],
+        "jammed": [
+         365,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         338,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 1319,
+       "n_fail": 1514,
+       "flagged": 37,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8534,
+        0.8871
+       ],
+       "fa_ci": [
+        0.0082,
+        0.0155
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         105,
+         120
+        ],
+        "heldout:foreign_object": [
+         98,
+         133
+        ],
+        "heldout:key_rotated": [
+         153,
+         165
+        ],
+        "heldout:premature_release": [
+         130,
+         152
+        ],
+        "heldout:retract_snag": [
+         131,
+         157
+        ],
+        "heldout:wedged": [
+         147,
+         156
+        ],
+        "heldout:wrong_hole": [
+         81,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         137,
+         138
+        ],
+        "slip": [
+         107,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1387,
+       "n_fail": 1514,
+       "flagged": 167,
+       "n_good": 3286,
+       "catch_ci": [
+        0.9011,
+        0.929
+       ],
+       "fa_ci": [
+        0.0438,
+        0.0589
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         117,
+         120
+        ],
+        "heldout:foreign_object": [
+         117,
+         133
+        ],
+        "heldout:key_rotated": [
+         159,
+         165
+        ],
+        "heldout:premature_release": [
+         137,
+         152
+        ],
+        "heldout:retract_snag": [
+         141,
+         157
+        ],
+        "heldout:wedged": [
+         153,
+         156
+        ],
+        "heldout:wrong_hole": [
+         86,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         137,
+         138
+        ],
+        "slip": [
+         110,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9559,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 195,
+       "escapes_hi": 1514,
+       "per_1000_lo": 40.6,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 127,
+       "escapes_hi": 1514,
+       "per_1000_lo": 26.5,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.5127,
+      "caught": 16,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0055,
+       0.0144
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": false,
+        "detail": "37/3286 flagged, Wilson [0.0082, 0.0155]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:heldout:key_rotated 165->153/165; val:misaligned 138->137/138; search:jammed 366->362/366"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.8534, 0.8871], fa [0.0082, 0.0155]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.5127, catch 16/1798 Wilson [0.0055, 0.0144]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": true,
+        "detail": "1319 vs incumbent 932"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    }
+   ],
+   "triage_search": {
+    "failures": 1798,
+    "caught_best": 1716,
+    "misses": 82,
+    "learnable_from_recorded": 36,
+    "needs_missing_signal": 46,
+    "by_missing_signal": {
+     "SIMULATION slip: no sensor in this batch separates it": 23,
+     "SIMULATION half_seated: no sensor in this batch separates it": 23
+    },
+    "ceiling": [
+     1752,
+     1798
+    ],
+    "ceiling_rate": 0.9744,
+    "note": "learnable = caught out-of-fold at the 1% point by some config in this batch (union: an upper bound)"
+   },
+   "hygiene": {
+    "search_validation_disjoint": true,
+    "sealed_not_in_working_cache": true,
+    "cv_folds_disjoint": true
+   }
+  },
+  "sim:tapcam": {
+   "n_configs": 13,
+   "data_sha": "99cdc2fdc09454f76e1a61dc89e1aaf327bf14d4eb11d448d185ecd0765b25d0",
+   "split_sha": "bffa498ab53ef4eff4f8eb9c7d2bab5b60d3f387b1f89ccddf7d6e9e7465c760",
+   "looks_used": 3,
+   "looks_allowed": 3,
+   "incumbent": {
+    "config": {
+     "features": [
+      "robot"
+     ],
+     "model": "gbm",
+     "cut": "global"
+    },
+    "config_sha": "6fc294b05b6183ad",
+    "is_batch_baseline": true,
+    "val": {
+     "1%": {
+      "caught": 932,
+      "n_fail": 1514,
+      "flagged": 32,
+      "n_good": 3286,
+      "catch_ci": [
+       0.5908,
+       0.6398
+      ],
+      "fa_ci": [
+       0.0069,
+       0.0137
+      ],
+      "by_type": {
+       "dropped": [
+        122,
+        122
+       ],
+       "half_seated": [
+        73,
+        120
+       ],
+       "heldout:foreign_object": [
+        66,
+        133
+       ],
+       "heldout:key_rotated": [
+        165,
+        165
+       ],
+       "heldout:premature_release": [
+        80,
+        152
+       ],
+       "heldout:retract_snag": [
+        0,
+        157
+       ],
+       "heldout:wedged": [
+        130,
+        156
+       ],
+       "heldout:wrong_hole": [
+        1,
+        147
+       ],
+       "jammed": [
+        108,
+        108
+       ],
+       "misaligned": [
+        138,
+        138
+       ],
+       "slip": [
+        49,
+        116
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1070,
+      "n_fail": 1514,
+      "flagged": 237,
+      "n_good": 3286,
+      "catch_ci": [
+       0.6833,
+       0.7291
+      ],
+      "fa_ci": [
+       0.0638,
+       0.0815
+      ],
+      "by_type": {
+       "dropped": [
+        122,
+        122
+       ],
+       "half_seated": [
+        93,
+        120
+       ],
+       "heldout:foreign_object": [
+        95,
+        133
+       ],
+       "heldout:key_rotated": [
+        165,
+        165
+       ],
+       "heldout:premature_release": [
+        101,
+        152
+       ],
+       "heldout:retract_snag": [
+        11,
+        157
+       ],
+       "heldout:wedged": [
+        151,
+        156
+       ],
+       "heldout:wrong_hole": [
+        10,
+        147
+       ],
+       "jammed": [
+        108,
+        108
+       ],
+       "misaligned": [
+        138,
+        138
+       ],
+       "slip": [
+        76,
+        116
+       ]
+      }
+     }
+    },
+    "escapes": {
+     "1%": {
+      "cycles": 4800,
+      "escapes_lo": 582,
+      "escapes_hi": 1514,
+      "per_1000_lo": 121.2,
+      "per_1000_hi": 315.4,
+      "no_checker_per_1000": 315.4,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     },
+     "5%": {
+      "cycles": 4800,
+      "escapes_lo": 444,
+      "escapes_hi": 1514,
+      "per_1000_lo": 92.5,
+      "per_1000_hi": 315.4,
+      "no_checker_per_1000": 315.4,
+      "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+     }
+    },
+    "shuffled": {
+     "auc": 0.5016,
+     "caught": 24,
+     "n_fail": 1798,
+     "catch_ci": [
+      0.009,
+      0.0198
+     ]
+    },
+    "search": {
+     "1%": {
+      "caught": 1374,
+      "n_fail": 1798,
+      "flagged": 67,
+      "n_good": 7202,
+      "catch_ci": [
+       0.744,
+       0.7832
+      ],
+      "fa_ci": [
+       0.0073,
+       0.0118
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        171,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        128,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1529,
+      "n_fail": 1798,
+      "flagged": 363,
+      "n_good": 7202,
+      "catch_ci": [
+       0.8332,
+       0.8661
+      ],
+      "fa_ci": [
+       0.0456,
+       0.0557
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        247,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        207,
+        365
+       ]
+      }
+     }
+    },
+    "gates": {
+     "gates": {
+      "1_false_alarms_under_1pct": {
+       "pass_": true,
+       "detail": "32/3286 flagged, Wilson [0.0069, 0.0137]"
+      },
+      "2_no_type_with_50plus_failures_drops": {
+       "pass_": true,
+       "detail": "none (types with >= 50 failures, validation and search)"
+      },
+      "3_small_types_not_decided": {
+       "pass_": true,
+       "detail": "no small types"
+      },
+      "4_wilson_cis_present": {
+       "pass_": true,
+       "detail": "catch [0.5908, 0.6398], fa [0.0069, 0.0137]"
+      },
+      "5_shuffled_label_leak_test": {
+       "pass_": true,
+       "detail": "shuffled AUC 0.5016, catch 24/1798 Wilson [0.009, 0.0198]"
+      },
+      "6_split_hygiene": {
+       "pass_": true,
+       "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+      },
+      "7_operator_retry_leak_control": {
+       "pass_": true,
+       "detail": "n/a (no operator retries in this dataset)"
+      },
+      "8_beats_incumbent": {
+       "pass_": true,
+       "detail": "932 vs incumbent none"
+      }
+     },
+     "all_pass": true,
+     "too_good": []
+    }
+   },
+   "top_search": [
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "c92a4eef629dfb46",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 64,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.007,
+       0.0113
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 380,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0478,
+       0.0582
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "08dacbd5b682c3a7",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 71,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0078,
+       0.0124
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 380,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0478,
+       0.0582
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "tap",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "8cc842684ff83d63",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 69,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0076,
+       0.0121
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 372,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0468,
+       0.057
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "tap",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "f0849898bcbaee58",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 84,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0094,
+       0.0144
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 385,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0485,
+       0.0589
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap",
+       "cam"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "94673ab624d1b1b3",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1797,
+      "n_fail": 1798,
+      "flagged": 66,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9969,
+       0.9999
+      ],
+      "fa_ci": [
+       0.0072,
+       0.0116
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        357,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 362,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0455,
+       0.0556
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap",
+       "cam"
+      ],
+      "model": "logreg",
+      "cut": "per_type"
+     },
+     "config_sha": "cc93459c6cdc1923",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 1.0,
+     "1%": {
+      "caught": 1797,
+      "n_fail": 1798,
+      "flagged": 65,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9969,
+       0.9999
+      ],
+      "fa_ci": [
+       0.0071,
+       0.0115
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        357,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1798,
+      "n_fail": 1798,
+      "flagged": 358,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9979,
+       1.0
+      ],
+      "fa_ci": [
+       0.0449,
+       0.055
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        358,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "tap",
+       "cam"
+      ],
+      "model": "logreg",
+      "cut": "per_type"
+     },
+     "config_sha": "dcab46f940a60eb2",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9997,
+     "1%": {
+      "caught": 1788,
+      "n_fail": 1798,
+      "flagged": 63,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9898,
+       0.997
+      ],
+      "fa_ci": [
+       0.0068,
+       0.0112
+      ],
+      "by_type": {
+       "dropped": [
+        356,
+        359
+       ],
+       "half_seated": [
+        351,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1796,
+      "n_fail": 1798,
+      "flagged": 357,
+      "n_good": 7202,
+      "catch_ci": [
+       0.996,
+       0.9997
+      ],
+      "fa_ci": [
+       0.0448,
+       0.0548
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        356,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "tap",
+       "cam"
+      ],
+      "model": "logreg",
+      "cut": "global"
+     },
+     "config_sha": "849513691bbbba21",
+     "tags": {
+      "sensor": true
+     },
+     "auc": 0.9997,
+     "1%": {
+      "caught": 1786,
+      "n_fail": 1798,
+      "flagged": 64,
+      "n_good": 7202,
+      "catch_ci": [
+       0.9884,
+       0.9962
+      ],
+      "fa_ci": [
+       0.007,
+       0.0113
+      ],
+      "by_type": {
+       "dropped": [
+        357,
+        359
+       ],
+       "half_seated": [
+        348,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     },
+     "5%": {
+      "caught": 1796,
+      "n_fail": 1798,
+      "flagged": 363,
+      "n_good": 7202,
+      "catch_ci": [
+       0.996,
+       0.9997
+      ],
+      "fa_ci": [
+       0.0456,
+       0.0557
+      ],
+      "by_type": {
+       "dropped": [
+        359,
+        359
+       ],
+       "half_seated": [
+        356,
+        358
+       ],
+       "jammed": [
+        366,
+        366
+       ],
+       "misaligned": [
+        350,
+        350
+       ],
+       "slip": [
+        365,
+        365
+       ]
+      }
+     }
+    }
+   ],
+   "validated": [
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "c92a4eef629dfb46",
+     "tags": {
+      "sensor": true
+     },
+     "search": {
+      "1%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 64,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.007,
+        0.0113
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 380,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0478,
+        0.0582
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 1367,
+       "n_fail": 1514,
+       "flagged": 19,
+       "n_good": 3286,
+       "catch_ci": [
+        0.887,
+        0.9168
+       ],
+       "fa_ci": [
+        0.0037,
+        0.009
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         157,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         0,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1368,
+       "n_fail": 1514,
+       "flagged": 79,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8877,
+        0.9174
+       ],
+       "fa_ci": [
+        0.0193,
+        0.0299
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         157,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         1,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9474,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 147,
+       "escapes_hi": 1514,
+       "per_1000_lo": 30.6,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 146,
+       "escapes_hi": 1514,
+       "per_1000_lo": 30.4,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4965,
+      "caught": 11,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0034,
+       0.0109
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "19/3286 flagged, Wilson [0.0037, 0.009]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:heldout:wrong_hole 1->0/147"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.887, 0.9168], fa [0.0037, 0.009]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.4965, catch 11/1798 Wilson [0.0034, 0.0109]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": true,
+        "detail": "1367 vs incumbent 932"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "robot",
+       "tap",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "per_type"
+     },
+     "config_sha": "08dacbd5b682c3a7",
+     "tags": {
+      "sensor": true
+     },
+     "search": {
+      "1%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 71,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0078,
+        0.0124
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 380,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0478,
+        0.0582
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 1366,
+       "n_fail": 1514,
+       "flagged": 11,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8863,
+        0.9162
+       ],
+       "fa_ci": [
+        0.0019,
+        0.006
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         132,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         157,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         0,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1368,
+       "n_fail": 1514,
+       "flagged": 64,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8877,
+        0.9174
+       ],
+       "fa_ci": [
+        0.0153,
+        0.0248
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         157,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         1,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9474,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 148,
+       "escapes_hi": 1514,
+       "per_1000_lo": 30.8,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 146,
+       "escapes_hi": 1514,
+       "per_1000_lo": 30.4,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.4965,
+      "caught": 11,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0034,
+       0.0109
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "11/3286 flagged, Wilson [0.0019, 0.006]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": false,
+        "detail": "val:heldout:wrong_hole 1->0/147"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.8863, 0.9162], fa [0.0019, 0.006]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.4965, catch 11/1798 Wilson [0.0034, 0.0109]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": true,
+        "detail": "1366 vs incumbent 932"
+       }
+      },
+      "all_pass": false,
+      "too_good": []
+     }
+    },
+    {
+     "config": {
+      "features": [
+       "tap",
+       "cam"
+      ],
+      "model": "gbm",
+      "cut": "global"
+     },
+     "config_sha": "8cc842684ff83d63",
+     "tags": {
+      "sensor": true
+     },
+     "search": {
+      "1%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 69,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0076,
+        0.0121
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1798,
+       "n_fail": 1798,
+       "flagged": 372,
+       "n_good": 7202,
+       "catch_ci": [
+        0.9979,
+        1.0
+       ],
+       "fa_ci": [
+        0.0468,
+        0.057
+       ],
+       "by_type": {
+        "dropped": [
+         359,
+         359
+        ],
+        "half_seated": [
+         358,
+         358
+        ],
+        "jammed": [
+         366,
+         366
+        ],
+        "misaligned": [
+         350,
+         350
+        ],
+        "slip": [
+         365,
+         365
+        ]
+       }
+      }
+     },
+     "val": {
+      "1%": {
+       "caught": 1368,
+       "n_fail": 1514,
+       "flagged": 18,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8877,
+        0.9174
+       ],
+       "fa_ci": [
+        0.0035,
+        0.0086
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         157,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         1,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      },
+      "5%": {
+       "caught": 1370,
+       "n_fail": 1514,
+       "flagged": 95,
+       "n_good": 3286,
+       "catch_ci": [
+        0.8891,
+        0.9187
+       ],
+       "fa_ci": [
+        0.0237,
+        0.0352
+       ],
+       "by_type": {
+        "dropped": [
+         122,
+         122
+        ],
+        "half_seated": [
+         120,
+         120
+        ],
+        "heldout:foreign_object": [
+         133,
+         133
+        ],
+        "heldout:key_rotated": [
+         165,
+         165
+        ],
+        "heldout:premature_release": [
+         152,
+         152
+        ],
+        "heldout:retract_snag": [
+         157,
+         157
+        ],
+        "heldout:wedged": [
+         156,
+         156
+        ],
+        "heldout:wrong_hole": [
+         3,
+         147
+        ],
+        "jammed": [
+         108,
+         108
+        ],
+        "misaligned": [
+         138,
+         138
+        ],
+        "slip": [
+         116,
+         116
+        ]
+       }
+      }
+     },
+     "auc_val": 0.9531,
+     "escapes": {
+      "1%": {
+       "cycles": 4800,
+       "escapes_lo": 146,
+       "escapes_hi": 1514,
+       "per_1000_lo": 30.4,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      },
+      "5%": {
+       "cycles": 4800,
+       "escapes_lo": 144,
+       "escapes_hi": 1514,
+       "per_1000_lo": 30.0,
+       "per_1000_hi": 315.4,
+       "no_checker_per_1000": 315.4,
+       "note": "no retries recorded: upper = every flagged failure's retry also fails unflagged"
+      }
+     },
+     "shuffled": {
+      "auc": 0.5058,
+      "caught": 15,
+      "n_fail": 1798,
+      "catch_ci": [
+       0.0051,
+       0.0137
+      ]
+     },
+     "gates": {
+      "gates": {
+       "1_false_alarms_under_1pct": {
+        "pass_": true,
+        "detail": "18/3286 flagged, Wilson [0.0035, 0.0086]"
+       },
+       "2_no_type_with_50plus_failures_drops": {
+        "pass_": true,
+        "detail": "none (types with >= 50 failures, validation and search)"
+       },
+       "3_small_types_not_decided": {
+        "pass_": true,
+        "detail": "no small types"
+       },
+       "4_wilson_cis_present": {
+        "pass_": true,
+        "detail": "catch [0.8877, 0.9174], fa [0.0035, 0.0086]"
+       },
+       "5_shuffled_label_leak_test": {
+        "pass_": true,
+        "detail": "shuffled AUC 0.5058, catch 15/1798 Wilson [0.0051, 0.0137]"
+       },
+       "6_split_hygiene": {
+        "pass_": true,
+        "detail": "{'search_validation_disjoint': True, 'sealed_not_in_working_cache': True, 'cv_folds_disjoint': True}"
+       },
+       "7_operator_retry_leak_control": {
+        "pass_": true,
+        "detail": "n/a (no operator retries in this dataset)"
+       },
+       "8_beats_incumbent": {
+        "pass_": true,
+        "detail": "1368 vs incumbent 932"
+       }
+      },
+      "all_pass": true,
+      "too_good": []
+     }
+    }
+   ],
+   "triage_search": {
+    "failures": 1798,
+    "caught_best": 1798,
+    "misses": 0,
+    "learnable_from_recorded": 0,
+    "needs_missing_signal": 0,
+    "by_missing_signal": {},
+    "ceiling": [
+     1798,
+     1798
+    ],
+    "ceiling_rate": 1.0,
+    "note": "learnable = caught out-of-fold at the 1% point by some config in this batch (union: an upper bound)"
+   },
+   "hygiene": {
+    "search_validation_disjoint": true,
+    "sealed_not_in_working_cache": true,
+    "cv_folds_disjoint": true
+   }
+  }
+ },
+ "gates_sha": "4cfb0b417b809dad24d86ec6a1239931aee605027a632e34616bda79c52c7706",
+ "git": [
+  "890af4047c77732e5cbf7c98ce4290745dbf45ed",
+  true
+ ],
+ "minutes": 7.3,
+ "t": "Mon Dec  7 19:57:20 2026"
+}

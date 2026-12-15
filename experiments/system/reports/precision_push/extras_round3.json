@@ -1,0 +1,1525 @@
+{
+ "A_fixed_fa": {
+  "hsr": {
+   "1%": {
+    "recall": [
+     171,
+     261,
+     [
+      0.5956,
+      0.7102
+     ]
+    ],
+    "false_alarms": [
+     1,
+     95,
+     [
+      0.0019,
+      0.0572
+     ]
+    ]
+   },
+   "5%": {
+    "recall": [
+     185,
+     261,
+     [
+      0.651,
+      0.7606
+     ]
+    ],
+    "false_alarms": [
+     5,
+     95,
+     [
+      0.0227,
+      0.1174
+     ]
+    ]
+   }
+  },
+  "reassemble": {
+   "1%": {
+    "recall": [
+     250,
+     355,
+     [
+      0.6548,
+      0.7493
+     ]
+    ],
+    "false_alarms": [
+     25,
+     3253,
+     [
+      0.0052,
+      0.0113
+     ]
+    ]
+   },
+   "5%": {
+    "recall": [
+     301,
+     355,
+     [
+      0.8068,
+      0.8815
+     ]
+    ],
+    "false_alarms": [
+     168,
+     3253,
+     [
+      0.0446,
+      0.0598
+     ]
+    ]
+   }
+  },
+  "droid:CLVR": {
+   "1%": {
+    "recall": [
+     140,
+     391,
+     [
+      0.3121,
+      0.4067
+     ]
+    ],
+    "false_alarms": [
+     2,
+     386,
+     [
+      0.0014,
+      0.0187
+     ]
+    ]
+   },
+   "5%": {
+    "recall": [
+     240,
+     391,
+     [
+      0.5647,
+      0.6607
+     ]
+    ],
+    "false_alarms": [
+     14,
+     386,
+     [
+      0.0217,
+      0.06
+     ]
+    ]
+   }
+  },
+  "droid:RAIL": {
+   "1%": {
+    "recall": [
+     833,
+     2502,
+     [
+      0.3147,
+      0.3516
+     ]
+    ],
+    "false_alarms": [
+     3,
+     751,
+     [
+      0.0014,
+      0.0117
+     ]
+    ]
+   },
+   "5%": {
+    "recall": [
+     1593,
+     2502,
+     [
+      0.6176,
+      0.6553
+     ]
+    ],
+    "false_alarms": [
+     37,
+     751,
+     [
+      0.036,
+      0.0672
+     ]
+    ]
+   }
+  },
+  "droid:RPL": {
+   "1%": {
+    "recall": [
+     172,
+     564,
+     [
+      0.2684,
+      0.3442
+     ]
+    ],
+    "false_alarms": [
+     18,
+     568,
+     [
+      0.0201,
+      0.0495
+     ]
+    ]
+   },
+   "5%": {
+    "recall": [
+     333,
+     564,
+     [
+      0.5494,
+      0.6303
+     ]
+    ],
+    "false_alarms": [
+     51,
+     568,
+     [
+      0.069,
+      0.1161
+     ]
+    ]
+   }
+  },
+  "droid:TRI": {
+   "1%": {
+    "recall": [
+     362,
+     1425,
+     [
+      0.2321,
+      0.2773
+     ]
+    ],
+    "false_alarms": [
+     3,
+     760,
+     [
+      0.0013,
+      0.0115
+     ]
+    ]
+   },
+   "5%": {
+    "recall": [
+     734,
+     1425,
+     [
+      0.4891,
+      0.541
+     ]
+    ],
+    "false_alarms": [
+     33,
+     760,
+     [
+      0.0311,
+      0.0604
+     ]
+    ]
+   }
+  },
+  "droid:IRIS": {
+   "1%": {
+    "recall": [
+     62,
+     178,
+     [
+      0.2822,
+      0.4208
+     ]
+    ],
+    "false_alarms": [
+     1,
+     187,
+     [
+      0.0009,
+      0.0297
+     ]
+    ]
+   },
+   "5%": {
+    "recall": [
+     112,
+     178,
+     [
+      0.5562,
+      0.6967
+     ]
+    ],
+    "false_alarms": [
+     13,
+     187,
+     [
+      0.0411,
+      0.1153
+     ]
+    ]
+   }
+  },
+  "droid:PennPAL": {
+   "1%": {
+    "recall": [
+     20,
+     88,
+     [
+      0.1522,
+      0.3251
+     ]
+    ],
+    "false_alarms": [
+     1,
+     78,
+     [
+      0.0023,
+      0.0691
+     ]
+    ]
+   },
+   "5%": {
+    "recall": [
+     42,
+     88,
+     [
+      0.3761,
+      0.5804
+     ]
+    ],
+    "false_alarms": [
+     1,
+     78,
+     [
+      0.0023,
+      0.0691
+     ]
+    ]
+   }
+  }
+ },
+ "B_label_noise": {
+  "droid:CLVR": {
+   "rows": 777,
+   "folder_flag_disagreements": 0,
+   "confident_learning_flags": [
+    98,
+    777,
+    [
+     0.1046,
+     0.1513
+    ]
+   ],
+   "flagged_success_labelled": 52,
+   "flagged_failure_labelled": 46,
+   "clean_rows": 679,
+   "R19_all": {
+    "steps": 777,
+    "failures": 391,
+    "good": 386,
+    "let_through": [
+     0,
+     391,
+     [
+      0.0,
+      0.0097
+     ]
+    ],
+    "to_person": [
+     544,
+     777,
+     [
+      0.667,
+      0.7313
+     ]
+    ],
+    "good_committed": [
+     19,
+     386,
+     [
+      0.0317,
+      0.0756
+     ]
+    ],
+    "rejected": [
+     214,
+     777
+    ],
+    "reject_precision": [
+     205,
+     214,
+     [
+      0.922,
+      0.9777
+     ]
+    ],
+    "goods_rejected": [
+     9,
+     386
+    ]
+   },
+   "R19_clean_subset_CEILING": {
+    "steps": 679,
+    "failures": 345,
+    "good": 334,
+    "let_through": [
+     0,
+     345,
+     [
+      0.0,
+      0.011
+     ]
+    ],
+    "to_person": [
+     455,
+     679,
+     [
+      0.6339,
+      0.7044
+     ]
+    ],
+    "good_committed": [
+     19,
+     334,
+     [
+      0.0367,
+      0.0871
+     ]
+    ],
+    "rejected": [
+     205,
+     679
+    ],
+    "reject_precision": [
+     205,
+     205,
+     [
+      0.9816,
+      1.0
+     ]
+    ],
+    "goods_rejected": [
+     0,
+     334
+    ]
+   }
+  },
+  "droid:RAIL": {
+   "rows": 3253,
+   "folder_flag_disagreements": 2,
+   "confident_learning_flags": [
+    263,
+    3253,
+    [
+     0.072,
+     0.0907
+    ]
+   ],
+   "flagged_success_labelled": 128,
+   "flagged_failure_labelled": 135,
+   "clean_rows": 2990,
+   "R19_all": {
+    "steps": 3253,
+    "failures": 2502,
+    "good": 751,
+    "let_through": [
+     21,
+     2502,
+     [
+      0.0055,
+      0.0128
+     ]
+    ],
+    "to_person": [
+     958,
+     3253,
+     [
+      0.2791,
+      0.3104
+     ]
+    ],
+    "good_committed": [
+     185,
+     751,
+     [
+      0.2169,
+      0.2784
+     ]
+    ],
+    "rejected": [
+     2089,
+     3253
+    ],
+    "reject_precision": [
+     1991,
+     2089,
+     [
+      0.9432,
+      0.9614
+     ]
+    ],
+    "goods_rejected": [
+     98,
+     751
+    ]
+   },
+   "R19_clean_subset_CEILING": {
+    "steps": 2990,
+    "failures": 2367,
+    "good": 623,
+    "let_through": [
+     0,
+     2367,
+     [
+      0.0,
+      0.0016
+     ]
+    ],
+    "to_person": [
+     812,
+     2990,
+     [
+      0.2559,
+      0.2878
+     ]
+    ],
+    "good_committed": [
+     185,
+     623,
+     [
+      0.2624,
+      0.334
+     ]
+    ],
+    "rejected": [
+     1993,
+     2990
+    ],
+    "reject_precision": [
+     1991,
+     1993,
+     [
+      0.9963,
+      0.9997
+     ]
+    ],
+    "goods_rejected": [
+     2,
+     623
+    ]
+   }
+  },
+  "droid:RPL": {
+   "rows": 1132,
+   "folder_flag_disagreements": 7,
+   "confident_learning_flags": [
+    134,
+    1132,
+    [
+     0.1008,
+     0.1385
+    ]
+   ],
+   "flagged_success_labelled": 58,
+   "flagged_failure_labelled": 76,
+   "clean_rows": 998,
+   "R19_all": {
+    "steps": 1132,
+    "failures": 564,
+    "good": 568,
+    "let_through": [
+     7,
+     564,
+     [
+      0.006,
+      0.0254
+     ]
+    ],
+    "to_person": [
+     754,
+     1132,
+     [
+      0.6381,
+      0.6929
+     ]
+    ],
+    "good_committed": [
+     45,
+     568,
+     [
+      0.0597,
+      0.1044
+     ]
+    ],
+    "rejected": [
+     326,
+     1132
+    ],
+    "reject_precision": [
+     288,
+     326,
+     [
+      0.8441,
+      0.9139
+     ]
+    ],
+    "goods_rejected": [
+     38,
+     568
+    ]
+   },
+   "R19_clean_subset_CEILING": {
+    "steps": 998,
+    "failures": 488,
+    "good": 510,
+    "let_through": [
+     0,
+     488,
+     [
+      0.0,
+      0.0078
+     ]
+    ],
+    "to_person": [
+     665,
+     998,
+     [
+      0.6365,
+      0.6949
+     ]
+    ],
+    "good_committed": [
+     45,
+     510,
+     [
+      0.0666,
+      0.116
+     ]
+    ],
+    "rejected": [
+     288,
+     998
+    ],
+    "reject_precision": [
+     288,
+     288,
+     [
+      0.9868,
+      1.0
+     ]
+    ],
+    "goods_rejected": [
+     0,
+     510
+    ]
+   }
+  },
+  "droid:TRI": {
+   "rows": 2185,
+   "folder_flag_disagreements": 0,
+   "confident_learning_flags": [
+    256,
+    2185,
+    [
+     0.1043,
+     0.1313
+    ]
+   ],
+   "flagged_success_labelled": 123,
+   "flagged_failure_labelled": 133,
+   "clean_rows": 1929,
+   "R19_all": {
+    "steps": 2185,
+    "failures": 1425,
+    "good": 760,
+    "let_through": [
+     10,
+     1425,
+     [
+      0.0038,
+      0.0129
+     ]
+    ],
+    "to_person": [
+     1244,
+     2185,
+     [
+      0.5485,
+      0.59
+     ]
+    ],
+    "good_committed": [
+     142,
+     760,
+     [
+      0.1607,
+      0.2161
+     ]
+    ],
+    "rejected": [
+     789,
+     2185
+    ],
+    "reject_precision": [
+     754,
+     789,
+     [
+      0.9389,
+      0.9679
+     ]
+    ],
+    "goods_rejected": [
+     35,
+     760
+    ]
+   },
+   "R19_clean_subset_CEILING": {
+    "steps": 1929,
+    "failures": 1292,
+    "good": 637,
+    "let_through": [
+     0,
+     1292,
+     [
+      0.0,
+      0.003
+     ]
+    ],
+    "to_person": [
+     1033,
+     1929,
+     [
+      0.5132,
+      0.5577
+     ]
+    ],
+    "good_committed": [
+     142,
+     637,
+     [
+      0.1923,
+      0.2568
+     ]
+    ],
+    "rejected": [
+     754,
+     1929
+    ],
+    "reject_precision": [
+     754,
+     754,
+     [
+      0.9949,
+      1.0
+     ]
+    ],
+    "goods_rejected": [
+     0,
+     637
+    ]
+   }
+  },
+  "droid:IRIS": {
+   "rows": 365,
+   "folder_flag_disagreements": 0,
+   "confident_learning_flags": [
+    37,
+    365,
+    [
+     0.0744,
+     0.1366
+    ]
+   ],
+   "flagged_success_labelled": 17,
+   "flagged_failure_labelled": 20,
+   "clean_rows": 328,
+   "R19_all": {
+    "steps": 365,
+    "failures": 178,
+    "good": 187,
+    "let_through": [
+     1,
+     178,
+     [
+      0.001,
+      0.0311
+     ]
+    ],
+    "to_person": [
+     247,
+     365,
+     [
+      0.6271,
+      0.7226
+     ]
+    ],
+    "good_committed": [
+     13,
+     187,
+     [
+      0.0411,
+      0.1153
+     ]
+    ],
+    "rejected": [
+     104,
+     365
+    ],
+    "reject_precision": [
+     93,
+     104,
+     [
+      0.8205,
+      0.9399
+     ]
+    ],
+    "goods_rejected": [
+     11,
+     187
+    ]
+   },
+   "R19_clean_subset_CEILING": {
+    "steps": 328,
+    "failures": 158,
+    "good": 170,
+    "let_through": [
+     0,
+     158,
+     [
+      0.0,
+      0.0237
+     ]
+    ],
+    "to_person": [
+     222,
+     328,
+     [
+      0.6244,
+      0.7251
+     ]
+    ],
+    "good_committed": [
+     13,
+     170,
+     [
+      0.0452,
+      0.1264
+     ]
+    ],
+    "rejected": [
+     93,
+     328
+    ],
+    "reject_precision": [
+     93,
+     93,
+     [
+      0.9603,
+      1.0
+     ]
+    ],
+    "goods_rejected": [
+     0,
+     170
+    ]
+   }
+  },
+  "droid:PennPAL": {
+   "rows": 166,
+   "folder_flag_disagreements": 0,
+   "confident_learning_flags": [
+    28,
+    166,
+    [
+     0.1194,
+     0.233
+    ]
+   ],
+   "flagged_success_labelled": 15,
+   "flagged_failure_labelled": 13,
+   "clean_rows": 138,
+   "R19_all": {
+    "steps": 166,
+    "failures": 88,
+    "good": 78,
+    "let_through": [
+     0,
+     88,
+     [
+      0.0,
+      0.0418
+     ]
+    ],
+    "to_person": [
+     138,
+     166,
+     [
+      0.767,
+      0.8806
+     ]
+    ],
+    "good_committed": [
+     0,
+     78,
+     [
+      0.0,
+      0.0469
+     ]
+    ],
+    "rejected": [
+     28,
+     166
+    ],
+    "reject_precision": [
+     27,
+     28,
+     [
+      0.8229,
+      0.9937
+     ]
+    ],
+    "goods_rejected": [
+     1,
+     78
+    ]
+   },
+   "R19_clean_subset_CEILING": {
+    "steps": 138,
+    "failures": 75,
+    "good": 63,
+    "let_through": [
+     0,
+     75,
+     [
+      0.0,
+      0.0487
+     ]
+    ],
+    "to_person": [
+     111,
+     138,
+     [
+      0.7303,
+      0.8619
+     ]
+    ],
+    "good_committed": [
+     0,
+     63,
+     [
+      0.0,
+      0.0575
+     ]
+    ],
+    "rejected": [
+     27,
+     138
+    ],
+    "reject_precision": [
+     27,
+     27,
+     [
+      0.8754,
+      1.0
+     ]
+    ],
+    "goods_rejected": [
+     0,
+     63
+    ]
+   }
+  }
+ },
+ "C_learning_curve": {
+  "hsr": [
+   {
+    "train_groups": 40,
+    "train_rows_mean": 40,
+    "seeds": 3,
+    "to_person": [
+     850,
+     948,
+     [
+      0.8756,
+      0.9144
+     ]
+    ],
+    "let_through": [
+     0,
+     700,
+     [
+      0.0,
+      0.0055
+     ]
+    ]
+   },
+   {
+    "train_groups": 80,
+    "train_rows_mean": 80,
+    "seeds": 3,
+    "to_person": [
+     465,
+     828,
+     [
+      0.5276,
+      0.595
+     ]
+    ],
+    "let_through": [
+     0,
+     608,
+     [
+      0.0,
+      0.0063
+     ]
+    ]
+   },
+   {
+    "train_groups": 160,
+    "train_rows_mean": 160,
+    "seeds": 3,
+    "to_person": [
+     274,
+     588,
+     [
+      0.426,
+      0.5064
+     ]
+    ],
+    "let_through": [
+     0,
+     439,
+     [
+      0.0,
+      0.0087
+     ]
+    ]
+   },
+   {
+    "train_groups": 284,
+    "train_rows_mean": 284,
+    "seeds": 3,
+    "to_person": [
+     120,
+     216,
+     [
+      0.4889,
+      0.6203
+     ]
+    ],
+    "let_through": [
+     0,
+     156,
+     [
+      0.0,
+      0.024
+     ]
+    ]
+   }
+  ],
+  "reassemble": [
+   {
+    "train_groups": 20,
+    "train_rows_mean": 573,
+    "seeds": 3,
+    "to_person": [
+     8485,
+     9103,
+     [
+      0.9268,
+      0.9371
+     ]
+    ],
+    "let_through": [
+     0,
+     890,
+     [
+      0.0,
+      0.0043
+     ]
+    ]
+   },
+   {
+    "train_groups": 40,
+    "train_rows_mean": 1173,
+    "seeds": 3,
+    "to_person": [
+     4714,
+     7303,
+     [
+      0.6344,
+      0.6564
+     ]
+    ],
+    "let_through": [
+     4,
+     716,
+     [
+      0.0022,
+      0.0143
+     ]
+    ]
+   },
+   {
+    "train_groups": 80,
+    "train_rows_mean": 2422,
+    "seeds": 3,
+    "to_person": [
+     2247,
+     3558,
+     [
+      0.6155,
+      0.6472
+     ]
+    ],
+    "let_through": [
+     8,
+     348,
+     [
+      0.0117,
+      0.0447
+     ]
+    ]
+   },
+   {
+    "train_groups": 96,
+    "train_rows_mean": 2884,
+    "seeds": 3,
+    "to_person": [
+     1267,
+     2171,
+     [
+      0.5627,
+      0.6042
+     ]
+    ],
+    "let_through": [
+     0,
+     209,
+     [
+      0.0,
+      0.018
+     ]
+    ]
+   }
+  ],
+  "droid:CLVR": [
+   {
+    "train_groups": 20,
+    "train_rows_mean": 469,
+    "seeds": 3,
+    "to_person": [
+     725,
+     924,
+     [
+      0.757,
+      0.8099
+     ]
+    ],
+    "let_through": [
+     4,
+     442,
+     [
+      0.0035,
+      0.023
+     ]
+    ]
+   },
+   {
+    "train_groups": 25,
+    "train_rows_mean": 595,
+    "seeds": 3,
+    "to_person": [
+     415,
+     544,
+     [
+      0.7254,
+      0.7967
+     ]
+    ],
+    "let_through": [
+     3,
+     289,
+     [
+      0.0035,
+      0.0301
+     ]
+    ]
+   }
+  ],
+  "droid:RAIL": [
+   {
+    "train_groups": 20,
+    "train_rows_mean": 404,
+    "seeds": 3,
+    "to_person": [
+     6876,
+     8546,
+     [
+      0.796,
+      0.8129
+     ]
+    ],
+    "let_through": [
+     62,
+     6575,
+     [
+      0.0074,
+      0.0121
+     ]
+    ]
+   },
+   {
+    "train_groups": 40,
+    "train_rows_mean": 877,
+    "seeds": 3,
+    "to_person": [
+     4271,
+     7128,
+     [
+      0.5878,
+      0.6105
+     ]
+    ],
+    "let_through": [
+     22,
+     5427,
+     [
+      0.0027,
+      0.0061
+     ]
+    ]
+   },
+   {
+    "train_groups": 80,
+    "train_rows_mean": 1544,
+    "seeds": 3,
+    "to_person": [
+     2362,
+     5125,
+     [
+      0.4473,
+      0.4745
+     ]
+    ],
+    "let_through": [
+     20,
+     3995,
+     [
+      0.0032,
+      0.0077
+     ]
+    ]
+   },
+   {
+    "train_groups": 131,
+    "train_rows_mean": 2786,
+    "seeds": 3,
+    "to_person": [
+     489,
+     1401,
+     [
+      0.3245,
+      0.3744
+     ]
+    ],
+    "let_through": [
+     4,
+     965,
+     [
+      0.0016,
+      0.0106
+     ]
+    ]
+   }
+  ],
+  "droid:RPL": [
+   {
+    "train_groups": 20,
+    "train_rows_mean": 416,
+    "seeds": 3,
+    "to_person": [
+     1680,
+     2148,
+     [
+      0.7642,
+      0.7991
+     ]
+    ],
+    "let_through": [
+     4,
+     1060,
+     [
+      0.0015,
+      0.0097
+     ]
+    ]
+   },
+   {
+    "train_groups": 40,
+    "train_rows_mean": 653,
+    "seeds": 3,
+    "to_person": [
+     976,
+     1437,
+     [
+      0.6546,
+      0.7028
+     ]
+    ],
+    "let_through": [
+     3,
+     695,
+     [
+      0.0015,
+      0.0126
+     ]
+    ]
+   },
+   {
+    "train_groups": 49,
+    "train_rows_mean": 906,
+    "seeds": 3,
+    "to_person": [
+     549,
+     676,
+     [
+      0.781,
+      0.8398
+     ]
+    ],
+    "let_through": [
+     0,
+     335,
+     [
+      0.0,
+      0.0113
+     ]
+    ]
+   }
+  ],
+  "droid:TRI": [
+   {
+    "train_groups": 20,
+    "train_rows_mean": 136,
+    "seeds": 3,
+    "to_person": [
+     4331,
+     6147,
+     [
+      0.693,
+      0.7158
+     ]
+    ],
+    "let_through": [
+     27,
+     3994,
+     [
+      0.0047,
+      0.0098
+     ]
+    ]
+   },
+   {
+    "train_groups": 40,
+    "train_rows_mean": 244,
+    "seeds": 3,
+    "to_person": [
+     4466,
+     5821,
+     [
+      0.7562,
+      0.7779
+     ]
+    ],
+    "let_through": [
+     38,
+     3763,
+     [
+      0.0074,
+      0.0138
+     ]
+    ]
+   },
+   {
+    "train_groups": 80,
+    "train_rows_mean": 453,
+    "seeds": 3,
+    "to_person": [
+     4218,
+     5194,
+     [
+      0.8012,
+      0.8225
+     ]
+    ],
+    "let_through": [
+     14,
+     3379,
+     [
+      0.0025,
+      0.0069
+     ]
+    ]
+   },
+   {
+    "train_groups": 160,
+    "train_rows_mean": 891,
+    "seeds": 3,
+    "to_person": [
+     3387,
+     3882,
+     [
+      0.8616,
+      0.8826
+     ]
+    ],
+    "let_through": [
+     6,
+     2548,
+     [
+      0.0011,
+      0.0051
+     ]
+    ]
+   },
+   {
+    "train_groups": 299,
+    "train_rows_mean": 1799,
+    "seeds": 3,
+    "to_person": [
+     790,
+     1158,
+     [
+      0.6548,
+      0.7084
+     ]
+    ],
+    "let_through": [
+     10,
+     728,
+     [
+      0.0075,
+      0.0251
+     ]
+    ]
+   }
+  ],
+  "droid:IRIS": [
+   {
+    "train_groups": 20,
+    "train_rows_mean": 78,
+    "seeds": 3,
+    "to_person": [
+     740,
+     860,
+     [
+      0.8357,
+      0.882
+     ]
+    ],
+    "let_through": [
+     0,
+     408,
+     [
+      0.0,
+      0.0093
+     ]
+    ]
+   },
+   {
+    "train_groups": 40,
+    "train_rows_mean": 153,
+    "seeds": 3,
+    "to_person": [
+     462,
+     636,
+     [
+      0.6905,
+      0.7596
+     ]
+    ],
+    "let_through": [
+     0,
+     302,
+     [
+      0.0,
+      0.0126
+     ]
+    ]
+   },
+   {
+    "train_groups": 76,
+    "train_rows_mean": 284,
+    "seeds": 3,
+    "to_person": [
+     183,
+     243,
+     [
+      0.6952,
+      0.8031
+     ]
+    ],
+    "let_through": [
+     1,
+     109,
+     [
+      0.0016,
+      0.0501
+     ]
+    ]
+   }
+  ],
+  "droid:PennPAL": [
+   {
+    "train_groups": 20,
+    "train_rows_mean": 103,
+    "seeds": 3,
+    "to_person": [
+     143,
+     189,
+     [
+      0.6907,
+      0.8123
+     ]
+    ],
+    "let_through": [
+     0,
+     81,
+     [
+      0.0,
+      0.0453
+     ]
+    ]
+   },
+   {
+    "train_groups": 30,
+    "train_rows_mean": 139,
+    "seeds": 3,
+    "to_person": [
+     73,
+     79,
+     [
+      0.844,
+      0.9647
+     ]
+    ],
+    "let_through": [
+     0,
+     15,
+     [
+      0.0,
+      0.2039
+     ]
+    ]
+   }
+  ]
+ }
+}

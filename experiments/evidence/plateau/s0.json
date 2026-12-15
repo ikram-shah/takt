@@ -1,0 +1,68 @@
+{
+ "round": "s0",
+ "cfg": {
+  "feats": "base",
+  "hypothesis": "baseline: GBM on per-channel window statistics + duration (same family as the real-data checkers)"
+ },
+ "cv_0.01": {
+  "caught": 7004,
+  "n_fail": 8000,
+  "catch_ci": [
+   0.868246875,
+   0.882125
+  ],
+  "flagged": 355,
+  "n_good": 32000,
+  "fa_ci": [
+   0.00996875,
+   0.01221953125
+  ],
+  "by_mode": {
+   "dropped": "2663/2666",
+   "half_seated": "1674/2667",
+   "misaligned": "2667/2667"
+  },
+  "by_noise": {
+   "low": "3506/3947",
+   "mid": "3498/4053"
+  }
+ },
+ "cv_0.05": {
+  "caught": 7483,
+  "n_fail": 8000,
+  "catch_ci": [
+   0.9295,
+   0.9405
+  ],
+  "flagged": 1822,
+  "n_good": 32000,
+  "fa_ci": [
+   0.0544046875,
+   0.0595
+  ],
+  "by_mode": {
+   "dropped": "2665/2666",
+   "half_seated": "2151/2667",
+   "misaligned": "2667/2667"
+  },
+  "by_noise": {
+   "low": "3756/3947",
+   "mid": "3727/4053"
+  }
+ },
+ "leave_one_type_out": {
+  "dropped": {
+   "0.01": "15/2666",
+   "0.05": "53/2666"
+  },
+  "half_seated": {
+   "0.01": "1016/2667",
+   "0.05": "1016/2667"
+  },
+  "misaligned": {
+   "0.01": "2114/2667",
+   "0.05": "2439/2667"
+  }
+ },
+ "secs": 95
+}

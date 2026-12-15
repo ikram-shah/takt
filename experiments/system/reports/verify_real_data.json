@@ -1,0 +1,1444 @@
+{
+ "checks": [
+  {
+   "item": "REASSEMBLE recordings",
+   "from_files": 149,
+   "in_doc": 149,
+   "match": true
+  },
+  {
+   "item": "REASSEMBLE segments extracted",
+   "from_files": 4847,
+   "in_doc": 4847,
+   "match": true
+  },
+  {
+   "item": "REASSEMBLE segments used (excl. locked test)",
+   "from_files": 4586,
+   "in_doc": 4586,
+   "match": true
+  },
+  {
+   "item": "REASSEMBLE locked test segments",
+   "from_files": 261,
+   "in_doc": 261,
+   "match": true
+  },
+  {
+   "item": "REASSEMBLE failures / successes",
+   "from_files": [
+    474,
+    4112
+   ],
+   "in_doc": [
+    474,
+    4112
+   ],
+   "match": true
+  },
+  {
+   "item": "REASSEMBLE dev/val/sealed",
+   "from_files": [
+    [
+     2712,
+     273
+    ],
+    [
+     896,
+     82
+    ],
+    [
+     978,
+     119
+    ]
+   ],
+   "in_doc": [
+    [
+     2712,
+     273
+    ],
+    [
+     896,
+     82
+    ],
+    [
+     978,
+     119
+    ]
+   ],
+   "match": true
+  },
+  {
+   "item": "HSR trials",
+   "from_files": 445,
+   "in_doc": 445,
+   "match": true
+  },
+  {
+   "item": "HSR failures / successes",
+   "from_files": [
+    326,
+    119
+   ],
+   "in_doc": [
+    326,
+    119
+   ],
+   "match": true
+  },
+  {
+   "item": "HSR trials in system splits",
+   "from_files": 445,
+   "in_doc": 445,
+   "match": true
+  },
+  {
+   "item": "HSR dev/val/sealed",
+   "from_files": [
+    [
+     267,
+     196
+    ],
+    [
+     89,
+     65
+    ],
+    [
+     89,
+     65
+    ]
+   ],
+   "in_doc": [
+    [
+     267,
+     196
+    ],
+    [
+     89,
+     65
+    ],
+    [
+     89,
+     65
+    ]
+   ],
+   "match": true
+  },
+  {
+   "item": "Kinova trials",
+   "from_files": 144,
+   "in_doc": 144,
+   "match": true
+  },
+  {
+   "item": "Kinova failures / successes",
+   "from_files": [
+    107,
+    37
+   ],
+   "in_doc": [
+    107,
+    37
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID CLVR episodes / failures / successes",
+   "from_files": [
+    866,
+    433,
+    433
+   ],
+   "in_doc": [
+    866,
+    433,
+    433
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID CLVR episodes in system splits",
+   "from_files": 866,
+   "in_doc": 866,
+   "match": true
+  },
+  {
+   "item": "DROID CLVR dev/val/sealed",
+   "from_files": [
+    [
+     546,
+     278
+    ],
+    [
+     231,
+     113
+    ],
+    [
+     89,
+     42
+    ]
+   ],
+   "in_doc": [
+    [
+     546,
+     278
+    ],
+    [
+     231,
+     113
+    ],
+    [
+     89,
+     42
+    ]
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID RAIL episodes / failures / successes",
+   "from_files": [
+    3961,
+    2959,
+    1002
+   ],
+   "in_doc": [
+    3961,
+    2959,
+    1002
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID RAIL episodes in system splits",
+   "from_files": 3961,
+   "in_doc": 3961,
+   "match": true
+  },
+  {
+   "item": "DROID RAIL dev/val/sealed",
+   "from_files": [
+    [
+     2298,
+     1733
+    ],
+    [
+     955,
+     769
+    ],
+    [
+     708,
+     457
+    ]
+   ],
+   "in_doc": [
+    [
+     2298,
+     1733
+    ],
+    [
+     955,
+     769
+    ],
+    [
+     708,
+     457
+    ]
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID TRI episodes / failures / successes",
+   "from_files": [
+    2756,
+    1756,
+    1000
+   ],
+   "in_doc": [
+    2756,
+    1756,
+    1000
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID TRI episodes in system splits",
+   "from_files": 2756,
+   "in_doc": 2756,
+   "match": true
+  },
+  {
+   "item": "DROID TRI dev/val/sealed",
+   "from_files": [
+    [
+     1696,
+     1111
+    ],
+    [
+     489,
+     314
+    ],
+    [
+     571,
+     331
+    ]
+   ],
+   "in_doc": [
+    [
+     1696,
+     1111
+    ],
+    [
+     489,
+     314
+    ],
+    [
+     571,
+     331
+    ]
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID RPL episodes / failures / successes",
+   "from_files": [
+    1176,
+    581,
+    595
+   ],
+   "in_doc": [
+    1176,
+    581,
+    595
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID RPL episodes in system splits",
+   "from_files": 1176,
+   "in_doc": 1176,
+   "match": true
+  },
+  {
+   "item": "DROID RPL dev/val/sealed",
+   "from_files": [
+    [
+     1017,
+     524
+    ],
+    [
+     115,
+     40
+    ],
+    [
+     44,
+     17
+    ]
+   ],
+   "in_doc": [
+    [
+     1017,
+     524
+    ],
+    [
+     115,
+     40
+    ],
+    [
+     44,
+     17
+    ]
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID IRIS episodes / failures / successes",
+   "from_files": [
+    433,
+    217,
+    216
+   ],
+   "in_doc": [
+    433,
+    217,
+    216
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID IRIS episodes in system splits",
+   "from_files": 433,
+   "in_doc": 433,
+   "match": true
+  },
+  {
+   "item": "DROID IRIS dev/val/sealed",
+   "from_files": [
+    [
+     242,
+     137
+    ],
+    [
+     123,
+     41
+    ],
+    [
+     68,
+     39
+    ]
+   ],
+   "in_doc": [
+    [
+     242,
+     137
+    ],
+    [
+     123,
+     41
+    ],
+    [
+     68,
+     39
+    ]
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID PennPAL episodes / failures / successes",
+   "from_files": [
+    206,
+    103,
+    103
+   ],
+   "in_doc": [
+    206,
+    103,
+    103
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID PennPAL episodes in system splits",
+   "from_files": 206,
+   "in_doc": 206,
+   "match": true
+  },
+  {
+   "item": "DROID PennPAL dev/val/sealed",
+   "from_files": [
+    [
+     148,
+     85
+    ],
+    [
+     18,
+     3
+    ],
+    [
+     40,
+     15
+    ]
+   ],
+   "in_doc": [
+    [
+     148,
+     85
+    ],
+    [
+     18,
+     3
+    ],
+    [
+     40,
+     15
+    ]
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID GuptaLab episodes / failures / successes",
+   "from_files": [
+    374,
+    186,
+    188
+   ],
+   "in_doc": [
+    374,
+    186,
+    188
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID GuptaLab episodes in system splits",
+   "from_files": 374,
+   "in_doc": 374,
+   "match": true
+  },
+  {
+   "item": "DROID GuptaLab dev/val/sealed",
+   "from_files": [
+    [
+     145,
+     82
+    ],
+    [
+     210,
+     93
+    ],
+    [
+     19,
+     11
+    ]
+   ],
+   "in_doc": [
+    [
+     145,
+     82
+    ],
+    [
+     210,
+     93
+    ],
+    [
+     19,
+     11
+    ]
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID system-lab episodes",
+   "from_files": 9772,
+   "in_doc": 9772,
+   "match": true
+  },
+  {
+   "item": "DROID exam episodes",
+   "from_files": 1400,
+   "in_doc": 1400,
+   "match": true
+  },
+  {
+   "item": "DROID exam failures (from paths)",
+   "from_files": 600,
+   "in_doc": 600,
+   "match": true
+  },
+  {
+   "item": "DROID earlier-seal episodes",
+   "from_files": 11812,
+   "in_doc": 11812,
+   "match": true
+  },
+  {
+   "item": "DROID earlier-seal failures / successes",
+   "from_files": [
+    6018,
+    5794
+   ],
+   "in_doc": [
+    6018,
+    5794
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID earlier seals v1-v3 SHA in EXAM.md",
+   "from_files": true,
+   "in_doc": true,
+   "match": true
+  },
+  {
+   "item": "CRIA episodes / failures / successes",
+   "from_files": [
+    600,
+    344,
+    256
+   ],
+   "in_doc": [
+    600,
+    344,
+    256
+   ],
+   "match": true
+  },
+  {
+   "item": "UR5-Fail subtasks / failures / successes",
+   "from_files": [
+    131,
+    68,
+    63
+   ],
+   "in_doc": [
+    131,
+    68,
+    63
+   ],
+   "match": true
+  },
+  {
+   "item": "UR5-Fail episodes (taskvar/episode)",
+   "from_files": 55,
+   "in_doc": 55,
+   "match": true
+  },
+  {
+   "item": "placement trials / failures / successes",
+   "from_files": [
+    121,
+    60,
+    61
+   ],
+   "in_doc": [
+    121,
+    60,
+    61
+   ],
+   "match": true
+  },
+  {
+   "item": "TOTAL real recorded runs",
+   "from_files": 23098,
+   "in_doc": 23098,
+   "match": true
+  },
+  {
+   "item": "every sealed file SHA matches SEALED_MANIFEST",
+   "from_files": true,
+   "in_doc": true,
+   "match": true
+  },
+  {
+   "item": "hsr three-way: sealed failures == split file",
+   "from_files": [
+    89,
+    65
+   ],
+   "in_doc": [
+    89,
+    65
+   ],
+   "match": true
+  },
+  {
+   "item": "hsr three-way: Wilson CI recomputes",
+   "from_files": [
+    0.0085,
+    0.1054
+   ],
+   "in_doc": [
+    0.0085,
+    0.1054
+   ],
+   "match": true
+  },
+  {
+   "item": "hsr three-way thresholds == frozen step2",
+   "from_files": [
+    0.01580348901808543,
+    0.9151155892293228
+   ],
+   "in_doc": [
+    0.01580348901808543,
+    0.9151155892293228
+   ],
+   "match": true
+  },
+  {
+   "item": "reassemble three-way: sealed failures == split file",
+   "from_files": [
+    978,
+    119
+   ],
+   "in_doc": [
+    978,
+    119
+   ],
+   "match": true
+  },
+  {
+   "item": "reassemble three-way: Wilson CI recomputes",
+   "from_files": [
+    0.0086,
+    0.0715
+   ],
+   "in_doc": [
+    0.0086,
+    0.0715
+   ],
+   "match": true
+  },
+  {
+   "item": "reassemble three-way thresholds == frozen step2",
+   "from_files": [
+    1.2555613550826028e-05,
+    0.23369680951388924
+   ],
+   "in_doc": [
+    1.2555613550826028e-05,
+    0.23369680951388924
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:CLVR three-way: sealed failures == split file",
+   "from_files": [
+    89,
+    42
+   ],
+   "in_doc": [
+    89,
+    42
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:CLVR three-way: Wilson CI recomputes",
+   "from_files": [
+    0.0,
+    0.0838
+   ],
+   "in_doc": [
+    0.0,
+    0.0838
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:CLVR three-way thresholds == frozen step2",
+   "from_files": [
+    0.0007994655630248678,
+    0.9942406882324661
+   ],
+   "in_doc": [
+    0.0007994655630248678,
+    0.9942406882324661
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:RAIL three-way: sealed failures == split file",
+   "from_files": [
+    708,
+    457
+   ],
+   "in_doc": [
+    708,
+    457
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:RAIL three-way: Wilson CI recomputes",
+   "from_files": [
+    0.0012,
+    0.0158
+   ],
+   "in_doc": [
+    0.0012,
+    0.0158
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:RAIL three-way thresholds == frozen step2",
+   "from_files": [
+    0.046878678719006334,
+    0.9995139671247483
+   ],
+   "in_doc": [
+    0.046878678719006334,
+    0.9995139671247483
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:RPL three-way: sealed failures == split file",
+   "from_files": [
+    44,
+    17
+   ],
+   "in_doc": [
+    44,
+    17
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:RPL three-way: Wilson CI recomputes",
+   "from_files": [
+    0.0,
+    0.1843
+   ],
+   "in_doc": [
+    0.0,
+    0.1843
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:RPL three-way thresholds == frozen step2",
+   "from_files": [
+    0.019107845339462415,
+    0.9906443113475659
+   ],
+   "in_doc": [
+    0.019107845339462415,
+    0.9906443113475659
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:TRI three-way: sealed failures == split file",
+   "from_files": [
+    571,
+    331
+   ],
+   "in_doc": [
+    571,
+    331
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:TRI three-way: Wilson CI recomputes",
+   "from_files": [
+    0.0017,
+    0.0218
+   ],
+   "in_doc": [
+    0.0017,
+    0.0218
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:TRI three-way thresholds == frozen step2",
+   "from_files": [
+    0.012321807483351117,
+    0.9995220025403379
+   ],
+   "in_doc": [
+    0.012321807483351117,
+    0.9995220025403379
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:IRIS three-way: sealed failures == split file",
+   "from_files": [
+    68,
+    39
+   ],
+   "in_doc": [
+    68,
+    39
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:IRIS three-way: Wilson CI recomputes",
+   "from_files": [
+    0.0,
+    0.0897
+   ],
+   "in_doc": [
+    0.0,
+    0.0897
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:IRIS three-way thresholds == frozen step2",
+   "from_files": [
+    0.003340823261387025,
+    0.9997333782691432
+   ],
+   "in_doc": [
+    0.003340823261387025,
+    0.9997333782691432
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:PennPAL three-way: sealed failures == split file",
+   "from_files": [
+    40,
+    15
+   ],
+   "in_doc": [
+    40,
+    15
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:PennPAL three-way: Wilson CI recomputes",
+   "from_files": [
+    0.0,
+    0.2039
+   ],
+   "in_doc": [
+    0.0,
+    0.2039
+   ],
+   "match": true
+  },
+  {
+   "item": "droid:PennPAL three-way thresholds == frozen step2",
+   "from_files": [
+    0.00045571007160985055,
+    0.9996502883555459
+   ],
+   "in_doc": [
+    0.00045571007160985055,
+    0.9996502883555459
+   ],
+   "match": true
+  },
+  {
+   "item": "three-way total let through",
+   "from_files": [
+    9,
+    1085
+   ],
+   "in_doc": [
+    9,
+    1085
+   ],
+   "match": true
+  },
+  {
+   "item": "three-way total decided",
+   "from_files": [
+    934,
+    2587
+   ],
+   "in_doc": [
+    934,
+    2587
+   ],
+   "match": true
+  },
+  {
+   "item": "three-way total correct among decided",
+   "from_files": [
+    914,
+    934
+   ],
+   "in_doc": [
+    914,
+    934
+   ],
+   "match": true
+  },
+  {
+   "item": "HSR sealed opened",
+   "from_files": [
+    "hsr.DONE",
+    "hsr__threeway.DONE"
+   ],
+   "in_doc": [
+    "hsr.DONE",
+    "hsr__threeway.DONE"
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID CLVR sealed opened",
+   "from_files": [
+    "droid_CLVR.DONE",
+    "droid_CLVR__threeway.DONE"
+   ],
+   "in_doc": [
+    "droid_CLVR.DONE",
+    "droid_CLVR__threeway.DONE"
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID RAIL sealed opened",
+   "from_files": [
+    "droid_RAIL.DONE",
+    "droid_RAIL__threeway.DONE"
+   ],
+   "in_doc": [
+    "droid_RAIL.DONE",
+    "droid_RAIL__threeway.DONE"
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID RPL sealed opened",
+   "from_files": [
+    "droid_RPL.DONE",
+    "droid_RPL__threeway.DONE"
+   ],
+   "in_doc": [
+    "droid_RPL.DONE",
+    "droid_RPL__threeway.DONE"
+   ],
+   "match": true
+  },
+  {
+   "item": "DROID TRI sealed opened",
+   "from_files": [
+    "droid_TRI.DONE",
+    "droid_TRI__threeway.DONE"
+   ],
+   "in_doc": [
+    "droid_TRI.DONE",
+    "droid_TRI__threeway.DONE"
+   ],
+   "match": true
+  },
+  {
+   "item": "REASSEMBLE sealed opened",
+   "from_files": [
+    "reassemble__threeway.DONE"
+   ],
+   "in_doc": [
+    "reassemble__threeway.DONE"
+   ],
+   "match": true
+  },
+  {
+   "item": "hsr binary sealed",
+   "from_files": [
+    40,
+    65,
+    1,
+    24
+   ],
+   "in_doc": [
+    40,
+    65,
+    1,
+    24
+   ],
+   "match": true
+  },
+  {
+   "item": "droid_CLVR binary sealed",
+   "from_files": [
+    15,
+    42,
+    0,
+    47
+   ],
+   "in_doc": [
+    15,
+    42,
+    0,
+    47
+   ],
+   "match": true
+  },
+  {
+   "item": "droid_RAIL binary sealed",
+   "from_files": [
+    133,
+    457,
+    0,
+    251
+   ],
+   "in_doc": [
+    133,
+    457,
+    0,
+    251
+   ],
+   "match": true
+  },
+  {
+   "item": "droid_RPL binary sealed",
+   "from_files": [
+    6,
+    17,
+    0,
+    27
+   ],
+   "in_doc": [
+    6,
+    17,
+    0,
+    27
+   ],
+   "match": true
+  },
+  {
+   "item": "droid_TRI binary sealed",
+   "from_files": [
+    60,
+    331,
+    1,
+    240
+   ],
+   "in_doc": [
+    60,
+    331,
+    1,
+    240
+   ],
+   "match": true
+  }
+ ],
+ "mismatches": [],
+ "sealed": {
+  "reassemble": {
+   "sha_ok": true,
+   "opened": [
+    "reassemble__threeway.DONE"
+   ]
+  },
+  "hsr": {
+   "sha_ok": true,
+   "opened": [
+    "hsr.DONE",
+    "hsr__threeway.DONE"
+   ]
+  },
+  "droid:CLVR": {
+   "sha_ok": true,
+   "opened": [
+    "droid_CLVR.DONE",
+    "droid_CLVR__threeway.DONE"
+   ]
+  },
+  "droid:GuptaLab": {
+   "sha_ok": true,
+   "opened": []
+  },
+  "droid:IRIS": {
+   "sha_ok": true,
+   "opened": [
+    "droid_IRIS__threeway.DONE"
+   ]
+  },
+  "droid:PennPAL": {
+   "sha_ok": true,
+   "opened": [
+    "droid_PennPAL__threeway.DONE"
+   ]
+  },
+  "droid:RAIL": {
+   "sha_ok": true,
+   "opened": [
+    "droid_RAIL.DONE",
+    "droid_RAIL__threeway.DONE"
+   ]
+  },
+  "droid:RPL": {
+   "sha_ok": true,
+   "opened": [
+    "droid_RPL.DONE",
+    "droid_RPL__threeway.DONE"
+   ]
+  },
+  "droid:TRI": {
+   "sha_ok": true,
+   "opened": [
+    "droid_TRI.DONE",
+    "droid_TRI__threeway.DONE"
+   ]
+  },
+  "sim": {
+   "sha_ok": true,
+   "opened": "SIMULATION"
+  },
+  "cria": {
+   "sha_ok": true,
+   "opened": []
+  },
+  "ur5fail": {
+   "sha_ok": true,
+   "opened": []
+  },
+  "sim_fresh": {
+   "sha_ok": true,
+   "opened": "SIMULATION"
+  },
+  "cria_lto": {
+   "sha_ok": true,
+   "opened": []
+  }
+ },
+ "per_dataset_threeway": {
+  "hsr": {
+   "sealed_failures": 65,
+   "let_through": [
+    2,
+    65,
+    [
+     0.0085,
+     0.1054
+    ]
+   ],
+   "decided": [
+    50,
+    89,
+    [
+     0.4583,
+     0.6602
+    ]
+   ],
+   "to_person": [
+    39,
+    89
+   ],
+   "correct": [
+    46,
+    50,
+    [
+     0.8116,
+     0.9685
+    ]
+   ]
+  },
+  "reassemble": {
+   "sealed_failures": 119,
+   "let_through": [
+    3,
+    119,
+    [
+     0.0086,
+     0.0715
+    ]
+   ],
+   "decided": [
+    552,
+    978,
+    [
+     0.5331,
+     0.5952
+    ]
+   ],
+   "to_person": [
+    426,
+    978
+   ],
+   "correct": [
+    542,
+    552,
+    [
+     0.967,
+     0.9901
+    ]
+   ]
+  },
+  "droid:CLVR": {
+   "sealed_failures": 42,
+   "let_through": [
+    0,
+    42,
+    [
+     0.0,
+     0.0838
+    ]
+   ],
+   "decided": [
+    23,
+    89,
+    [
+     0.1788,
+     0.358
+    ]
+   ],
+   "to_person": [
+    66,
+    89
+   ],
+   "correct": [
+    23,
+    23,
+    [
+     0.8569,
+     1.0
+    ]
+   ]
+  },
+  "droid:RAIL": {
+   "sealed_failures": 457,
+   "let_through": [
+    2,
+    457,
+    [
+     0.0012,
+     0.0158
+    ]
+   ],
+   "decided": [
+    144,
+    708,
+    [
+     0.1754,
+     0.2346
+    ]
+   ],
+   "to_person": [
+    564,
+    708
+   ],
+   "correct": [
+    142,
+    144,
+    [
+     0.9508,
+     0.9962
+    ]
+   ]
+  },
+  "droid:RPL": {
+   "sealed_failures": 17,
+   "let_through": [
+    0,
+    17,
+    [
+     0.0,
+     0.1843
+    ]
+   ],
+   "decided": [
+    11,
+    44,
+    [
+     0.1457,
+     0.3944
+    ]
+   ],
+   "to_person": [
+    33,
+    44
+   ],
+   "correct": [
+    11,
+    11,
+    [
+     0.7412,
+     1.0
+    ]
+   ]
+  },
+  "droid:TRI": {
+   "sealed_failures": 331,
+   "let_through": [
+    2,
+    331,
+    [
+     0.0017,
+     0.0218
+    ]
+   ],
+   "decided": [
+    125,
+    571,
+    [
+     0.1869,
+     0.2546
+    ]
+   ],
+   "to_person": [
+    446,
+    571
+   ],
+   "correct": [
+    121,
+    125,
+    [
+     0.9206,
+     0.9875
+    ]
+   ]
+  },
+  "droid:IRIS": {
+   "sealed_failures": 39,
+   "let_through": [
+    0,
+    39,
+    [
+     0.0,
+     0.0897
+    ]
+   ],
+   "decided": [
+    22,
+    68,
+    [
+     0.2244,
+     0.4416
+    ]
+   ],
+   "to_person": [
+    46,
+    68
+   ],
+   "correct": [
+    22,
+    22,
+    [
+     0.8513,
+     1.0
+    ]
+   ]
+  },
+  "droid:PennPAL": {
+   "sealed_failures": 15,
+   "let_through": [
+    0,
+    15,
+    [
+     0.0,
+     0.2039
+    ]
+   ],
+   "decided": [
+    7,
+    40,
+    [
+     0.0875,
+     0.3195
+    ]
+   ],
+   "to_person": [
+    33,
+    40
+   ],
+   "correct": [
+    7,
+    7,
+    [
+     0.6457,
+     1.0
+    ]
+   ]
+  }
+ },
+ "total_threeway": {
+  "sealed_rows": 2587,
+  "sealed_failures": 1085,
+  "let_through": [
+   9,
+   1085,
+   [
+    0.0044,
+    0.0157
+   ]
+  ],
+  "decided": [
+   934,
+   2587,
+   [
+    0.3427,
+    0.3797
+   ]
+  ],
+  "correct_among_decided": [
+   914,
+   934,
+   [
+    0.9672,
+    0.9861
+   ]
+  ]
+ }
+}

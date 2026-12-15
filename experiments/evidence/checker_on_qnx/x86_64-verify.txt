@@ -1,0 +1,3 @@
+records=100 chain=ok head=matches takt-mgr
+jobs=20 outcome_done=3 outcome_hold_safe=7 outcome_aborted=10
+steps: run=20 commit=0 rollback=10 hold_safe=7 done=3 release=20 config=0

@@ -1,0 +1,1 @@
+{"feats": "rich", "novelty": true, "hypothesis": "s1 + max-percentile fusion with a good-runs-only novelty score (mean of top-5 robust |z| vs good training cycles)"}

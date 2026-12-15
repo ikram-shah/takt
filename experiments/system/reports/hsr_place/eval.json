@@ -1,0 +1,271 @@
+{
+ "F/T + joints (robot sensors)": {
+  "1%": {
+   "caught": 1,
+   "n_fail": 60,
+   "catch_ci": [
+    0.0029,
+    0.0886
+   ],
+   "flagged_test_block_ok": 0,
+   "n_test_block_ok": 7,
+   "by_outcome": {
+    "Object falls to the ground": [
+     0,
+     23
+    ],
+    "Another object is significantly disturbed": [
+     1,
+     16
+    ],
+    "Object does not reach intended position": [
+     0,
+     13
+    ],
+    "Robot is disturbed": [
+     0,
+     9
+    ],
+    "Camera occluded": [
+     0,
+     6
+    ]
+   }
+  },
+  "5%": {
+   "caught": 3,
+   "n_fail": 60,
+   "catch_ci": [
+    0.0171,
+    0.137
+   ],
+   "flagged_test_block_ok": 0,
+   "n_test_block_ok": 7,
+   "by_outcome": {
+    "Object falls to the ground": [
+     1,
+     23
+    ],
+    "Another object is significantly disturbed": [
+     1,
+     16
+    ],
+    "Object does not reach intended position": [
+     0,
+     13
+    ],
+    "Robot is disturbed": [
+     1,
+     9
+    ],
+    "Camera occluded": [
+     0,
+     6
+    ]
+   }
+  },
+  "auc_test_block": 0.431
+ },
+ "head camera after the step": {
+  "1%": {
+   "caught": 1,
+   "n_fail": 60,
+   "catch_ci": [
+    0.0029,
+    0.0886
+   ],
+   "flagged_test_block_ok": 0,
+   "n_test_block_ok": 7,
+   "by_outcome": {
+    "Object falls to the ground": [
+     0,
+     23
+    ],
+    "Another object is significantly disturbed": [
+     0,
+     16
+    ],
+    "Object does not reach intended position": [
+     1,
+     13
+    ],
+    "Robot is disturbed": [
+     0,
+     9
+    ],
+    "Camera occluded": [
+     1,
+     6
+    ]
+   }
+  },
+  "5%": {
+   "caught": 1,
+   "n_fail": 60,
+   "catch_ci": [
+    0.0029,
+    0.0886
+   ],
+   "flagged_test_block_ok": 0,
+   "n_test_block_ok": 7,
+   "by_outcome": {
+    "Object falls to the ground": [
+     0,
+     23
+    ],
+    "Another object is significantly disturbed": [
+     0,
+     16
+    ],
+    "Object does not reach intended position": [
+     1,
+     13
+    ],
+    "Robot is disturbed": [
+     0,
+     9
+    ],
+    "Camera occluded": [
+     1,
+     6
+    ]
+   }
+  },
+  "auc_test_block": 0.6429
+ },
+ "robot sensors + head camera": {
+  "1%": {
+   "caught": 2,
+   "n_fail": 60,
+   "catch_ci": [
+    0.0092,
+    0.1136
+   ],
+   "flagged_test_block_ok": 0,
+   "n_test_block_ok": 7,
+   "by_outcome": {
+    "Object falls to the ground": [
+     0,
+     23
+    ],
+    "Another object is significantly disturbed": [
+     1,
+     16
+    ],
+    "Object does not reach intended position": [
+     1,
+     13
+    ],
+    "Robot is disturbed": [
+     0,
+     9
+    ],
+    "Camera occluded": [
+     1,
+     6
+    ]
+   }
+  },
+  "5%": {
+   "caught": 4,
+   "n_fail": 60,
+   "catch_ci": [
+    0.0262,
+    0.1593
+   ],
+   "flagged_test_block_ok": 0,
+   "n_test_block_ok": 7,
+   "by_outcome": {
+    "Object falls to the ground": [
+     1,
+     23
+    ],
+    "Another object is significantly disturbed": [
+     1,
+     16
+    ],
+    "Object does not reach intended position": [
+     1,
+     13
+    ],
+    "Robot is disturbed": [
+     1,
+     9
+    ],
+    "Camera occluded": [
+     1,
+     6
+    ]
+   }
+  },
+  "auc_test_block": 0.5857
+ },
+ "_note": "DESCRIPTIVE, not gated: all failures sit in one contiguous collection block (trials 48-114); the cut is set from leave-one-out novelty of 54 successes outside that block (with 54 references the '1% point' is the maximum). The 7 successes inside the block are the only same-session false-alarm check, so false alarms cannot be resolved to 1%.",
+ "head-camera depth change after the step": {
+  "1%": {
+   "caught": 0,
+   "n_fail": 60,
+   "catch_ci": [
+    0.0,
+    0.0602
+   ],
+   "flagged_test_block_ok": 0,
+   "n_test_block_ok": 7,
+   "by_outcome": {
+    "Object falls to the ground": [
+     0,
+     23
+    ],
+    "Another object is significantly disturbed": [
+     0,
+     16
+    ],
+    "Object does not reach intended position": [
+     0,
+     13
+    ],
+    "Robot is disturbed": [
+     0,
+     9
+    ],
+    "Camera occluded": [
+     0,
+     6
+    ]
+   }
+  },
+  "5%": {
+   "caught": 0,
+   "n_fail": 60,
+   "catch_ci": [
+    0.0,
+    0.0602
+   ],
+   "flagged_test_block_ok": 0,
+   "n_test_block_ok": 7,
+   "by_outcome": {
+    "Object falls to the ground": [
+     0,
+     23
+    ],
+    "Another object is significantly disturbed": [
+     0,
+     16
+    ],
+    "Object does not reach intended position": [
+     0,
+     13
+    ],
+    "Robot is disturbed": [
+     0,
+     9
+    ],
+    "Camera occluded": [
+     0,
+     6
+    ]
+   }
+  },
+  "auc_test_block": 0.4452
+ }
+}

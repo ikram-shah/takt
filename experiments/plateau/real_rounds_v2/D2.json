@@ -1,0 +1,1 @@
+{"cells": ["R"], "R": {"hand": true}, "hypothesis": "D2: + wrist camera inside the step (frozen DINOv2 at start/50%/90%/end; PCA16 of end frame, PCA16 of end-start, two cosines); the part state at the step end should show half-seated / misaligned inserts that force alone misses. Leak control: not-retried failures reported."}

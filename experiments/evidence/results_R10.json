@@ -1,0 +1,37 @@
+{
+ "round": "R10",
+ "change": "+ window-end stats (last 25%: mean, std, change)",
+ "why": "the end of an action holds the evidence (seated or not)",
+ "cfg": {
+  "model": "gbm",
+  "groups": [
+   "ft",
+   "grip",
+   "joint"
+  ],
+  "inner_fa": 0.03,
+  "dur": true,
+  "tail": true
+ },
+ "full": {
+  "frac": 1.0,
+  "catch": 0.5652173913043478,
+  "lo": 0.5083612040133779,
+  "hi": 0.6188127090300999,
+  "fa": 0.07394502516453735,
+  "auroc": 0.9330637549089299
+ },
+ "early": {
+  "frac": 0.5,
+  "catch": 0.10033444816053512,
+  "lo": 0.06688963210702341,
+  "hi": 0.13712374581939799,
+  "fa": 0.032520325203252036,
+  "auroc": 0.6718368234805138
+ },
+ "latency_ms": 4.2980159996659495,
+ "kept": false,
+ "vs": "R9",
+ "base": null,
+ "note": null
+}

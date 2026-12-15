@@ -1,0 +1,8 @@
+{"name": "b02_sim", "procs": 3, "validate_top": 3,
+ "note": "SIMULATION sensor lab. Each sensor setting is its own hardware question (own dataset name, shared cache and split, own look budget). Held-out types appear only in validation/sealed.",
+ "datasets": ["sim:none", "sim:tap", "sim:cam", "sim:tapcam"],
+ "baseline": {"sim": {"features": ["robot"], "model": "gbm", "cut": "global"}},
+ "grid": {"sim:none": {"features": [["robot"]], "models": ["gbm", "goodonly", "logreg"], "cuts": ["global", "per_type"]},
+          "sim:tap": {"features": [["robot", "tap"], ["tap"]], "models": ["gbm", "goodonly", "logreg"], "cuts": ["global", "per_type"]},
+          "sim:cam": {"features": [["robot", "cam"], ["cam"]], "models": ["gbm", "goodonly", "logreg"], "cuts": ["global", "per_type"]},
+          "sim:tapcam": {"features": [["robot", "tap", "cam"], ["tap", "cam"]], "models": ["gbm", "goodonly", "logreg"], "cuts": ["global", "per_type"]}}}

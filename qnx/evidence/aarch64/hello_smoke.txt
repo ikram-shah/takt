@@ -1,0 +1,3 @@
+QNX takt 8.0.0 2026/10/30-09:09:47EDT QEMU_virt aarch64le
+hello from takt smoke test: QNX 8.0.0 QEMU_virt
+rc=0

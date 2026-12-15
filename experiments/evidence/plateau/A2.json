@@ -1,0 +1,114 @@
+{
+ "Handover Toyota HSR": {
+  "0.01": {
+   "caught": 217,
+   "n_fail": 326,
+   "flagged": 1,
+   "n_good": 119
+  },
+  "0.05": {
+   "caught": 242,
+   "n_fail": 326,
+   "flagged": 6,
+   "n_good": 119
+  }
+ },
+ "DROID CLVR": {
+  "0.01": {
+   "caught": 133,
+   "n_fail": 433,
+   "flagged": 1,
+   "n_good": 433
+  },
+  "0.05": {
+   "caught": 203,
+   "n_fail": 433,
+   "flagged": 10,
+   "n_good": 433
+  }
+ },
+ "DROID GuptaLab": {
+  "0.01": {
+   "caught": 82,
+   "n_fail": 186,
+   "flagged": 56,
+   "n_good": 188
+  },
+  "0.05": {
+   "caught": 95,
+   "n_fail": 186,
+   "flagged": 62,
+   "n_good": 188
+  }
+ },
+ "DROID IRIS": {
+  "0.01": {
+   "caught": 56,
+   "n_fail": 217,
+   "flagged": 1,
+   "n_good": 216
+  },
+  "0.05": {
+   "caught": 134,
+   "n_fail": 217,
+   "flagged": 11,
+   "n_good": 216
+  }
+ },
+ "DROID PennPAL": {
+  "0.01": {
+   "caught": 28,
+   "n_fail": 103,
+   "flagged": 1,
+   "n_good": 103
+  },
+  "0.05": {
+   "caught": 47,
+   "n_fail": 103,
+   "flagged": 2,
+   "n_good": 103
+  }
+ },
+ "DROID RAIL": {
+  "0.01": {
+   "caught": 816,
+   "n_fail": 2959,
+   "flagged": 6,
+   "n_good": 1002
+  },
+  "0.05": {
+   "caught": 1679,
+   "n_fail": 2959,
+   "flagged": 36,
+   "n_good": 1002
+  }
+ },
+ "DROID RPL": {
+  "0.01": {
+   "caught": 179,
+   "n_fail": 581,
+   "flagged": 12,
+   "n_good": 595
+  },
+  "0.05": {
+   "caught": 275,
+   "n_fail": 581,
+   "flagged": 18,
+   "n_good": 595
+  }
+ },
+ "DROID TRI": {
+  "0.01": {
+   "caught": 359,
+   "n_fail": 1756,
+   "flagged": 6,
+   "n_good": 1000
+  },
+  "0.05": {
+   "caught": 819,
+   "n_fail": 1756,
+   "flagged": 30,
+   "n_good": 1000
+  }
+ }
+}

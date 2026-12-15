@@ -1,0 +1,61 @@
+{
+ "dataset": "droid:CLVR",
+ "label": "REAL (held out from this system; earlier project rounds saw these recordings)",
+ "config": {
+  "features": [
+   "x"
+  ],
+  "model": "bag5",
+  "cut": "global"
+ },
+ "config_sha": "2d637e13c274a004",
+ "sealed_key": "droid:CLVR",
+ "sealed_sha": "bb977179428c75b709b140131484cd3cde9888a6a50461c03785ef5af2f7eeb0",
+ "trained_rows": 777,
+ "heldout_rows_excluded": 0,
+ "git": [
+  "4d2a6db36f144662be5e317d853a6a81feeabfd5",
+  true
+ ],
+ "approval": "runs/system/approvals/b06_real_v3__droid_CLVR__2d637e13c274a004.json",
+ "1%": {
+  "caught": 15,
+  "n_fail": 42,
+  "flagged": 0,
+  "n_good": 47,
+  "catch_ci": [
+   0.2299,
+   0.5083
+  ],
+  "fa_ci": [
+   0.0,
+   0.0756
+  ],
+  "by_type": {
+   "none": [
+    15,
+    42
+   ]
+  }
+ },
+ "5%": {
+  "caught": 24,
+  "n_fail": 42,
+  "flagged": 5,
+  "n_good": 47,
+  "catch_ci": [
+   0.4221,
+   0.7088
+  ],
+  "fa_ci": [
+   0.0463,
+   0.2259
+  ],
+  "by_type": {
+   "none": [
+    24,
+    42
+   ]
+  }
+ }
+}

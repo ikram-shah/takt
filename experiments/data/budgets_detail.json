@@ -1,0 +1,36 @@
+{
+  "insertion": {
+    "grasp": {
+      "n": 20,
+      "min": 157,
+      "max": 214
+    },
+    "lift": {
+      "n": 15,
+      "min": 31,
+      "max": 95
+    },
+    "insert": {
+      "n": 5,
+      "min": 60,
+      "max": 126
+    }
+  },
+  "transfer_cube": {
+    "grasp": {
+      "n": 20,
+      "min": 89,
+      "max": 167
+    },
+    "lift": {
+      "n": 17,
+      "min": 12,
+      "max": 67
+    },
+    "handover": {
+      "n": 13,
+      "min": 75,
+      "max": 128
+    }
+  }
+}

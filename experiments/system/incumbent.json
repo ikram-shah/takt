@@ -1,0 +1,121 @@
+{
+ "sim:none": {
+  "config": {
+   "features": [
+    "robot"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  },
+  "config_sha": "6fc294b05b6183ad",
+  "batch": "b07_sim_v3",
+  "judge": "experiments/system/reports/b07_sim_v3/judge.md",
+  "t": "Tue Dec  8 02:28:55 2026"
+ },
+ "sim:tap": {
+  "config": {
+   "features": [
+    "robot",
+    "tap"
+   ],
+   "model": "logreg",
+   "cut": "global"
+  },
+  "config_sha": "2555c35fd8647420",
+  "batch": "b07_sim_v3",
+  "judge": "experiments/system/reports/b07_sim_v3/judge.md",
+  "t": "Tue Dec  8 02:28:55 2026"
+ },
+ "sim:cam": {
+  "config": {
+   "features": [
+    "robot"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  },
+  "config_sha": "6fc294b05b6183ad",
+  "batch": "b10_sim_cam",
+  "judge": "experiments/system/reports/b10_sim_cam/judge.md",
+  "t": "Tue Dec  8 13:28:06 2026"
+ },
+ "sim:tapcam": {
+  "config": {
+   "features": [
+    "tap",
+    "cam"
+   ],
+   "model": "gbm",
+   "cut": "global"
+  },
+  "config_sha": "8cc842684ff83d63",
+  "batch": "b10_sim_cam",
+  "judge": "experiments/system/reports/b10_sim_cam/judge.md",
+  "t": "Tue Dec  8 13:28:06 2026"
+ },
+ "hsr": {
+  "config": {
+   "features": [
+    "ftj"
+   ],
+   "model": "logreg",
+   "cut": "global"
+  },
+  "config_sha": "d8ae9b7784b7362b",
+  "batch": "b06_real_v3",
+  "judge": "experiments/system/reports/b06_real_v3/judge.md",
+  "t": "Tue Dec  8 03:29:26 2026"
+ },
+ "droid:CLVR": {
+  "config": {
+   "features": [
+    "x"
+   ],
+   "model": "bag5",
+   "cut": "global"
+  },
+  "config_sha": "2d637e13c274a004",
+  "batch": "b09_droid_capacity",
+  "judge": "experiments/system/reports/b09_droid_capacity/judge.md",
+  "t": "Tue Dec  8 09:31:21 2026"
+ },
+ "droid:RAIL": {
+  "config": {
+   "features": [
+    "x"
+   ],
+   "model": "bag5",
+   "cut": "global"
+  },
+  "config_sha": "2d637e13c274a004",
+  "batch": "b09_droid_capacity",
+  "judge": "experiments/system/reports/b09_droid_capacity/judge.md",
+  "t": "Tue Dec  8 09:31:21 2026"
+ },
+ "droid:RPL": {
+  "config": {
+   "features": [
+    "x"
+   ],
+   "model": "logreg",
+   "cut": "global"
+  },
+  "config_sha": "d437c7b616d2534c",
+  "batch": "b09_droid_capacity",
+  "judge": "experiments/system/reports/b09_droid_capacity/judge.md",
+  "t": "Tue Dec  8 09:31:21 2026"
+ },
+ "droid:TRI": {
+  "config": {
+   "features": [
+    "x"
+   ],
+   "model": "bag5",
+   "cut": "global"
+  },
+  "config_sha": "2d637e13c274a004",
+  "batch": "b09_droid_capacity",
+  "judge": "experiments/system/reports/b09_droid_capacity/judge.md",
+  "t": "Tue Dec  8 09:31:21 2026"
+ }
+}
