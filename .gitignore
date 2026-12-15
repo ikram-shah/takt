@@ -53,3 +53,6 @@ video/build/
 docs/devpost/src/_build/
 video/clips/
 video/*.mov
+
+# npm (the UI test installs jsdom locally)
+node_modules/

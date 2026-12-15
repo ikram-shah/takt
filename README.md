@@ -63,6 +63,14 @@ checks`. It needs a booted guest reachable over ssh (see the variables at the to
 **3. Read the evidence:** [`CLAIMS.md`](CLAIMS.md) maps every number to a file and line;
 [`docs/QNX_CODE_TOUR.md`](docs/QNX_CODE_TOUR.md) shows the QNX-specific code with file, function and lines.
 
+## Run it with an AI agent
+
+This repo includes an `AGENTS.md` with the exact commands and expected output, so you can hand the check to a coding agent. From a fresh clone, tell it:
+
+> Follow AGENTS.md: run the checks under "Check it without QNX" and report each result line.
+
+Pass looks like this: all 9 scenarios match, 11 problems get through without Takt and 0 with it, the UI test exits cleanly, and the core's hash matches `BUILD.json`. If you have a QNX SDP 8.0 licence, the agent can also run `./judge.sh`, which prints 8 of 9 matching exactly on each QEMU guest. The ninth ends safely too, held earlier by the QNX kernel timer, and the output says why.
+
 ## What was tested on QNX 8.0
 
 | what | result | source |
@@ -102,7 +110,7 @@ Without QNX, the decision core's state-machine tests build with any C compiler:
 cc -std=c11 -Iqnx/include -Iqnx/src qnx/src/takt_core.c qnx/src/takt_format.c qnx/tests/test_core.c -o test_core && ./test_core
 ```
 
-The browser checks (no QNX) run with Node.js from `judge-app/` (see `judge-app/tests/`).
+The browser checks (no QNX) are in [`AGENTS.md`](AGENTS.md).
 
 ## Layout
 
